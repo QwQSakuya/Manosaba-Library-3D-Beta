@@ -1,12 +1,12 @@
 import * as THREE from 'three';
 import { GLTFLoader } from 'three/addons/loaders/GLTFLoader.js';
-import { attachLightmaps } from './lightmaps.mjs?v=hotfix1';
+import { attachLightmaps } from './lightmaps.mjs?v=row23';
 import {buildSourceLights,assignSourceLightMasks} from './source-lights.mjs';
 import {applyNativeAgX,getNativeLUT} from './native-agx.mjs';
-import {createLibraryMechanics} from './mechanics.mjs?v=hotfix1';
-import {createCameraSafety,angleAround,dollyStep} from './camera-safety.mjs?v=hotfix1';
-import {shelfDollyStep,boundShelfPanDelta} from './continuous-camera-path.mjs?v=hotfix1';
-import {createMotionQualityController} from './motion-quality-controller.mjs?v=hotfix1';
+import {createLibraryMechanics} from './mechanics.mjs?v=row23';
+import {createCameraSafety,angleAround,dollyStep} from './camera-safety.mjs?v=row23';
+import {shelfDollyStep,boundShelfPanDelta} from './continuous-camera-path.mjs?v=row23';
+import {createMotionQualityController} from './motion-quality-controller.mjs?v=row23';
 
 const stage=document.getElementById('stage'), status=document.getElementById('status'),
       buttons=document.getElementById('buttons'), stats=document.getElementById('stats');
@@ -21,7 +21,7 @@ window.addEventListener('unhandledrejection',e=>bootError(e.reason));
 bootStage('configuration','Preparing library…');
 const qp=new URLSearchParams(location.search);
 const manual=qp.get('manual')==='1';
-const configURL= new URL(qp.get('config')||'./baseline.json?v=hotfix1',location.href);
+const configURL= new URL(qp.get('config')||'./baseline.json?v=row23',location.href);
 const json=async(url)=>{const r=await fetch(url);if(!r.ok)throw Error('HTTP '+r.status+' '+url);return r.json()};
 const relative=(p,b=configURL)=>new URL(p,b).href;
 
@@ -114,6 +114,7 @@ const loading = await gltfLoader.loadAsync(relative(baseModel, config.asset?conf
  if(startup.phase==='room-assets'&&startup.assets.total<=1)bootStage('room-assets','Reading room model…');
 }).catch(e=>{bootError(e);throw e});
 loaded=loading.scene;scene.add(loaded);
+if(config.repairShelfJoints){const {repairShelfJoints}=await import('./shelf-joint-fix.mjs');repairShelfJoints(loaded);}
 bootStage('source-lighting','Preparing room lighting…');
 const contactAudit={sourceDerivativeClearance:manifest.actualContactRecess??[],runtimeV17SlabHack:false};
 const canopyDensityAudit={actualFlowerExport:manifest.actualFlowerExport,legacyDensityApproximation:false};
@@ -123,7 +124,9 @@ const bakedLightmaps=await attachLightmaps(loaded,(config.lightmaps??manifest.li
 bootStage('color','Preparing original room colour…');
 const nativeColorAudit=config.nativeColorLUT?await applyNativeAgX(loaded,renderer,manifest,nodeGPU):{mode:'Three.js AgX approximation',native:false};
 bootStage('shelves','Preparing physical bookshelves…');
-if(config.expandedTrials){const {promoteActualTrials}=await import('./trial-promotions.mjs');trialPromotions=await promoteActualTrials(loaded,manifest,{ktxLoader,renderer});}
+let rowNavigation=null;
+if(config.rowPlacement){const {promoteActualRows}=await import('./row-runtime/row-promotions-cell.mjs');trialPromotions=await promoteActualRows(loaded,manifest,{ktxLoader,renderer,runtimeManifestURL:'./row-runtime-cell-manifest-hybrid.json'});const {createRowNavigation}=await import('./row-navigation.mjs');rowNavigation=createRowNavigation(await json(relative('./row-navigation-data.json')));}
+else if(config.expandedTrials){const {promoteActualTrials}=await import('./trial-promotions.mjs');trialPromotions=await promoteActualTrials(loaded,manifest,{ktxLoader,renderer});}
 if(config.physicalVolumes&&config.nativeColorLUT&&!nodeGPU){const {createPhysicalVolumeRenderer}=await import(config.performanceMode?'./physical-volumes-v32.mjs':config.physicalVolumeMulti?'./physical-volumes-next.mjs':'./physical-volumes.mjs');composer=createPhysicalVolumeRenderer(renderer,scene,camera,manifest,config.physicalVolumes);resize();}
 else if(config.physicalBloom&&config.nativeColorLUT&&!nodeGPU){const {makeNativeBloomComposer}=await import('./native-bloom.mjs');composer=makeNativeBloomComposer(renderer,scene,camera,config.physicalBloom);resize();}
  const bakeSwitch=document.getElementById('baked'); if(nodeGPU)bakeSwitch.disabled=true;else bakeSwitch.addEventListener('change',()=>{bakedLightmaps.setActive(bakeSwitch.checked);composer?.invalidateOpaque?.();invalidate()});
@@ -143,7 +146,7 @@ loaded.traverse(o=>{
 });
 bootStage('detail','Preparing detailed geometry…');
 if(config.performanceMode&&config.treeLOD!==false){const {createTreeLOD}=await import('./tree-lod-v32.mjs');treeLOD=await createTreeLOD(loaded,camera,config.treeLODOptions??{});}
-if(config.nearTextureStageManifest){const {makeNearTextureStage}=await import(config.performanceMode?'./near-texture-stage-v6.mjs':(config.ktxNearStageNarrow||config.mechanicsNearNarrow)?'./near-texture-stage-v5.mjs':config.ktxNearStage?'./near-texture-stage-v4.mjs':config.nearTextureVisibleRays?'./near-texture-stage-v3.mjs':config.nearTextureFrustum?'./near-texture-stage-v2.mjs':'./near-texture-stage.mjs');textureUpgrade=await makeNearTextureStage(loaded,relative(config.nearTextureStageManifest),config.nearTextureRadius??4.0,ktxLoader,renderer);}
+if(config.nearTextureStageManifest){const {makeNearTextureStage}=await import(config.performanceMode?'./near-texture-stage-v6.mjs?v=row23':(config.ktxNearStageNarrow||config.mechanicsNearNarrow)?'./near-texture-stage-v5.mjs':config.ktxNearStage?'./near-texture-stage-v4.mjs':config.nearTextureVisibleRays?'./near-texture-stage-v3.mjs':config.nearTextureFrustum?'./near-texture-stage-v2.mjs':'./near-texture-stage.mjs');textureUpgrade=await makeNearTextureStage(loaded,relative(config.nearTextureStageManifest),config.nearTextureRadius??4.0,ktxLoader,renderer,{rowPlacement:!!rowNavigation,retiredOriginalMapNames:trialPromotions?.audit?.retiredOriginalMapNames??[]});}
 else if(config.stagedTextureManifest){const {makeTextureStage}=await import('./staged-textures.mjs');textureUpgrade=await makeTextureStage(loaded,relative(config.stagedTextureManifest));}
 // After the first visible frame, normal motion and texture promotion stream
 // silently. Deliberate shelf/preset navigation may show a delayed single
@@ -264,7 +267,7 @@ function isCameraOffCenter(){const home=getCenterPose(),cp=new THREE.Vector3().f
 function recoverIfTrapped(){if(cameraSafety.isSafe(camera.position.toArray()))return false;const home=getCenterPose();applyMechanicsPose(home);if(mechanics)mechanics.close().catch(()=>{});return true;}
 function manualAllowed(){return !mechanics||mechanics.canOrbit();}
 function focusedCameraLimits(){return mechanics?.cameraLimits?.()??null;}
-function queueManualNearTexture(){if(!textureUpgrade?.ensureForCamera)return;clearTimeout(manualTextureTimer);manualTextureTimer=setTimeout(()=>{if(!manualAllowed())return;const p=getPose();ensureNearTextures(p.position,false,{position:p.position,target:p.target,fovDegrees:p.fov,aspect:p.aspect}).catch(()=>{});},180);}
+function queueManualNearTexture(){if(!textureUpgrade?.ensureForCamera&&!rowNavigation)return;clearTimeout(manualTextureTimer);manualTextureTimer=setTimeout(()=>{if(!manualAllowed())return;const p=getPose();if(rowNavigation){const n=mechanics?.nearbyRowNode?.();(n?trialPromotions.ensureRowAtlasForNode(n):Promise.resolve(trialPromotions.resetRowOverview?.())).catch(()=>{}).finally(invalidate);}if(textureUpgrade?.ensureForCamera)ensureNearTextures(p.position,false,{position:p.position,target:p.target,fovDegrees:p.fov,aspect:p.aspect}).catch(()=>{});},180);}
 
 function safeEye(to,sliding=true){const result=cameraSafety.constrain(camera.position.toArray(),to.toArray(),{slide:sliding});return new THREE.Vector3().fromArray(result.position);}
 function orbit(dx,dy){
@@ -321,8 +324,8 @@ let motionResolution=false,activeMotionRatio=motionQuality.ratio;let lastDrawWal
 function getPose(){return {position:camera.position.toArray(),target:target.toArray(),fov:camera.fov,lensShift,aspect:activeAspect,cameraMode}}
 function getCenterPose(){const p=presets.center;return {position:[...p.position],target:[...p.target],fov:THREE.MathUtils.radToDeg(p.yfovRadians??p.yfov??.691111),lensShift:p.verticalLensShiftNDC??(p.shiftY??0)*4,aspect:window.innerWidth<=620?stage.clientWidth/Math.max(1,stage.clientHeight):p.aspect??2,cameraMode:'look'}}
 function applyMechanicsPose(p){manualCameraEpoch++;pendingDolly=null;clearTimeout(manualTextureTimer);if(!cameraSafety.isSafe(p.position))throw Error('Unsafe camera path endpoint');camera.position.fromArray(p.position);target.fromArray(p.target);camera.fov=p.fov;lensShift=p.lensShift??0;activeAspect=window.innerWidth<=620?stage.clientWidth/Math.max(1,stage.clientHeight):p.aspect??2;cameraMode=p.cameraMode??'orbit';refreshOrbitOrigin();camera.lookAt(target);setProjection();camera.updateMatrixWorld(true);invalidate();}
-async function preloadMechanicsApproach(selectedNode,p,options={}){const ok=await quietMaterialWait(async()=>{if(trialPromotions?.isTrialNode(selectedNode))await trialPromotions.ensureTrialAtlas();if(!textureUpgrade?.ensureForCamera)return true;const donor=trialPromotions?.donorNodeFor(selectedNode);return textureUpgrade.ensureForCamera({position:p.position,target:p.target,fovDegrees:p.fov,aspect:p.aspect,selectedNode,alsoSelectedNodes:donor?[donor]:[]});},{blocking:options.blocking===true,label:'Preparing selected bookshelf…'});cacheEpoch++;composer?.invalidateOpaque?.();invalidate();return ok;}
-async function resetMechanicsOverview(){if(textureUpgrade?.resetOverview)await textureUpgrade.resetOverview();cacheEpoch++;composer?.invalidateOpaque?.();invalidate();}
+async function preloadMechanicsApproach(selectedNode,p,options={}){const ok=await quietMaterialWait(async()=>{if(rowNavigation)await trialPromotions.ensureRowAtlasForNode(selectedNode);else if(trialPromotions?.isTrialNode(selectedNode))await trialPromotions.ensureTrialAtlas();if(!textureUpgrade?.ensureForCamera)return true;const donor=trialPromotions?.donorNodeFor(selectedNode);return textureUpgrade.ensureForCamera({position:p.position,target:p.target,fovDegrees:p.fov,aspect:p.aspect,selectedNode,alsoSelectedNodes:[...new Set([donor,rowNavigation?trialPromotions?.actualRowSourceGroup(selectedNode):null].filter(Boolean))]});},{blocking:options.blocking===true,label:'Preparing selected bookshelf…'});cacheEpoch++;composer?.invalidateOpaque?.();invalidate();return ok;}
+async function resetMechanicsOverview(){if(rowNavigation)await trialPromotions.resetRowOverview?.();if(textureUpgrade?.resetOverview)await textureUpgrade.resetOverview();cacheEpoch++;composer?.invalidateOpaque?.();invalidate();}
 function setMechanicsMotionQuality(on){if(!config.mechanicsAdaptiveMotion||motionResolution===on)return;motionResolution=on;composer?.setMotion?.(on);activeMotionRatio=on?motionQuality.start():motionQuality.end();lastDrawWall=0;if(!manual){renderer.setPixelRatio(on?activeMotionRatio:restingPixelRatio);resize();}invalidate();}
 // Source physical compositor already has the actual opaque scene depth.
 // A temporary reading-state dim is applied to scene depth behind the selected
@@ -352,7 +355,7 @@ function setFocusedInteriorLight(act){
 function setShelfStage(active){if(!active)setFocusedInteriorLight(null);stage.classList.toggle('shelf-focus',!!active);const b=stage.getBoundingClientRect();activeAspect=active?b.width/Math.max(1,b.height):(window.innerWidth<=620?b.width/Math.max(1,b.height):2);resize();camera.updateMatrixWorld(true);invalidate();return activeAspect}
 function prepareRigLighting(bookRoot,chapterName){const old=bookRoot.name;bookRoot.name=chapterName;const rigConfig={...config,provenOccludedDirectLights:{},materialColorResponse:{},materialNormalScale:{},materialLocalBounce:{}};if(config.sourceLinkedLights)assignSourceLightMasks(bookRoot,manifest,realLights,renderer,rigConfig,nodeGPU);bookRoot.name=old;const native=getNativeLUT();if(native&&!nodeGPU){const seen=new Set();bookRoot.traverse(o=>{if(!o.isMesh)return;for(const m of Array.isArray(o.material)?o.material:[o.material]){if(seen.has(m.uuid))continue;seen.add(m.uuid);const prev=m.onBeforeCompile,pk=m.customProgramCacheKey;m.onBeforeCompile=function(shader,r){prev?.call(this,shader,r);shader.uniforms.uNativeBlenderAgX={value:native.texture}};m.customProgramCacheKey=function(){return (pk?.call(this)||'')+'|actual-articulated-native-agx'};m.needsUpdate=true}})}const fill={value:0};const dynamicMats=new Set();bookRoot.traverse(o=>{if(o.isMesh)for(const m of Array.isArray(o.material)?o.material:[o.material])dynamicMats.add(m)});for(const m of dynamicMats){if(!m.isMeshStandardMaterial&&!m.isMeshPhysicalMaterial)continue;const prev=m.onBeforeCompile,pk=m.customProgramCacheKey;m.onBeforeCompile=function(shader,r){prev?.call(this,shader,r);shader.uniforms.uReadBookFill=fill;shader.fragmentShader='uniform float uReadBookFill;\n'+shader.fragmentShader;shader.fragmentShader=shader.fragmentShader.replace('#include <opaque_fragment>','outgoingLight += diffuseColor.rgb * uReadBookFill * (0.30 + 0.70 * max(0.0, dot(normal,normalize(vViewPosition))));\n#include <opaque_fragment>')};m.customProgramCacheKey=function(){return (pk?.call(this)||'')+'|isolated-review-facing-fill'};m.needsUpdate=true}const release=()=>{for(const m of dynamicMats)m.dispose()};release.setFill=v=>{fill.value=v;invalidate()};return release}
 bootStage('navigation','Preparing shelf navigation…');
-if(config.mechanics)mechanics=await createLibraryMechanics({THREE,scene,root:loaded,camera,canvas,stage,manifest,gltfLoader,collisionMeshes,getPose,getCenterPose,applyPose:applyMechanicsPose,isCameraOffCenter,cameraSafety,preloadApproach:preloadMechanicsApproach,resetOverview:resetMechanicsOverview,setMotionQuality:setMechanicsMotionQuality,prepareRigLighting,setRoomDim:setReadingRoomDim,setShelfStage,setBookHighlight:setMechanicsHoverLight,setFocusedInteriorLight,invalidate,trialPromotions,materialResolver:(name,sel)=>trialPromotions?.resolveMaterial(name,sel)??null});
+if(config.mechanics)mechanics=await createLibraryMechanics({THREE,scene,root:loaded,camera,canvas,stage,manifest,rowNavigation,gltfLoader,collisionMeshes,getPose,getCenterPose,applyPose:applyMechanicsPose,isCameraOffCenter,cameraSafety,preloadApproach:preloadMechanicsApproach,resetOverview:resetMechanicsOverview,setMotionQuality:setMechanicsMotionQuality,prepareRigLighting,setRoomDim:setReadingRoomDim,setShelfStage,setBookHighlight:setMechanicsHoverLight,setFocusedInteriorLight,invalidate,trialPromotions,materialResolver:(name,sel)=>trialPromotions?.resolveMaterial(name,sel)??null});
 canvas.addEventListener('pointerleave',()=>mechanics?.pointerLeave());
 canvas.addEventListener('contextmenu',e=>e.preventDefault());
 const touchContacts=new Map();let pinchSession=false;
@@ -393,7 +396,7 @@ function details(){
  return {asset:relative(baseModel,config.asset?configURL:relative(config.manifest??'./')),meshes:meshCount,geometryCount:geometries.size,materials:materials.size,
        triangles:composer?.sceneDrawAudit?.triangles??renderer.info.render.triangles,drawCalls:composer?.sceneDrawAudit?.drawCalls??renderer.info.render.drawCalls??renderer.info.render.calls,textures:renderer.info.memory.textures,textureMax:renderer.capabilities?.maxTextureSize??renderer.backend?.device?.limits?.maxTextureDimension2D??null,
        pixelRatio:renderer.getPixelRatio(),resolution:renderer.getDrawingBufferSize(new THREE.Vector2()).toArray(),textureAudit:textureAudit(),loadMS:modelLoadMS,frames:frameCount,
-       actualTrialPromotion:trialPromotions?.audit??null,treeLOD:treeLOD?.audit??null,performanceRuntime:{onDemand:true,gpuFenceBackpressure:!manual&&!!config.performanceMode,gpuFenceWaits,gpuFenceRecovery,gpuFenceStatusSignals,gpuFenceDriverFallback:gpuFenceDisabled,gpuFenceWatchdogMS:GPU_FENCE_WATCHDOG_MS,additionalExactAABBCulled:additionalCulled,renderSuppressedWhileReader:renderSuppressed,motionPixelRatio:activeMotionRatio,restingPixelRatio,adaptiveMotionQuality:motionQuality.snapshot(),geometryTier:startup.geometryTier,actualRenderedIntervalMs:actualDrawTime,cacheEpoch,manual},frameSubmitMS:sorted.length?{median:sorted[Math.floor(sorted.length*.5)],p95:sorted[Math.floor(sorted.length*.95)]}:null,
+       actualTrialPromotion:trialPromotions?.audit??null,actualShelfJointRepair:loaded.userData.shelfJointRepair??null,actualRowPlacement:rowNavigation?{active:rowNavigation.byKey.size,cabinets:rowNavigation.byCabinet.size}:null,treeLOD:treeLOD?.audit??null,performanceRuntime:{onDemand:true,gpuFenceBackpressure:!manual&&!!config.performanceMode,gpuFenceWaits,gpuFenceRecovery,gpuFenceStatusSignals,gpuFenceDriverFallback:gpuFenceDisabled,gpuFenceWatchdogMS:GPU_FENCE_WATCHDOG_MS,additionalExactAABBCulled:additionalCulled,renderSuppressedWhileReader:renderSuppressed,motionPixelRatio:activeMotionRatio,restingPixelRatio,adaptiveMotionQuality:motionQuality.snapshot(),geometryTier:startup.geometryTier,actualRenderedIntervalMs:actualDrawTime,cacheEpoch,manual},frameSubmitMS:sorted.length?{median:sorted[Math.floor(sorted.length*.5)],p95:sorted[Math.floor(sorted.length*.95)]}:null,
        renderer:device,backend:actualBackend,requestedBackend:requested,three:THREE.REVISION,exposure:renderer.toneMappingExposure,camera:cameraPose,
        bakedLightmaps:bakedLightmaps.records,projectedRadiance:false,physicalBloom:!!config.physicalBloom&&!config.physicalVolumes,physicalVolumes:composer?.volumeAudit??null,ktxActualDeviceSupport:ktxLoader?.workerConfig??null,textureUpgrade:textureUpgrade?.audit??null,chosenChapter,sourceLightAudit,nativeColorAudit,canopyDensityAudit,contactAudit,mechanics:mechanics?.state()||null};
 }

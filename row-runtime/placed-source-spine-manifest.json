@@ -1,0 +1,2664 @@
+{
+ "scope": "Only fitted 22 newly active ordinary donor spines, preserving original stamped title/foil art and actual 3D UV curve. Original immutable hero maps and exact geometry untouched. Daily source cropped top half without resampling; explicit derivative V transforms and static vertices ×2. Original 12 stale physical authored roots retain actual geometry/lightmap and neutral no-route title materials.",
+ "sourceMapSHA256": {
+  "dailyV30b": {
+   "color": "df6e15aa3e35bfa6c544b381e00b83ee2503617fac8edf20f75afcda8e9c3ae9",
+   "normal": "ad4127a5c08f46850d91f303b81826c27c1a3bdb8755588e48413adfe5ac00f3",
+   "orm": "f605a742088db699d0be7e66d4df0ce6c8fcb60de031951f5b858847c2bd3b93"
+  },
+  "trialB": {
+   "color": "5cf5b559c30ab81e526b22bae00c8a20a74c318c2f3b002b32bb1c3791b8451a",
+   "normal": "dd4d58c1d9257ec079375afc47e089456ca61871e6dcd6311fb3c6bfdcfe7a46",
+   "orm": "bd96a5046b371b148ad0902d7f25e0c95ba1904db7aee96a10cd830813156608"
+  }
+ },
+ "activeAtlas": {
+  "dailyV30b": {
+   "color": {
+    "path": "Placed-dailyV30b-Spines-color-4096x2048.png",
+    "sha256": "2b9fbc0f160ff3bcaca9d39ee18999afd9d7cbcfdbe49a1424a327285b9d4e35",
+    "bytes": 12265090,
+    "dimensions": [
+     4096,
+     2048
+    ]
+   },
+   "normal": {
+    "path": "Placed-dailyV30b-Spines-normal-4096x2048.png",
+    "sha256": "b6798b6c8a4212357fd1840f35003aa1c1a6b61ec790ec8eb68a6e51dbd14578",
+    "bytes": 14459074,
+    "dimensions": [
+     4096,
+     2048
+    ]
+   },
+   "orm": {
+    "path": "Placed-dailyV30b-Spines-orm-4096x2048.png",
+    "sha256": "69b99fe5652df45bf98f47ab752eb383b2dad6b2ea5af1b91ac56316a1e349c1",
+    "bytes": 13689088,
+    "dimensions": [
+     4096,
+     2048
+    ]
+   }
+  },
+  "trialB": {
+   "color": {
+    "path": "Placed-trialB-Spines-color-4096x2048.png",
+    "sha256": "5c98ef1103e8235fd980a5f956d5ac78937dbc8a6b4567e8f3d7d0cd9d32458e",
+    "bytes": 10289550,
+    "dimensions": [
+     4096,
+     2048
+    ]
+   },
+   "normal": {
+    "path": "Placed-trialB-Spines-normal-4096x2048.png",
+    "sha256": "dd07724ff26f697ff2572f086a05edee226c4035dbc6f9d8f8b8d46d65e82430",
+    "bytes": 12259355,
+    "dimensions": [
+     4096,
+     2048
+    ]
+   },
+   "orm": {
+    "path": "Placed-trialB-Spines-orm-4096x2048.png",
+    "sha256": "48bc7297eb4f5ad3c3bff3e398ee386f9d0028a9b94782bf3b3efcb4422f7dba",
+    "bytes": 11941648,
+    "dimensions": [
+     4096,
+     2048
+    ]
+   }
+  }
+ },
+ "archiveAtlas": {
+  "cover": {
+   "color": {
+    "path": "Archive-Neutral-Covers-color-4096.png",
+    "sha256": "decaf4398318642ac8ec4e2d26472cc5e60d0dda59bad3bc575ba67c576d65bd",
+    "bytes": 17926105,
+    "dimensions": [
+     4096,
+     4096
+    ]
+   },
+   "normal": {
+    "path": "Archive-Neutral-Covers-normal-4096.png",
+    "sha256": "7c31079e8d965a7e6478ec106e41ee2e7fbb21fd350e98367d60d946c5f44cc0",
+    "bytes": 25016229,
+    "dimensions": [
+     4096,
+     4096
+    ]
+   },
+   "orm": {
+    "path": "Archive-Neutral-Covers-orm-4096.png",
+    "sha256": "5c0842015b91ae35819cfa63bc9b5207a48f23f3b7c26f3f8fa30b03e8fdac8a",
+    "bytes": 23781733,
+    "dimensions": [
+     4096,
+     4096
+    ]
+   }
+  },
+  "spine": {
+   "color": {
+    "path": "Archive-Neutral-Spines-color-4096x2048.png",
+    "sha256": "880207d585e5e711725ddc768dfc21fd8d4027637599987fdd5ebb10949e3474",
+    "bytes": 12132519,
+    "dimensions": [
+     4096,
+     2048
+    ]
+   },
+   "normal": {
+    "path": "Archive-Neutral-Spines-normal-4096x2048.png",
+    "sha256": "d11733b09308ba70a4aada3b7e3e15b3bf06c04fb9beab05820432c3d8c4e18b",
+    "bytes": 14356488,
+    "dimensions": [
+     4096,
+     2048
+    ]
+   },
+   "orm": {
+    "path": "Archive-Neutral-Spines-orm-4096x2048.png",
+    "sha256": "3154a5509d1f41408916366d40e7eaf871513f196029af0091b58a130bf4912b",
+    "bytes": 13564097,
+    "dimensions": [
+     4096,
+     2048
+    ]
+   }
+  }
+ },
+ "routes": {
+  "chapter-a1-trial01": {
+   "sourceAtlasFamily": "trialB",
+   "sourceMaterialName": "Trial Chapter spine • 00",
+   "newMaterialName": "Trial Chapter spine • 00",
+   "sourceUVTransform": [
+    0.12109375,
+    0.4921875,
+    0.001953125,
+    0.00390625
+   ],
+   "newUVTransformGLTF": [
+    0.12109375,
+    0.4921875,
+    0.001953125,
+    0.00390625
+   ],
+   "sourceCropPx": [
+    8,
+    8,
+    496,
+    1008
+   ],
+   "actualScaleBefore": [
+    1.9400704604985692,
+    1.109133711212075,
+    1.1222291341433748
+   ],
+   "actualScaleAfter": [
+    1.6003367537600484,
+    1.35146026689205,
+    1.4451785647928317
+   ],
+   "sourceUniformTitleScale": 0.8248858927261774,
+   "stamps": {
+    "ordinal": {
+     "oldPhysicalBoxMm": [
+      -3.747005781518652,
+      103.08738023241948,
+      3.747005781518652,
+      108.8711627156367
+     ],
+     "targetSizeMm": [
+      6.181704418276323,
+      4.770960577002667
+     ],
+     "newActualFoilSizeMm": [
+      6.181704418276323,
+      5.389218090403389
+     ],
+     "actualAspect": 1.1470503354251183,
+     "uvResampleXY": [
+      1.0,
+      0.6769779134016898
+     ],
+     "sourceTitleUniformScale": 0.8248858927261774
+    },
+    "title": {
+     "oldPhysicalBoxMm": [
+      -7.463723569547005,
+      -18.71222135630051,
+      7.463723569547005,
+      33.00157446943889
+     ],
+     "targetSizeMm": [
+      12.313440559454385,
+      42.65798063597431
+     ],
+     "newActualFoilSizeMm": [
+      12.313440559454387,
+      43.113729298036105
+     ],
+     "actualAspect": 0.28560369886664577,
+     "uvResampleXY": [
+      1.0,
+      0.6769779134016898
+     ],
+     "sourceTitleUniformScale": 0.8248858927261774
+    },
+    "emblem": {
+     "oldPhysicalBoxMm": [
+      -8.517422704866135,
+      -98.66448774525337,
+      8.77892272566218,
+      -81.65336689529282
+     ],
+     "targetSizeMm": [
+      14.149383454950664,
+      14.149383454950664
+     ],
+     "newActualFoilSizeMm": [
+      14.051803663259427,
+      14.094876417058202
+     ],
+     "actualAspect": 0.9969440843236733,
+     "uvResampleXY": [
+      0.9917204981594393,
+      0.6826297476538111
+     ],
+     "sourceTitleUniformScale": 0.8248858927261774
+    }
+   }
+  },
+  "chapter-a1-02": {
+   "sourceAtlasFamily": "dailyV30b",
+   "sourceMaterialName": "V16 • special collection | Chapter spine • 01",
+   "newMaterialName": "V16 • special collection | Chapter spine • 01",
+   "sourceUVTransform": [
+    0.12109375,
+    0.24609375,
+    0.126953125,
+    0.001953125
+   ],
+   "newUVTransformGLTF": [
+    0.12109375,
+    0.4921875,
+    0.126953125,
+    0.00390625
+   ],
+   "sourceCropPx": [
+    520,
+    8,
+    496,
+    1008
+   ],
+   "actualScaleBefore": [
+    1.954545497894287,
+    1.3935483694076538,
+    1.3935483694076538
+   ],
+   "actualScaleAfter": [
+    1.5258460725572909,
+    1.4254140485971865,
+    1.266496406220429
+   ],
+   "sourceUniformTitleScale": 0.7806654151572057,
+   "stamps": {
+    "ordinal": {
+     "oldPhysicalBoxMm": [
+      -6.455264695316584,
+      129.09456513064382,
+      6.188741945726415,
+      136.3614803519726
+     ],
+     "targetSizeMm": [
+      9.870738693680298,
+      5.673029388170855
+     ],
+     "newActualFoilSizeMm": [
+      9.870738693680298,
+      5.684123584839853
+     ],
+     "actualAspect": 1.7365454051714468,
+     "uvResampleXY": [
+      1.0,
+      0.7632133396018644
+     ],
+     "sourceTitleUniformScale": 0.7806654151572057
+    },
+    "title": {
+     "oldPhysicalBoxMm": [
+      -8.580971949431401,
+      -20.518331217865693,
+      8.580971949431401,
+      38.471896716242895
+     ],
+     "targetSizeMm": [
+      13.397736058710402,
+      46.05163078039907
+     ],
+     "newActualFoilSizeMm": [
+      13.397736058710402,
+      46.347452521785
+     ],
+     "actualAspect": 0.28907168203933054,
+     "uvResampleXY": [
+      1.0,
+      0.7632133396018644
+     ],
+     "sourceTitleUniformScale": 0.7806654151572057
+    },
+    "emblem": {
+     "oldPhysicalBoxMm": [
+      -8.051484259763763,
+      -121.4001843080604,
+      8.317520853838293,
+      -105.15649403649104
+     ],
+     "targetSizeMm": [
+      12.729707713415543,
+      12.729707713415543
+     ],
+     "newActualFoilSizeMm": [
+      12.778716172720571,
+      13.117207394369572
+     ],
+     "actualAspect": 0.9741948715551837,
+     "uvResampleXY": [
+      0.9961648370115889,
+      0.76615165607676
+     ],
+     "sourceTitleUniformScale": 0.7806654151572057
+    }
+   }
+  },
+  "chapter-a1-trial02": {
+   "sourceAtlasFamily": "trialB",
+   "sourceMaterialName": "Trial Chapter spine • 01",
+   "newMaterialName": "Trial Chapter spine • 01",
+   "sourceUVTransform": [
+    0.12109375,
+    0.4921875,
+    0.126953125,
+    0.00390625
+   ],
+   "newUVTransformGLTF": [
+    0.12109375,
+    0.4921875,
+    0.126953125,
+    0.00390625
+   ],
+   "sourceCropPx": [
+    520,
+    8,
+    496,
+    1008
+   ],
+   "actualScaleBefore": [
+    1.6610122483479683,
+    1.0006312814149865,
+    1.3718783213248138
+   ],
+   "actualScaleAfter": [
+    1.1430102144903502,
+    1.2177572408214814,
+    1.3567806682733103
+   ],
+   "sourceUniformTitleScale": 0.6881407500921083,
+   "stamps": {
+    "ordinal": {
+     "oldPhysicalBoxMm": [
+      -4.120638670595717,
+      92.69578506650225,
+      4.120638670595717,
+      98.52764119216747
+     ],
+     "targetSizeMm": [
+      5.67115877128457,
+      4.013137848744515
+     ],
+     "newActualFoilSizeMm": [
+      5.67115877128457,
+      4.108965837234095
+     ],
+     "actualAspect": 1.3801912685411977,
+     "uvResampleXY": [
+      1.0,
+      0.565445342861631
+     ],
+     "sourceTitleUniformScale": 0.6881407500921083
+    },
+    "title": {
+     "oldPhysicalBoxMm": [
+      -7.516169371950481,
+      -19.337190526749556,
+      7.516169371950482,
+      32.22866931929788
+     ],
+     "targetSizeMm": [
+      10.344364858866669,
+      35.48456947360361
+     ],
+     "newActualFoilSizeMm": [
+      10.344364858866669,
+      35.86005309020683
+     ],
+     "actualAspect": 0.28846485064718586,
+     "uvResampleXY": [
+      1.0,
+      0.565445342861631
+     ],
+     "sourceTitleUniformScale": 0.6881407500921083
+    },
+    "emblem": {
+     "oldPhysicalBoxMm": [
+      -6.390147430065537,
+      -87.78474832909997,
+      6.616230701978438,
+      -74.89327935976846
+     ],
+     "targetSizeMm": [
+      8.91059425183037,
+      8.91059425183037
+     ],
+     "newActualFoilSizeMm": [
+      8.950218803766335,
+      8.965016372147119
+     ],
+     "actualAspect": 0.9983494097761207,
+     "uvResampleXY": [
+      0.9955727839950359,
+      0.567959823683218
+     ],
+     "sourceTitleUniformScale": 0.6881407500921083
+    }
+   }
+  },
+  "chapter-a2-01": {
+   "sourceAtlasFamily": "dailyV30b",
+   "sourceMaterialName": "V16 • special collection | Chapter spine • 06",
+   "newMaterialName": "V16 • special collection | Chapter spine • 06",
+   "sourceUVTransform": [
+    0.12109375,
+    0.24609375,
+    0.751953125,
+    0.001953125
+   ],
+   "newUVTransformGLTF": [
+    0.12109375,
+    0.4921875,
+    0.751953125,
+    0.00390625
+   ],
+   "sourceCropPx": [
+    3080,
+    8,
+    496,
+    1008
+   ],
+   "actualScaleBefore": [
+    1.5227272510528564,
+    1.3354839086532593,
+    1.3354839086532593
+   ],
+   "actualScaleAfter": [
+    1.5297155567472103,
+    1.341682771015191,
+    1.2690589228028526
+   ],
+   "sourceUniformTitleScale": 1.0,
+   "stamps": {
+    "ordinal": {
+     "oldPhysicalBoxMm": [
+      -6.479928801342747,
+      123.71562997834617,
+      6.272667741412954,
+      131.0894119016663
+     ],
+     "targetSizeMm": [
+      12.7525965427557,
+      7.373781923320124
+     ],
+     "newActualFoilSizeMm": [
+      12.811122482299975,
+      7.408008512598627
+     ],
+     "actualAspect": 1.7293611988312916,
+     "uvResampleXY": [
+      0.9954316306299363,
+      0.9953797853741229
+     ],
+     "sourceTitleUniformScale": 1.0
+    },
+    "title": {
+     "oldPhysicalBoxMm": [
+      -8.526751884685023,
+      -21.30201835117171,
+      8.526751884685023,
+      38.09786512530384
+     ],
+     "targetSizeMm": [
+      17.053503769370046,
+      59.39988347647555
+     ],
+     "newActualFoilSizeMm": [
+      17.131768013618498,
+      59.675597545061215
+     ],
+     "actualAspect": 0.2870816333373495,
+     "uvResampleXY": [
+      0.9954316306299363,
+      0.9953797853741229
+     ],
+     "sourceTitleUniformScale": 1.0
+    },
+    "emblem": {
+     "oldPhysicalBoxMm": [
+      -8.324013854908161,
+      -116.75150260632162,
+      8.324013854908161,
+      -99.95566929489564
+     ],
+     "targetSizeMm": [
+      16.72176720260379,
+      16.72176720260379
+     ],
+     "newActualFoilSizeMm": [
+      16.724431088532917,
+      16.87379386061484
+     ],
+     "actualAspect": 0.9911482400866263,
+     "uvResampleXY": [
+      0.9998407188911225,
+      0.9909903688958839
+     ],
+     "sourceTitleUniformScale": 1.0
+    }
+   }
+  },
+  "chapter-a2-trial01": {
+   "sourceAtlasFamily": "trialB",
+   "sourceMaterialName": "Trial Chapter spine • 06",
+   "newMaterialName": "Trial Chapter spine • 06",
+   "sourceUVTransform": [
+    0.12109375,
+    0.4921875,
+    0.751953125,
+    0.00390625
+   ],
+   "newUVTransformGLTF": [
+    0.12109375,
+    0.4921875,
+    0.751953125,
+    0.00390625
+   ],
+   "sourceCropPx": [
+    3080,
+    8,
+    496,
+    1008
+   ],
+   "actualScaleBefore": [
+    0.8188848407366321,
+    1.019360056437048,
+    0.9653940472330019
+   ],
+   "actualScaleAfter": [
+    1.175316327150564,
+    1.435293791521462,
+    1.3250532954510192
+   ],
+   "sourceUniformTitleScale": 1.0,
+   "stamps": {
+    "ordinal": {
+     "oldPhysicalBoxMm": [
+      -3.705497756094708,
+      94.43076830783058,
+      3.705497756094708,
+      100.37177904755518
+     ],
+     "targetSizeMm": [
+      7.410995512189416,
+      5.941010739724604
+     ],
+     "newActualFoilSizeMm": [
+      7.4428857871767065,
+      5.723521035582905
+     ],
+     "actualAspect": 1.3004033253140117,
+     "uvResampleXY": [
+      0.6967356972926054,
+      0.7102100367594361
+     ],
+     "sourceTitleUniformScale": 1.0
+    },
+    "title": {
+     "oldPhysicalBoxMm": [
+      -7.35267368557349,
+      -19.386439428930917,
+      7.35267368557349,
+      32.519207506045575
+     ],
+     "targetSizeMm": [
+      14.70534737114698,
+      51.90564693497649
+     ],
+     "newActualFoilSizeMm": [
+      14.72757157597929,
+      51.951940691603355
+     ],
+     "actualAspect": 0.283484531663696,
+     "uvResampleXY": [
+      0.6967356972926054,
+      0.7102100367594361
+     ],
+     "sourceTitleUniformScale": 1.0
+    },
+    "emblem": {
+     "oldPhysicalBoxMm": [
+      -5.346249684755039,
+      -88.17707279233099,
+      5.346249684755039,
+      -77.5457916722377
+     ],
+     "targetSizeMm": [
+      10.661846306980884,
+      10.661846306980884
+     ],
+     "newActualFoilSizeMm": [
+      10.636738638464003,
+      10.566500373383818
+     ],
+     "actualAspect": 1.0066472590354618,
+     "uvResampleXY": [
+      0.6947383080800952,
+      0.7122519075610622
+     ],
+     "sourceTitleUniformScale": 1.0
+    }
+   }
+  },
+  "chapter-a2-02": {
+   "sourceAtlasFamily": "dailyV30b",
+   "sourceMaterialName": "V16 • special collection | Chapter spine • 07",
+   "newMaterialName": "V16 • special collection | Chapter spine • 07",
+   "sourceUVTransform": [
+    0.12109375,
+    0.24609375,
+    0.876953125,
+    0.001953125
+   ],
+   "newUVTransformGLTF": [
+    0.12109375,
+    0.4921875,
+    0.876953125,
+    0.00390625
+   ],
+   "sourceCropPx": [
+    3592,
+    8,
+    496,
+    1008
+   ],
+   "actualScaleBefore": [
+    1.954545497894287,
+    1.3935483694076538,
+    1.3935483694076538
+   ],
+   "actualScaleAfter": [
+    1.5281263225337576,
+    1.3816084351829259,
+    1.4250432466084597
+   ],
+   "sourceUniformTitleScale": 0.7818320546541748,
+   "stamps": {
+    "ordinal": {
+     "oldPhysicalBoxMm": [
+      -6.455264695316584,
+      129.09456513064382,
+      6.188741945726415,
+      136.3614803519726
+     ],
+     "targetSizeMm": [
+      9.88548969122768,
+      5.681507258489184
+     ],
+     "newActualFoilSizeMm": [
+      9.88548969122768,
+      5.509439940742624
+     ],
+     "actualAspect": 1.794282140753349,
+     "uvResampleXY": [
+      1.0,
+      0.7885886892183802
+     ],
+     "sourceTitleUniformScale": 0.7818320546541748
+    },
+    "title": {
+     "oldPhysicalBoxMm": [
+      -8.580971949431401,
+      -20.518331217865693,
+      8.580971949431401,
+      38.471896716242895
+     ],
+     "targetSizeMm": [
+      13.417757860307585,
+      46.120451110242215
+     ],
+     "newActualFoilSizeMm": [
+      13.417757860307583,
+      46.61832091381862
+     ],
+     "actualAspect": 0.28782156022119376,
+     "uvResampleXY": [
+      1.0,
+      0.7885886892183802
+     ],
+     "sourceTitleUniformScale": 0.7818320546541748
+    },
+    "emblem": {
+     "oldPhysicalBoxMm": [
+      -8.317520853838293,
+      -121.4001843080604,
+      8.317520853838293,
+      -105.15649403649104
+     ],
+     "targetSizeMm": [
+      12.851912772698041,
+      12.851912772698041
+     ],
+     "newActualFoilSizeMm": [
+      12.797812900612188,
+      13.137893966291983
+     ],
+     "actualAspect": 0.974114491519543,
+     "uvResampleXY": [
+      0.9881671284889205,
+      0.7980316957357907
+     ],
+     "sourceTitleUniformScale": 0.7818320546541748
+    }
+   }
+  },
+  "chapter-a2-trial02": {
+   "sourceAtlasFamily": "trialB",
+   "sourceMaterialName": "Trial Chapter spine • 07",
+   "newMaterialName": "Trial Chapter spine • 07",
+   "sourceUVTransform": [
+    0.12109375,
+    0.4921875,
+    0.876953125,
+    0.00390625
+   ],
+   "newUVTransformGLTF": [
+    0.12109375,
+    0.4921875,
+    0.876953125,
+    0.00390625
+   ],
+   "sourceCropPx": [
+    3592,
+    8,
+    496,
+    1008
+   ],
+   "actualScaleBefore": [
+    1.6765097341483248,
+    1.1656410826888377,
+    1.0965914325647224
+   ],
+   "actualScaleAfter": [
+    1.5424294304547002,
+    1.398300520767176,
+    1.445041236839948
+   ],
+   "sourceUniformTitleScale": 0.9200241424415361,
+   "stamps": {
+    "ordinal": {
+     "oldPhysicalBoxMm": [
+      -4.159084828563229,
+      108.339404249428,
+      4.159084828563229,
+      114.41785485247253
+     ],
+     "targetSizeMm": [
+      7.652916905480975,
+      5.592321303439282
+     ],
+     "newActualFoilSizeMm": [
+      7.652916905480975,
+      5.576002970230775
+     ],
+     "actualAspect": 1.3724736063338652,
+     "uvResampleXY": [
+      1.0,
+      0.7669438161311994
+     ],
+     "sourceTitleUniformScale": 0.9200241424415361
+    },
+    "title": {
+     "oldPhysicalBoxMm": [
+      -7.58629632509651,
+      -18.592891740161132,
+      7.58629632509651,
+      33.252693248528345
+     ],
+     "targetSizeMm": [
+      13.959151541608586,
+      47.699189868598815
+     ],
+     "newActualFoilSizeMm": [
+      13.959151541608586,
+      47.610469278601755
+     ],
+     "actualAspect": 0.2931950000308534,
+     "uvResampleXY": [
+      1.0,
+      0.7669438161311994
+     ],
+     "sourceTitleUniformScale": 0.9200241424415361
+    },
+    "emblem": {
+     "oldPhysicalBoxMm": [
+      -6.906153758189995,
+      -101.90339772855732,
+      7.134346419903997,
+      -87.60116352944286
+     ],
+     "targetSizeMm": [
+      13.03744400597335,
+      13.03744400597335
+     ],
+     "newActualFoilSizeMm": [
+      12.917599135801161,
+      12.86769830044048
+     ],
+     "actualAspect": 1.0038779923336385,
+     "uvResampleXY": [
+      1.0092776427656778,
+      0.7598937929800746
+     ],
+     "sourceTitleUniformScale": 0.9200241424415361
+    }
+   }
+  },
+  "chapter-a1-03": {
+   "sourceAtlasFamily": "dailyV30b",
+   "sourceMaterialName": "V16 • special collection | Chapter spine • 02",
+   "newMaterialName": "V16 • special collection | Chapter spine • 02",
+   "sourceUVTransform": [
+    0.12109375,
+    0.24609375,
+    0.251953125,
+    0.001953125
+   ],
+   "newUVTransformGLTF": [
+    0.12109375,
+    0.4921875,
+    0.251953125,
+    0.00390625
+   ],
+   "sourceCropPx": [
+    1032,
+    8,
+    496,
+    1008
+   ],
+   "actualScaleBefore": [
+    1.6818181276321411,
+    1.3645161390304565,
+    1.3645161390304565
+   ],
+   "actualScaleAfter": [
+    1.6554999122505307,
+    1.1937639695507734,
+    1.3911381159257936
+   ],
+   "sourceUniformTitleScale": 0.8748624771847627,
+   "stamps": {
+    "ordinal": {
+     "oldPhysicalBoxMm": [
+      -6.470190570126812,
+      126.405097554495,
+      6.24127537372433,
+      133.52061885117166
+     ],
+     "targetSizeMm": [
+      11.120784584287358,
+      6.225102588071479
+     ],
+     "newActualFoilSizeMm": [
+      11.160550549960508,
+      6.225102588071479
+     ],
+     "actualAspect": 1.792829980239413,
+     "uvResampleXY": [
+      0.8887705534905701,
+      1.0
+     ],
+     "sourceTitleUniformScale": 0.8748624771847627
+    },
+    "title": {
+     "oldPhysicalBoxMm": [
+      -8.517078950966532,
+      -20.927985819163244,
+      8.743769416238578,
+      38.5075190549484
+     ],
+     "targetSizeMm": [
+      15.10086856084363,
+      51.99789302689235
+     ],
+     "newActualFoilSizeMm": [
+      14.982451511841518,
+      51.99789302689237
+     ],
+     "actualAspect": 0.2881357424250414,
+     "uvResampleXY": [
+      0.8887705534905701,
+      1.0
+     ],
+     "sourceTitleUniformScale": 0.8748624771847627
+    },
+    "emblem": {
+     "oldPhysicalBoxMm": [
+      -8.290388485694486,
+      -118.87101618154324,
+      8.290388485694486,
+      -102.12861649378982
+     ],
+     "targetSizeMm": [
+      14.576426988550022,
+      14.576426988550022
+     ],
+     "newActualFoilSizeMm": [
+      14.53616538946005,
+      14.281115127462385
+     ],
+     "actualAspect": 1.017859267971813,
+     "uvResampleXY": [
+      0.8930917369149107,
+      0.9951615458460431
+     ],
+     "sourceTitleUniformScale": 0.8748624771847627
+    }
+   }
+  },
+  "chapter-a1-trial03": {
+   "sourceAtlasFamily": "trialB",
+   "sourceMaterialName": "Trial Chapter spine • 02",
+   "newMaterialName": "Trial Chapter spine • 02",
+   "sourceUVTransform": [
+    0.12109375,
+    0.4921875,
+    0.251953125,
+    0.00390625
+   ],
+   "newUVTransformGLTF": [
+    0.12109375,
+    0.4921875,
+    0.251953125,
+    0.00390625
+   ],
+   "sourceCropPx": [
+    1032,
+    8,
+    496,
+    1008
+   ],
+   "actualScaleBefore": [
+    1.2087550478821134,
+    1.04549191816663,
+    1.3982334787743107
+   ],
+   "actualScaleAfter": [
+    1.1318923887998007,
+    1.0982997381543556,
+    1.32284563125686
+   ],
+   "sourceUniformTitleScale": 0.9364117161562341,
+   "stamps": {
+    "ordinal": {
+     "oldPhysicalBoxMm": [
+      -3.9921474298170243,
+      96.85155354937082,
+      4.156673185986628,
+      102.94486540213597
+     ],
+     "targetSizeMm": [
+      7.630651097493998,
+      5.705848609122941
+     ],
+     "newActualFoilSizeMm": [
+      7.630651097493998,
+      5.727286730756134
+     ],
+     "actualAspect": 1.332332648288167,
+     "uvResampleXY": [
+      1.0,
+      0.8913877034725255
+     ],
+     "sourceTitleUniformScale": 0.9364117161562341
+    },
+    "title": {
+     "oldPhysicalBoxMm": [
+      -7.41235624594557,
+      -19.24202088484288,
+      7.573291578731539,
+      32.71145477238507
+     ],
+     "targetSizeMm": [
+      14.032736197218828,
+      48.64984330046595
+     ],
+     "newActualFoilSizeMm": [
+      14.032736197218828,
+      48.51346612958061
+     ],
+     "actualAspect": 0.2892544548298623,
+     "uvResampleXY": [
+      1.0,
+      0.8913877034725255
+     ],
+     "sourceTitleUniformScale": 0.9364117161562341
+    },
+    "emblem": {
+     "oldPhysicalBoxMm": [
+      -6.121388517607356,
+      -91.0789423204354,
+      6.284315316707873,
+      -78.57162024588179
+     ],
+     "targetSizeMm": [
+      11.66432763863143,
+      11.66432763863143
+     ],
+     "newActualFoilSizeMm": [
+      11.769412981170655,
+      11.791470989042224
+     ],
+     "actualAspect": 0.9981293251798636,
+     "uvResampleXY": [
+      1.004087272854217,
+      0.8877591894364604
+     ],
+     "sourceTitleUniformScale": 0.9364117161562341
+    }
+   }
+  },
+  "chapter-a1-04": {
+   "sourceAtlasFamily": "dailyV30b",
+   "sourceMaterialName": "V16 • special collection | Chapter spine • 03",
+   "newMaterialName": "V16 • special collection | Chapter spine • 03",
+   "sourceUVTransform": [
+    0.12109375,
+    0.24609375,
+    0.376953125,
+    0.001953125
+   ],
+   "newUVTransformGLTF": [
+    0.12109375,
+    0.4921875,
+    0.376953125,
+    0.00390625
+   ],
+   "sourceCropPx": [
+    1544,
+    8,
+    496,
+    1008
+   ],
+   "actualScaleBefore": [
+    2.159090995788574,
+    1.4290322065353394,
+    1.4290322065353394
+   ],
+   "actualScaleAfter": [
+    1.878953925981498,
+    1.0485535663646706,
+    1.1835971242519725
+   ],
+   "sourceUniformTitleScale": 0.733750829106132,
+   "stamps": {
+    "ordinal": {
+     "oldPhysicalBoxMm": [
+      -6.54037534211767,
+      132.38169216815905,
+      6.24434957478434,
+      139.83364440850707
+     ],
+     "targetSizeMm": [
+      9.380802507670674,
+      5.4678761348146585
+     ],
+     "newActualFoilSizeMm": [
+      9.580233741522278,
+      5.467876134814659
+     ],
+     "actualAspect": 1.7520941413657338,
+     "uvResampleXY": [
+      0.8431472354746022,
+      1.0
+     ],
+     "sourceTitleUniformScale": 0.733750829106132
+    },
+    "title": {
+     "oldPhysicalBoxMm": [
+      -8.60020397134902,
+      -20.60243847922836,
+      8.60020397134902,
+      38.5748047658964
+     ],
+     "targetSizeMm": [
+      12.620813588918384,
+      43.42135129532554
+     ],
+     "newActualFoilSizeMm": [
+      12.922713192413992,
+      43.42135129532555
+     ],
+     "actualAspect": 0.29761195372575067,
+     "uvResampleXY": [
+      0.8431472354746022,
+      1.0
+     ],
+     "sourceTitleUniformScale": 0.733750829106132
+    },
+    "emblem": {
+     "oldPhysicalBoxMm": [
+      -8.3063263330769,
+      -124.05303966424066,
+      8.3063263330769,
+      -107.83408742989104
+     ],
+     "targetSizeMm": [
+      12.04424260645928,
+      12.04424260645928
+     ],
+     "newActualFoilSizeMm": [
+      11.898787711349506,
+      12.222309421822956
+     ],
+     "actualAspect": 0.9735302307192615,
+     "uvResampleXY": [
+      0.8330965294261954,
+      1.012064275499178
+     ],
+     "sourceTitleUniformScale": 0.733750829106132
+    }
+   }
+  },
+  "chapter-a1-trial04": {
+   "sourceAtlasFamily": "trialB",
+   "sourceMaterialName": "Trial Chapter spine • 03",
+   "newMaterialName": "Trial Chapter spine • 03",
+   "sourceUVTransform": [
+    0.12109375,
+    0.4921875,
+    0.376953125,
+    0.00390625
+   ],
+   "newUVTransformGLTF": [
+    0.12109375,
+    0.4921875,
+    0.376953125,
+    0.00390625
+   ],
+   "sourceCropPx": [
+    1544,
+    8,
+    496,
+    1008
+   ],
+   "actualScaleBefore": [
+    1.2963730557867166,
+    0.9250470794306679,
+    1.3553659076063167
+   ],
+   "actualScaleAfter": [
+    1.2248943394233167,
+    0.9049768868322727,
+    1.1401154843977341
+   ],
+   "sourceUniformTitleScale": 0.9448625408833244,
+   "stamps": {
+    "ordinal": {
+     "oldPhysicalBoxMm": [
+      -4.104748810554783,
+      85.41011367195591,
+      4.104748810554783,
+      91.36896096297664
+     ],
+     "targetSizeMm": [
+      7.756846781657193,
+      5.630291592129563
+     ],
+     "newActualFoilSizeMm": [
+      7.7568467816571935,
+      5.829561749285048
+     ],
+     "actualAspect": 1.3306054752072078,
+     "uvResampleXY": [
+      1.0,
+      0.9658173005578132
+     ],
+     "sourceTitleUniformScale": 0.9448625408833244
+    },
+    "title": {
+     "oldPhysicalBoxMm": [
+      -7.604447629770791,
+      -19.86280722468743,
+      7.431846713221694,
+      31.78050860788408
+     ],
+     "targetSizeMm": [
+      14.207231278389436,
+      48.79583461720353
+     ],
+     "newActualFoilSizeMm": [
+      14.207231278389436,
+      48.857254091966006
+     ],
+     "actualAspect": 0.2907906214222884,
+     "uvResampleXY": [
+      1.0,
+      0.9658173005578132
+     ],
+     "sourceTitleUniformScale": 0.9448625408833244
+    },
+    "emblem": {
+     "oldPhysicalBoxMm": [
+      -5.16378083391282,
+      -80.30253027965244,
+      5.16378083391282,
+      -69.80361057217725
+     ],
+     "targetSizeMm": [
+      9.838748005253768,
+      9.838748005253768
+     ],
+     "newActualFoilSizeMm": [
+      9.758126158590958,
+      9.715934854695178
+     ],
+     "actualAspect": 1.004342485260221,
+     "uvResampleXY": [
+      1.008262021350465,
+      0.957903084819359
+     ],
+     "sourceTitleUniformScale": 0.9448625408833244
+    }
+   }
+  },
+  "chapter-a2-03": {
+   "sourceAtlasFamily": "dailyV30b",
+   "sourceMaterialName": "V16 • special collection | Chapter spine • 08",
+   "newMaterialName": "V16 • special collection | Chapter spine • 08",
+   "sourceUVTransform": [
+    0.12109375,
+    0.24609375,
+    0.001953125,
+    0.251953125
+   ],
+   "newUVTransformGLTF": [
+    0.12109375,
+    0.4921875,
+    0.001953125,
+    0.50390625
+   ],
+   "sourceCropPx": [
+    8,
+    1032,
+    496,
+    1008
+   ],
+   "actualScaleBefore": [
+    1.8409091234207153,
+    1.3645161390304565,
+    1.3645161390304565
+   ],
+   "actualScaleAfter": [
+    1.6765097341483248,
+    1.165641082800446,
+    1.0965914325647224
+   ],
+   "sourceUniformTitleScale": 0.8542523239253739,
+   "stamps": {
+    "ordinal": {
+     "oldPhysicalBoxMm": [
+      -6.330527930012268,
+      126.405097554495,
+      6.581097279113225,
+      133.52061885117166
+     ],
+     "targetSizeMm": [
+      11.029785840548893,
+      6.078450603626528
+     ],
+     "newActualFoilSizeMm": [
+      11.073995575811974,
+      6.0784506036265356
+     ],
+     "actualAspect": 1.8218451210584796,
+     "uvResampleXY": [
+      0.9380207372410264,
+      1.0
+     ],
+     "sourceTitleUniformScale": 0.8542523239253739
+    },
+    "title": {
+     "oldPhysicalBoxMm": [
+      -8.57834653554707,
+      -20.927985819163244,
+      8.57834653554707,
+      38.5075190549484
+     ],
+     "targetSizeMm": [
+      14.656144926856529,
+      50.772918162387754
+     ],
+     "newActualFoilSizeMm": [
+      14.720642745000507,
+      50.77291816238777
+     ],
+     "actualAspect": 0.28993099624329766,
+     "uvResampleXY": [
+      0.9380207372410264,
+      1.0
+     ],
+     "sourceTitleUniformScale": 0.8542523239253739
+    },
+    "emblem": {
+     "oldPhysicalBoxMm": [
+      -8.330212365237381,
+      -118.87101618154324,
+      8.330212365237381,
+      -102.12861649378982
+     ],
+     "targetSizeMm": [
+      14.267177228339657,
+      14.267177228339657
+     ],
+     "newActualFoilSizeMm": [
+      14.268692839807994,
+      14.302233841350812
+     ],
+     "actualAspect": 0.9976548417600442,
+     "uvResampleXY": [
+      0.9403255961108371,
+      0.9975488714979754
+     ],
+     "sourceTitleUniformScale": 0.8542523239253739
+    }
+   }
+  },
+  "chapter-a2-trial03": {
+   "sourceAtlasFamily": "trialB",
+   "sourceMaterialName": "Trial Chapter spine • 08",
+   "newMaterialName": "Trial Chapter spine • 08",
+   "sourceUVTransform": [
+    0.12109375,
+    0.4921875,
+    0.001953125,
+    0.50390625
+   ],
+   "newUVTransformGLTF": [
+    0.12109375,
+    0.4921875,
+    0.001953125,
+    0.50390625
+   ],
+   "sourceCropPx": [
+    8,
+    1032,
+    496,
+    1008
+   ],
+   "actualScaleBefore": [
+    0.678836817205005,
+    1.0822868957632423,
+    1.1696751446332727
+   ],
+   "actualScaleAfter": [
+    1.1904581725225973,
+    1.1658010645675316,
+    1.0067156397105832
+   ],
+   "sourceUniformTitleScale": 1.0,
+   "stamps": {
+    "ordinal": {
+     "oldPhysicalBoxMm": [
+      -3.982016598195208,
+      100.26014110621716,
+      3.982016598195208,
+      106.23591325600896
+     ],
+     "targetSizeMm": [
+      7.964033196390416,
+      5.975772149791794
+     ],
+     "newActualFoilSizeMm": [
+      7.863436917293859,
+      6.436889849735621
+     ],
+     "actualAspect": 1.2216205498089778,
+     "uvResampleXY": [
+      0.5702315569530179,
+      0.9283632762547958
+     ],
+     "sourceTitleUniformScale": 1.0
+    },
+    "title": {
+     "oldPhysicalBoxMm": [
+      -7.265727107126183,
+      -18.923262203478355,
+      7.265727107126183,
+      32.86673851021041
+     ],
+     "targetSizeMm": [
+      14.531454214252365,
+      51.79000071368877
+     ],
+     "newActualFoilSizeMm": [
+      14.600311429674235,
+      52.21030537443626
+     ],
+     "actualAspect": 0.2796442450387005,
+     "uvResampleXY": [
+      0.5702315569530179,
+      0.9283632762547958
+     ],
+     "sourceTitleUniformScale": 1.0
+    },
+    "emblem": {
+     "oldPhysicalBoxMm": [
+      -4.520963945162923,
+      -92.29244490649478,
+      4.520963945162923,
+      -83.3287870152588
+     ],
+     "targetSizeMm": [
+      9.002707830764363,
+      9.002707830764363
+     ],
+     "newActualFoilSizeMm": [
+      9.159719609908795,
+      9.297729423769084
+     ],
+     "actualAspect": 0.9851566110853391,
+     "uvResampleXY": [
+      0.5677581335969808,
+      0.9324076664176068
+     ],
+     "sourceTitleUniformScale": 1.0
+    }
+   }
+  },
+  "chapter-a2-04": {
+   "sourceAtlasFamily": "dailyV30b",
+   "sourceMaterialName": "V16 • special collection | Chapter spine • 09",
+   "newMaterialName": "V16 • special collection | Chapter spine • 09",
+   "sourceUVTransform": [
+    0.12109375,
+    0.24609375,
+    0.126953125,
+    0.251953125
+   ],
+   "newUVTransformGLTF": [
+    0.12109375,
+    0.4921875,
+    0.126953125,
+    0.50390625
+   ],
+   "sourceCropPx": [
+    520,
+    1032,
+    496,
+    1008
+   ],
+   "actualScaleBefore": [
+    1.6363636255264282,
+    1.4290322065353394,
+    1.4290322065353394
+   ],
+   "actualScaleAfter": [
+    1.76599201015387,
+    1.1623290404689997,
+    1.0629790924150508
+   ],
+   "sourceUniformTitleScale": 0.8133679808987956,
+   "stamps": {
+    "ordinal": {
+     "oldPhysicalBoxMm": [
+      -6.295320715852938,
+      131.94334203637388,
+      6.295320715852938,
+      139.83364440850707
+     ],
+     "targetSizeMm": [
+      10.240824599527329,
+      6.417719309102951
+     ],
+     "newActualFoilSizeMm": [
+      10.214920519039309,
+      6.061179347486146
+     ],
+     "actualAspect": 1.6853024689454064,
+     "uvResampleXY": [
+      0.7536646657844718,
+      1.0
+     ],
+     "sourceTitleUniformScale": 0.8133679808987956
+    },
+    "title": {
+     "oldPhysicalBoxMm": [
+      -8.507451541664441,
+      -20.60243847922836,
+      8.507451541664441,
+      38.5748047658964
+     ],
+     "targetSizeMm": [
+      13.839377366075905,
+      48.13287485344402
+     ],
+     "newActualFoilSizeMm": [
+      14.068783139497842,
+      48.13287485344402
+     ],
+     "actualAspect": 0.292290522482498,
+     "uvResampleXY": [
+      0.7536646657844718,
+      1.0
+     ],
+     "sourceTitleUniformScale": 0.8133679808987956
+    },
+    "emblem": {
+     "oldPhysicalBoxMm": [
+      -8.286887840078526,
+      -124.49138979602584,
+      8.507451541664441,
+      -107.39573773838953
+     ],
+     "targetSizeMm": [
+      13.781972202642448,
+      13.781972202642448
+     ],
+     "newActualFoilSizeMm": [
+      13.828410889248195,
+      13.548516392763801
+     ],
+     "actualAspect": 1.020658682350924,
+     "uvResampleXY": [
+      0.760395480853776,
+      0.9911482705529141
+     ],
+     "sourceTitleUniformScale": 0.8133679808987956
+    }
+   }
+  },
+  "chapter-a2-trial04": {
+   "sourceAtlasFamily": "trialB",
+   "sourceMaterialName": "Trial Chapter spine • 09",
+   "newMaterialName": "Trial Chapter spine • 09",
+   "sourceUVTransform": [
+    0.12109375,
+    0.4921875,
+    0.126953125,
+    0.50390625
+   ],
+   "newUVTransformGLTF": [
+    0.12109375,
+    0.4921875,
+    0.126953125,
+    0.50390625
+   ],
+   "sourceCropPx": [
+    520,
+    1032,
+    496,
+    1008
+   ],
+   "actualScaleBefore": [
+    1.6559159614697272,
+    0.9730282689166848,
+    1.2820901328633882
+   ],
+   "actualScaleAfter": [
+    1.759378388017048,
+    0.9568003083369824,
+    1.0561949503664922
+   ],
+   "sourceUniformTitleScale": 0.9833222105686922,
+   "stamps": {
+    "ordinal": {
+     "oldPhysicalBoxMm": [
+      -4.107995803688615,
+      90.13871638270864,
+      4.107995803688615,
+      96.10816994659211
+     ],
+     "targetSizeMm": [
+      8.078967029380001,
+      5.869896274325058
+     ],
+     "newActualFoilSizeMm": [
+      8.246885709861129,
+      5.869896274325058
+     ],
+     "actualAspect": 1.4049457306312259,
+     "uvResampleXY": [
+      0.9254967293213197,
+      1.0
+     ],
+     "sourceTitleUniformScale": 0.9833222105686922
+    },
+    "title": {
+     "oldPhysicalBoxMm": [
+      -7.4931084009173015,
+      -19.69917982279288,
+      7.4931084009173015,
+      32.23503946087193
+     ],
+     "targetSizeMm": [
+      14.736279833641678,
+      51.068071310172485
+     ],
+     "newActualFoilSizeMm": [
+      14.973983924026992,
+      51.06807131017248
+     ],
+     "actualAspect": 0.29321616305184917,
+     "uvResampleXY": [
+      0.9254967293213197,
+      1.0
+     ],
+     "sourceTitleUniformScale": 0.9833222105686922
+    },
+    "emblem": {
+     "oldPhysicalBoxMm": [
+      -7.046710120877969,
+      -85.9600988879902,
+      7.046710120877969,
+      -71.93188631054542
+     ],
+     "targetSizeMm": [
+      13.826275904234373,
+      13.826275904234373
+     ],
+     "newActualFoilSizeMm": [
+      14.016095689569108,
+      13.500758483053673
+     ],
+     "actualAspect": 1.0381709818127842,
+     "uvResampleXY": [
+      0.9233531954077346,
+      1.0023214669362122
+     ],
+     "sourceTitleUniformScale": 0.9833222105686922
+    }
+   }
+  },
+  "chapter-a1-05": {
+   "sourceAtlasFamily": "dailyV30b",
+   "sourceMaterialName": "V16 • special collection | Chapter spine • 04",
+   "newMaterialName": "V16 • special collection | Chapter spine • 04",
+   "sourceUVTransform": [
+    0.12109375,
+    0.24609375,
+    0.501953125,
+    0.001953125
+   ],
+   "newUVTransformGLTF": [
+    0.12109375,
+    0.4921875,
+    0.501953125,
+    0.00390625
+   ],
+   "sourceCropPx": [
+    2056,
+    8,
+    496,
+    1008
+   ],
+   "actualScaleBefore": [
+    1.4772727489471436,
+    1.3419355154037476,
+    1.3419355154037476
+   ],
+   "actualScaleAfter": [
+    1.555689828079407,
+    1.2706535671753334,
+    0.839419717969101
+   ],
+   "sourceUniformTitleScale": 0.9468812417510483,
+   "stamps": {
+    "ordinal": {
+     "oldPhysicalBoxMm": [
+      -6.286498272571524,
+      124.31328943971258,
+      6.286498272571524,
+      131.72269346295084
+     ],
+     "targetSizeMm": [
+      11.90513458119669,
+      7.015825682159063
+     ],
+     "newActualFoilSizeMm": [
+      11.96991457079026,
+      7.015825682159061
+     ],
+     "actualAspect": 1.706130555841664,
+     "uvResampleXY": [
+      0.8991521508210678,
+      1.0
+     ],
+     "sourceTitleUniformScale": 0.9468812417510483
+    },
+    "title": {
+     "oldPhysicalBoxMm": [
+      -8.46890837077154,
+      -20.993293348429784,
+      8.46890837077154,
+      38.281912602198915
+     ],
+     "targetSizeMm": [
+      16.038100948784006,
+      56.12658061558043
+     ],
+     "newActualFoilSizeMm": [
+      16.17605722809693,
+      56.12658061558042
+     ],
+     "actualAspect": 0.2882067115203264,
+     "uvResampleXY": [
+      0.8991521508210678,
+      1.0
+     ],
+     "sourceTitleUniformScale": 0.9468812417510483
+    },
+    "emblem": {
+     "oldPhysicalBoxMm": [
+      -8.272222216795173,
+      -117.31551897332089,
+      8.272222216795173,
+      -100.43854645020545
+     ],
+     "targetSizeMm": [
+      15.822273184771278,
+      15.822273184771278
+     ],
+     "newActualFoilSizeMm": [
+      15.756677694540794,
+      15.590720997719899
+     ],
+     "actualAspect": 1.0106445812765918,
+     "uvResampleXY": [
+      0.9081432622035741,
+      0.9900994570386509
+     ],
+     "sourceTitleUniformScale": 0.9468812417510483
+    }
+   }
+  },
+  "chapter-a1-trial05": {
+   "sourceAtlasFamily": "trialB",
+   "sourceMaterialName": "Trial Chapter spine • 04",
+   "newMaterialName": "Trial Chapter spine • 04",
+   "sourceUVTransform": [
+    0.12109375,
+    0.4921875,
+    0.501953125,
+    0.00390625
+   ],
+   "newUVTransformGLTF": [
+    0.12109375,
+    0.4921875,
+    0.501953125,
+    0.00390625
+   ],
+   "sourceCropPx": [
+    2056,
+    8,
+    496,
+    1008
+   ],
+   "actualScaleBefore": [
+    0.7747877431833535,
+    1.0274020366634657,
+    1.3475195401356426
+   ],
+   "actualScaleAfter": [
+    1.2210218408424676,
+    1.1807234833480584,
+    0.9435360270197167
+   ],
+   "sourceUniformTitleScale": 1.0,
+   "stamps": {
+    "ordinal": {
+     "oldPhysicalBoxMm": [
+      -4.0281200812487,
+      95.17575568172413,
+      4.0281200812487,
+      101.16363650488205
+     ],
+     "targetSizeMm": [
+      8.0562401624974,
+      5.987880823157923
+     ],
+     "newActualFoilSizeMm": [
+      8.065321774184815,
+      6.157100565493451
+     ],
+     "actualAspect": 1.309922046650611,
+     "uvResampleXY": [
+      0.6345404457702196,
+      0.870146186768612
+     ],
+     "sourceTitleUniformScale": 1.0
+    },
+    "title": {
+     "oldPhysicalBoxMm": [
+      -7.34532741747407,
+      -19.224232428912945,
+      7.34532741747407,
+      32.46060811800666
+     ],
+     "targetSizeMm": [
+      14.69065483494814,
+      51.6848405469196
+     ],
+     "newActualFoilSizeMm": [
+      14.650020825349593,
+      52.15424053006208
+     ],
+     "actualAspect": 0.2808979802304899,
+     "uvResampleXY": [
+      0.6345404457702196,
+      0.870146186768612
+     ],
+     "sourceTitleUniformScale": 1.0
+    },
+    "emblem": {
+     "oldPhysicalBoxMm": [
+      -5.363247153492022,
+      -88.55757161402325,
+      5.363247153492022,
+      -78.15756934523166
+     ],
+     "targetSizeMm": [
+      10.561986798363934,
+      10.561986798363934
+     ],
+     "newActualFoilSizeMm": [
+      10.392057524514614,
+      10.503288472399518
+     ],
+     "actualAspect": 0.9894098930847043,
+     "uvResampleXY": [
+      0.6248087790331771,
+      0.8836990896507445
+     ],
+     "sourceTitleUniformScale": 1.0
+    }
+   }
+  },
+  "chapter-a1-ex": {
+   "sourceAtlasFamily": "dailyV30b",
+   "sourceMaterialName": "V16 • special collection | Chapter spine • 05",
+   "newMaterialName": "V16 • special collection | Chapter spine • 05",
+   "sourceUVTransform": [
+    0.12109375,
+    0.24609375,
+    0.626953125,
+    0.001953125
+   ],
+   "newUVTransformGLTF": [
+    0.12109375,
+    0.4921875,
+    0.626953125,
+    0.00390625
+   ],
+   "sourceCropPx": [
+    2568,
+    8,
+    496,
+    1008
+   ],
+   "actualScaleBefore": [
+    1.5909091234207153,
+    1.35161292552948,
+    1.35161292552948
+   ],
+   "actualScaleAfter": [
+    1.6269076703733234,
+    1.194312016878883,
+    0.8932371546923649
+   ],
+   "sourceUniformTitleScale": 0.883619854708791,
+   "stamps": {
+    "title": {
+     "oldPhysicalBoxMm": [
+      -11.012614619577736,
+      1.658408020923197,
+      11.22129913937897,
+      15.754876198770383
+     ],
+     "targetSizeMm": [
+      19.646327645297113,
+      12.455919163216427
+     ],
+     "newActualFoilSizeMm": [
+      19.73651450605567,
+      12.455919163216425
+     ],
+     "actualAspect": 1.5845088786654598,
+     "uvResampleXY": [
+      0.8640680194035386,
+      1.0
+     ],
+     "sourceTitleUniformScale": 0.883619854708791
+    },
+    "emblem": {
+     "oldPhysicalBoxMm": [
+      -7.62782285339095,
+      -116.50313526312746,
+      7.627822853390949,
+      -103.23587042688138
+     ],
+     "targetSizeMm": [
+      13.480191442915412,
+      11.723218626986817
+     ],
+     "newActualFoilSizeMm": [
+      13.403649609806333,
+      11.72321862698682
+     ],
+     "actualAspect": 1.1433421175777754,
+     "uvResampleXY": [
+      0.8640680194035386,
+      1.0
+     ],
+     "sourceTitleUniformScale": 0.883619854708791
+    }
+   }
+  },
+  "chapter-a2-05": {
+   "sourceAtlasFamily": "dailyV30b",
+   "sourceMaterialName": "V16 • special collection | Chapter spine • 10",
+   "newMaterialName": "V16 • special collection | Chapter spine • 10",
+   "sourceUVTransform": [
+    0.12109375,
+    0.24609375,
+    0.251953125,
+    0.251953125
+   ],
+   "newUVTransformGLTF": [
+    0.12109375,
+    0.4921875,
+    0.251953125,
+    0.50390625
+   ],
+   "sourceCropPx": [
+    1032,
+    1032,
+    496,
+    1008
+   ],
+   "actualScaleBefore": [
+    2.1818182468414307,
+    1.3419355154037476,
+    1.3419355154037476
+   ],
+   "actualScaleAfter": [
+    1.8589350863686331,
+    1.2737413044211576,
+    1.1041567367805225
+   ],
+   "sourceUniformTitleScale": 0.8520118891936905,
+   "stamps": {
+    "ordinal": {
+     "oldPhysicalBoxMm": [
+      -6.310079504984011,
+      124.31328943971258,
+      6.310079504984011,
+      131.72269346295084
+     ],
+     "targetSizeMm": [
+      10.75252552000763,
+      6.312900319638567
+     ],
+     "newActualFoilSizeMm": [
+      10.75252552000763,
+      6.251443919595729
+     ],
+     "actualAspect": 1.720006714977134,
+     "uvResampleXY": [
+      1.0,
+      0.8976273358543871
+     ],
+     "sourceTitleUniformScale": 0.8520118891936905
+    },
+    "title": {
+     "oldPhysicalBoxMm": [
+      -8.690732344235515,
+      -20.993293348429784,
+      8.690732344235515,
+      38.281912602198915
+     ],
+     "targetSizeMm": [
+      14.809214566177625,
+      50.50318020434025
+     ],
+     "newActualFoilSizeMm": [
+      14.809214566177625,
+      50.792961647956034
+     ],
+     "actualAspect": 0.2915603675331967,
+     "uvResampleXY": [
+      1.0,
+      0.8976273358543871
+     ],
+     "sourceTitleUniformScale": 0.8520118891936905
+    },
+    "emblem": {
+     "oldPhysicalBoxMm": [
+      -8.096790176192162,
+      -117.31551897332089,
+      8.393761260213838,
+      -100.85017959360279
+     ],
+     "targetSizeMm": [
+      14.039401288786545,
+      14.039401288786545
+     ],
+     "newActualFoilSizeMm": [
+      14.050145883178002,
+      14.065746856897107
+     ],
+     "actualAspect": 0.9988908535125915,
+     "uvResampleXY": [
+      0.9992352681259827,
+      0.8983143054366405
+     ],
+     "sourceTitleUniformScale": 0.8520118891936905
+    }
+   }
+  },
+  "chapter-a2-trial05": {
+   "sourceAtlasFamily": "trialB",
+   "sourceMaterialName": "Trial Chapter spine • 10",
+   "newMaterialName": "Trial Chapter spine • 10",
+   "sourceUVTransform": [
+    0.12109375,
+    0.4921875,
+    0.251953125,
+    0.50390625
+   ],
+   "newUVTransformGLTF": [
+    0.12109375,
+    0.4921875,
+    0.251953125,
+    0.50390625
+   ],
+   "sourceCropPx": [
+    1032,
+    1032,
+    496,
+    1008
+   ],
+   "actualScaleBefore": [
+    0.9968640170750941,
+    1.064878431005601,
+    1.4105121873570592
+   ],
+   "actualScaleAfter": [
+    1.3906266178844828,
+    1.0191778136491623,
+    1.2911218684383914
+   ],
+   "sourceUniformTitleScale": 0.9570837233379945,
+   "stamps": {
+    "ordinal": {
+     "oldPhysicalBoxMm": [
+      -4.106445693513909,
+      98.64746784936057,
+      3.9707607948283448,
+      104.85376772853978
+     ],
+     "targetSizeMm": [
+      7.730562860032412,
+      5.939948596516986
+     ],
+     "newActualFoilSizeMm": [
+      7.6623888799241335,
+      5.9399485965169845
+     ],
+     "actualAspect": 1.2899756210713909,
+     "uvResampleXY": [
+      0.6860808737972506,
+      1.0
+     ],
+     "sourceTitleUniformScale": 0.9570837233379945
+    },
+    "title": {
+     "oldPhysicalBoxMm": [
+      -7.42184605911411,
+      -18.94553070959016,
+      7.42184605911411,
+      32.66472774542374
+     ],
+     "targetSizeMm": [
+      14.206656120596708,
+      49.39533832456092
+     ],
+     "newActualFoilSizeMm": [
+      14.0848484164137,
+      49.39533832456091
+     ],
+     "actualAspect": 0.2851452969886891,
+     "uvResampleXY": [
+      0.6860808737972506,
+      1.0
+     ],
+     "sourceTitleUniformScale": 0.9570837233379945
+    },
+    "emblem": {
+     "oldPhysicalBoxMm": [
+      -4.913961761488491,
+      -91.46122588399516,
+      5.048327995346295,
+      -81.33515864433572
+     ],
+     "targetSizeMm": [
+      9.612800262139366,
+      9.612800262139366
+     ],
+     "newActualFoilSizeMm": [
+      9.564188185865508,
+      9.378865577011126
+     ],
+     "actualAspect": 1.0197595975049085,
+     "uvResampleXY": [
+      0.6916973810182856,
+      0.9918801091703329
+     ],
+     "sourceTitleUniformScale": 0.9570837233379945
+    }
+   }
+  },
+  "chapter-a2-trial06": {
+   "sourceAtlasFamily": "trialB",
+   "sourceMaterialName": "Trial Chapter spine • 11",
+   "newMaterialName": "Trial Chapter spine • 11",
+   "sourceUVTransform": [
+    0.12109375,
+    0.4921875,
+    0.376953125,
+    0.50390625
+   ],
+   "newUVTransformGLTF": [
+    0.12109375,
+    0.4921875,
+    0.376953125,
+    0.50390625
+   ],
+   "sourceCropPx": [
+    1544,
+    1032,
+    496,
+    1008
+   ],
+   "actualScaleBefore": [
+    1.2900574652211652,
+    1.1451032021859386,
+    0.9601555945583822
+   ],
+   "actualScaleAfter": [
+    1.2025217594171123,
+    1.1610777811571724,
+    0.9497559221444377
+   ],
+   "sourceUniformTitleScale": 0.9321458863934825,
+   "stamps": {
+    "ordinal": {
+     "oldPhysicalBoxMm": [
+      -4.260664394430074,
+      106.43053043631791,
+      4.084751547617097,
+      112.40188247018698
+     ],
+     "targetSizeMm": [
+      7.779145140621861,
+      5.566171234578406
+     ],
+     "newActualFoilSizeMm": [
+      7.7791451406218615,
+      6.054654424822118
+     ],
+     "actualAspect": 1.2848206676717817,
+     "uvResampleXY": [
+      1.0,
+      0.9193210452703815
+     ],
+     "sourceTitleUniformScale": 0.9321458863934825
+    },
+    "title": {
+     "oldPhysicalBoxMm": [
+      -7.5674007492509965,
+      -18.616552098449233,
+      7.5674007492509965,
+      33.369312601183324
+     ],
+     "targetSizeMm": [
+      14.107842958210547,
+      48.45840993037064
+     ],
+     "newActualFoilSizeMm": [
+      13.947737534143656,
+      48.437215149006235
+     ],
+     "actualAspect": 0.2879549844316311,
+     "uvResampleXY": [
+      1.0,
+      0.9193210452703815
+     ],
+     "sourceTitleUniformScale": 0.9321458863934825
+    },
+    "emblem": {
+     "oldPhysicalBoxMm": [
+      -6.880360549196698,
+      -99.75666639846423,
+      6.880360549196698,
+      -86.05768479040215
+     ],
+     "targetSizeMm": [
+      12.798192111164512,
+      12.798192111164512
+     ],
+     "newActualFoilSizeMm": [
+      12.82699956567541,
+      12.821619346281835
+     ],
+     "actualAspect": 1.0004196208956346,
+     "uvResampleXY": [
+      0.9977541548697028,
+      0.9213903452904548
+     ],
+     "sourceTitleUniformScale": 0.9321458863934825
+    }
+   }
+  },
+  "chapter-a2-ex": {
+   "sourceAtlasFamily": "dailyV30b",
+   "sourceMaterialName": "V16 • special collection | Chapter spine • 12",
+   "newMaterialName": "V16 • special collection | Chapter spine • 12",
+   "sourceUVTransform": [
+    0.12109375,
+    0.24609375,
+    0.501953125,
+    0.251953125
+   ],
+   "newUVTransformGLTF": [
+    0.12109375,
+    0.4921875,
+    0.501953125,
+    0.50390625
+   ],
+   "sourceCropPx": [
+    2056,
+    1032,
+    496,
+    1008
+   ],
+   "actualScaleBefore": [
+    1.454545497894287,
+    1.3935483694076538,
+    1.3935483694076538
+   ],
+   "actualScaleAfter": [
+    1.4081336653173964,
+    1.2328094341743496,
+    1.4021569807957401
+   ],
+   "sourceUniformTitleScale": 0.8846549292712184,
+   "stamps": {
+    "title": {
+     "oldPhysicalBoxMm": [
+      -11.016848213012233,
+      1.709862157810278,
+      11.016848213012233,
+      15.816224959745057
+     ],
+     "targetSizeMm": [
+      19.492218153348173,
+      12.479263386819758
+     ],
+     "newActualFoilSizeMm": [
+      19.49480729062745,
+      12.47926338681976
+     ],
+     "actualAspect": 1.5621761226081106,
+     "uvResampleXY": [
+      0.9138129967735689,
+      1.0
+     ],
+     "sourceTitleUniformScale": 0.8846549292712184
+    },
+    "emblem": {
+     "oldPhysicalBoxMm": [
+      -7.562179423599005,
+      -119.69032190304188,
+      7.562179423599005,
+      -106.8663547241051
+     ],
+     "targetSizeMm": [
+      13.379838606240481,
+      11.344785777658746
+     ],
+     "newActualFoilSizeMm": [
+      13.50296380203327,
+      11.344785777658743
+     ],
+     "actualAspect": 1.190235238167707,
+     "uvResampleXY": [
+      0.9138129967735689,
+      1.0
+     ],
+     "sourceTitleUniformScale": 0.8846549292712184
+    }
+   }
+  }
+ },
+ "archiveRoots": {
+  "chapter-a1-02": {
+   "sourceSpineMaterial": "V16 • special collection | Chapter spine • 01",
+   "neutralSpineMaterial": "Archive neutral spine | chapter-a1-02",
+   "sourceSpineUVTransform": [
+    0.12109375,
+    0.24609375,
+    0.126953125,
+    0.001953125
+   ],
+   "newSpineUVTransformGLTF": [
+    0.12109375,
+    0.4921875,
+    0.126953125,
+    0.00390625
+   ],
+   "sourceCoverMaterial": "V16 • special collection | Chapter cover • 01",
+   "neutralCoverMaterial": "Archive neutral cover | chapter-a1-02",
+   "sourceCoverUVTransformGLTF": [
+    0.244140625,
+    0.244140625,
+    0.2529296875,
+    0.0029296875
+   ],
+   "frontCoverUVUnchanged": true,
+   "heroExcluded": true,
+   "geometryUV1Unchanged": true
+  },
+  "chapter-a1-03": {
+   "sourceSpineMaterial": "V16 • special collection | Chapter spine • 02",
+   "neutralSpineMaterial": "Archive neutral spine | chapter-a1-03",
+   "sourceSpineUVTransform": [
+    0.12109375,
+    0.24609375,
+    0.251953125,
+    0.001953125
+   ],
+   "newSpineUVTransformGLTF": [
+    0.12109375,
+    0.4921875,
+    0.251953125,
+    0.00390625
+   ],
+   "sourceCoverMaterial": "V16 • special collection | Chapter cover • 02",
+   "neutralCoverMaterial": "Archive neutral cover | chapter-a1-03",
+   "sourceCoverUVTransformGLTF": [
+    0.244140625,
+    0.244140625,
+    0.5029296875,
+    0.0029296875
+   ],
+   "frontCoverUVUnchanged": true,
+   "heroExcluded": true,
+   "geometryUV1Unchanged": true
+  },
+  "chapter-a1-04": {
+   "sourceSpineMaterial": "V16 • special collection | Chapter spine • 03",
+   "neutralSpineMaterial": "Archive neutral spine | chapter-a1-04",
+   "sourceSpineUVTransform": [
+    0.12109375,
+    0.24609375,
+    0.376953125,
+    0.001953125
+   ],
+   "newSpineUVTransformGLTF": [
+    0.12109375,
+    0.4921875,
+    0.376953125,
+    0.00390625
+   ],
+   "sourceCoverMaterial": "V16 • special collection | Chapter cover • 03",
+   "neutralCoverMaterial": "Archive neutral cover | chapter-a1-04",
+   "sourceCoverUVTransformGLTF": [
+    0.244140625,
+    0.244140625,
+    0.7529296875,
+    0.0029296875
+   ],
+   "frontCoverUVUnchanged": true,
+   "heroExcluded": true,
+   "geometryUV1Unchanged": true
+  },
+  "chapter-a1-05": {
+   "sourceSpineMaterial": "V16 • special collection | Chapter spine • 04",
+   "neutralSpineMaterial": "Archive neutral spine | chapter-a1-05",
+   "sourceSpineUVTransform": [
+    0.12109375,
+    0.24609375,
+    0.501953125,
+    0.001953125
+   ],
+   "newSpineUVTransformGLTF": [
+    0.12109375,
+    0.4921875,
+    0.501953125,
+    0.00390625
+   ],
+   "sourceCoverMaterial": "V16 • special collection | Chapter cover • 04",
+   "neutralCoverMaterial": "Archive neutral cover | chapter-a1-05",
+   "sourceCoverUVTransformGLTF": [
+    0.244140625,
+    0.244140625,
+    0.0029296875,
+    0.2529296875
+   ],
+   "frontCoverUVUnchanged": true,
+   "heroExcluded": true,
+   "geometryUV1Unchanged": true
+  },
+  "chapter-a1-ex": {
+   "sourceSpineMaterial": "V16 • special collection | Chapter spine • 05",
+   "neutralSpineMaterial": "Archive neutral spine | chapter-a1-ex",
+   "sourceSpineUVTransform": [
+    0.12109375,
+    0.24609375,
+    0.626953125,
+    0.001953125
+   ],
+   "newSpineUVTransformGLTF": [
+    0.12109375,
+    0.4921875,
+    0.626953125,
+    0.00390625
+   ],
+   "sourceCoverMaterial": "V16 • special collection | Chapter cover • 05",
+   "neutralCoverMaterial": "Archive neutral cover | chapter-a1-ex",
+   "sourceCoverUVTransformGLTF": [
+    0.244140625,
+    0.244140625,
+    0.2529296875,
+    0.2529296875
+   ],
+   "frontCoverUVUnchanged": true,
+   "heroExcluded": true,
+   "geometryUV1Unchanged": true
+  },
+  "chapter-a2-01": {
+   "sourceSpineMaterial": "V16 • special collection | Chapter spine • 06",
+   "neutralSpineMaterial": "Archive neutral spine | chapter-a2-01",
+   "sourceSpineUVTransform": [
+    0.12109375,
+    0.24609375,
+    0.751953125,
+    0.001953125
+   ],
+   "newSpineUVTransformGLTF": [
+    0.12109375,
+    0.4921875,
+    0.751953125,
+    0.00390625
+   ],
+   "sourceCoverMaterial": "V16 • special collection | Chapter cover • 06",
+   "neutralCoverMaterial": "Archive neutral cover | chapter-a2-01",
+   "sourceCoverUVTransformGLTF": [
+    0.244140625,
+    0.244140625,
+    0.5029296875,
+    0.2529296875
+   ],
+   "frontCoverUVUnchanged": true,
+   "heroExcluded": true,
+   "geometryUV1Unchanged": true
+  },
+  "chapter-a2-02": {
+   "sourceSpineMaterial": "V16 • special collection | Chapter spine • 07",
+   "neutralSpineMaterial": "Archive neutral spine | chapter-a2-02",
+   "sourceSpineUVTransform": [
+    0.12109375,
+    0.24609375,
+    0.876953125,
+    0.001953125
+   ],
+   "newSpineUVTransformGLTF": [
+    0.12109375,
+    0.4921875,
+    0.876953125,
+    0.00390625
+   ],
+   "sourceCoverMaterial": "V16 • special collection | Chapter cover • 07",
+   "neutralCoverMaterial": "Archive neutral cover | chapter-a2-02",
+   "sourceCoverUVTransformGLTF": [
+    0.244140625,
+    0.244140625,
+    0.7529296875,
+    0.2529296875
+   ],
+   "frontCoverUVUnchanged": true,
+   "heroExcluded": true,
+   "geometryUV1Unchanged": true
+  },
+  "chapter-a2-03": {
+   "sourceSpineMaterial": "V16 • special collection | Chapter spine • 08",
+   "neutralSpineMaterial": "Archive neutral spine | chapter-a2-03",
+   "sourceSpineUVTransform": [
+    0.12109375,
+    0.24609375,
+    0.001953125,
+    0.251953125
+   ],
+   "newSpineUVTransformGLTF": [
+    0.12109375,
+    0.4921875,
+    0.001953125,
+    0.50390625
+   ],
+   "sourceCoverMaterial": "V16 • special collection | Chapter cover • 08",
+   "neutralCoverMaterial": "Archive neutral cover | chapter-a2-03",
+   "sourceCoverUVTransformGLTF": [
+    0.244140625,
+    0.244140625,
+    0.0029296875,
+    0.5029296875
+   ],
+   "frontCoverUVUnchanged": true,
+   "heroExcluded": true,
+   "geometryUV1Unchanged": true
+  },
+  "chapter-a2-04": {
+   "sourceSpineMaterial": "V16 • special collection | Chapter spine • 09",
+   "neutralSpineMaterial": "Archive neutral spine | chapter-a2-04",
+   "sourceSpineUVTransform": [
+    0.12109375,
+    0.24609375,
+    0.126953125,
+    0.251953125
+   ],
+   "newSpineUVTransformGLTF": [
+    0.12109375,
+    0.4921875,
+    0.126953125,
+    0.50390625
+   ],
+   "sourceCoverMaterial": "V16 • special collection | Chapter cover • 09",
+   "neutralCoverMaterial": "Archive neutral cover | chapter-a2-04",
+   "sourceCoverUVTransformGLTF": [
+    0.244140625,
+    0.244140625,
+    0.2529296875,
+    0.5029296875
+   ],
+   "frontCoverUVUnchanged": true,
+   "heroExcluded": true,
+   "geometryUV1Unchanged": true
+  },
+  "chapter-a2-05": {
+   "sourceSpineMaterial": "V16 • special collection | Chapter spine • 10",
+   "neutralSpineMaterial": "Archive neutral spine | chapter-a2-05",
+   "sourceSpineUVTransform": [
+    0.12109375,
+    0.24609375,
+    0.251953125,
+    0.251953125
+   ],
+   "newSpineUVTransformGLTF": [
+    0.12109375,
+    0.4921875,
+    0.251953125,
+    0.50390625
+   ],
+   "sourceCoverMaterial": "V16 • special collection | Chapter cover • 10",
+   "neutralCoverMaterial": "Archive neutral cover | chapter-a2-05",
+   "sourceCoverUVTransformGLTF": [
+    0.244140625,
+    0.244140625,
+    0.5029296875,
+    0.5029296875
+   ],
+   "frontCoverUVUnchanged": true,
+   "heroExcluded": true,
+   "geometryUV1Unchanged": true
+  },
+  "chapter-a2-06": {
+   "sourceSpineMaterial": "V16 • special collection | Chapter spine • 11",
+   "neutralSpineMaterial": "Archive neutral spine | chapter-a2-06",
+   "sourceSpineUVTransform": [
+    0.12109375,
+    0.24609375,
+    0.376953125,
+    0.251953125
+   ],
+   "newSpineUVTransformGLTF": [
+    0.12109375,
+    0.4921875,
+    0.376953125,
+    0.50390625
+   ],
+   "sourceCoverMaterial": "V16 • special collection | Chapter cover • 11",
+   "neutralCoverMaterial": "Archive neutral cover | chapter-a2-06",
+   "sourceCoverUVTransformGLTF": [
+    0.244140625,
+    0.244140625,
+    0.7529296875,
+    0.5029296875
+   ],
+   "frontCoverUVUnchanged": true,
+   "heroExcluded": true,
+   "geometryUV1Unchanged": true
+  },
+  "chapter-a2-ex": {
+   "sourceSpineMaterial": "V16 • special collection | Chapter spine • 12",
+   "neutralSpineMaterial": "Archive neutral spine | chapter-a2-ex",
+   "sourceSpineUVTransform": [
+    0.12109375,
+    0.24609375,
+    0.501953125,
+    0.251953125
+   ],
+   "newSpineUVTransformGLTF": [
+    0.12109375,
+    0.4921875,
+    0.501953125,
+    0.50390625
+   ],
+   "sourceCoverMaterial": "V16 • special collection | Chapter cover • 12",
+   "neutralCoverMaterial": "Archive neutral cover | chapter-a2-ex",
+   "sourceCoverUVTransformGLTF": [
+    0.244140625,
+    0.244140625,
+    0.0029296875,
+    0.7529296875
+   ],
+   "frontCoverUVUnchanged": true,
+   "heroExcluded": true,
+   "geometryUV1Unchanged": true
+  }
+ },
+ "sourceRigSHA256": "4dabd60f1a143391db2825e3b6e3f6b4cb46861a983fb82ffef3d9554a3d5173"
+}

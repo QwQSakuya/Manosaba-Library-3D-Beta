@@ -1,0 +1,4486 @@
+{
+ "version": "Row23 exact source selected-spine cell + demand cover KTX2; no full family high residency",
+ "sourceFinalRigManifestSHA256": "9576d0516eb74f18f86de6a796f71c1a404bfe311e9ae406bd2d746bef72e4b8",
+ "sourceNativeRigSHA256": "4dabd60f1a143391db2825e3b6e3f6b4cb46861a983fb82ffef3d9554a3d5173",
+ "actualActiveVolumes": 23,
+ "initialMapFamilies": {
+  "dailyV30b": {
+   "color": {
+    "raw": "maps/dailyV30b/overview/color.png",
+    "ktx": "maps/dailyV30b/overview/color.ktx2",
+    "role": "color",
+    "tier": "overview",
+    "sourceSHA256": "2b9fbc0f160ff3bcaca9d39ee18999afd9d7cbcfdbe49a1424a327285b9d4e35",
+    "sourceDimensions": [
+     4096,
+     2048
+    ],
+    "rawSHA256": "b99b3d4373d016265966cb8a0a7f58434d1e87c0c695e427125f5a5b4951a709",
+    "rawBytes": 835368,
+    "ktxSHA256": "918fc7aa1d962d05b234c1dd6919c6303897082fc22d568d4048fdb3fc5713b0",
+    "ktxBytes": 570280,
+    "actualDimensions": [
+     1024,
+     512
+    ],
+    "actualMipCount": 11,
+    "exactUnresampledSource": false,
+    "KTX2Validated": true,
+    "actualTransferFunction": "srgb",
+    "quality": 1,
+    "seconds": 2.7452688217163086,
+    "codecComparison": "Level 0:\n    SSIM R: +0.996277, G: +0.997914, B: +0.991010\n    PSNR: 48.747231\nLevel 1:\n    SSIM R: +0.995066, G: +0.994401, B: +0.981704\n    PSNR: 48.281395\nLevel 2:\n    SSIM R: +0.995652, G: +0.994895, B: +0.984504\n    PSNR: 50.405720\nLevel 3:\n    SSIM R: +0.996321, G: +0.995409, B: +0.989035\n    PSNR: 50.922955\nLevel 4:\n    SSIM R: +0.995760, G: +0.994276, B: +0.989700\n    PSNR: 50.299393\nLevel 5:\n    SSIM R: +0.996072, G: +0.994758, B: +0.991371\n    PSNR: 50.783054\nLevel 6:\n    SSIM R: +0.993345, G: +0.986773, B: +0.991696\n    PSNR: 46.822441\nLevel 7:\n    SSIM R: +0.979236, G: +0.940985, B: +0.964345\n    PSNR: 41.335388\nLevel 8:\n    SSIM R: +0.981586, G: +0.986216, B: +0.935228\n    PSNR: 47.619278\nLevel 9:\n    SSIM R: +0.996189, G: +1.000000, B: +0.996007\n    PSNR: 51.141102\nLevel 10:\n    SSIM R: +1.000000, G: +1.000000, B: +1.000000\n    PSNR: 100.000000\n\nOverall:\n    SSIM Avg R: +0.993228, G: +0.989603, B: +0.983146\n    PSNR Max: 100.000000\n"
+   },
+   "normal": {
+    "raw": "maps/dailyV30b/overview/normal.png",
+    "ktx": "maps/dailyV30b/overview/normal.ktx2",
+    "role": "normal",
+    "tier": "overview",
+    "sourceSHA256": "b6798b6c8a4212357fd1840f35003aa1c1a6b61ec790ec8eb68a6e51dbd14578",
+    "sourceDimensions": [
+     4096,
+     2048
+    ],
+    "rawSHA256": "38443fbfad2d93e3da7d42f0964e8f06cf9fbd165bcba5464b570c59981a7fa6",
+    "rawBytes": 979312,
+    "ktxSHA256": "22cd9e1f43202f7ebef8395e78b6b99404b507d6d04b6d4fffeed7d4cab2e983",
+    "ktxBytes": 596873,
+    "actualDimensions": [
+     1024,
+     512
+    ],
+    "actualMipCount": 11,
+    "exactUnresampledSource": false,
+    "KTX2Validated": true,
+    "actualTransferFunction": "linear",
+    "quality": 1,
+    "seconds": 5.660595417022705,
+    "codecComparison": "Level 0:\n    SSIM R: +0.984360, G: +0.952532, B: +0.994281\n    PSNR: 43.314117\nLevel 1:\n    SSIM R: +0.985959, G: +0.957070, B: +0.993809\n    PSNR: 44.688141\nLevel 2:\n    SSIM R: +0.993101, G: +0.976890, B: +0.995550\n    PSNR: 48.037060\nLevel 3:\n    SSIM R: +0.996410, G: +0.993676, B: +0.996993\n    PSNR: 53.081688\nLevel 4:\n    SSIM R: +0.996510, G: +0.994852, B: +0.997616\n    PSNR: 53.993156\nLevel 5:\n    SSIM R: +0.996872, G: +0.995122, B: +0.998153\n    PSNR: 55.095131\nLevel 6:\n    SSIM R: +0.997076, G: +0.997783, B: +0.998837\n    PSNR: 55.980709\nLevel 7:\n    SSIM R: +0.999049, G: +0.998100, B: +0.998258\n    PSNR: 63.182304\nLevel 8:\n    SSIM R: +1.000000, G: +1.000000, B: +0.997300\n    PSNR: 100.000000\nLevel 9:\n    SSIM R: +1.000000, G: +1.000000, B: +1.000000\n    PSNR: 100.000000\nLevel 10:\n    SSIM R: +1.000000, G: +1.000000, B: +1.000000\n    PSNR: 100.000000\n\nOverall:\n    SSIM Avg R: +0.995394, G: +0.987821, B: +0.997345\n    PSNR Max: 100.000000\n"
+   },
+   "orm": {
+    "raw": "maps/dailyV30b/overview/orm.png",
+    "ktx": "maps/dailyV30b/overview/orm.ktx2",
+    "role": "orm",
+    "tier": "overview",
+    "sourceSHA256": "69b99fe5652df45bf98f47ab752eb383b2dad6b2ea5af1b91ac56316a1e349c1",
+    "sourceDimensions": [
+     4096,
+     2048
+    ],
+    "rawSHA256": "5e2e7dc83182093ff65d396fcc874355b2fb0c8e6544d8fee89859521914c7ae",
+    "rawBytes": 811011,
+    "ktxSHA256": "5f981dbea3816453ed33cf8d3b835a95f47720d21dfff5884eec4aa32bd34d48",
+    "ktxBytes": 542504,
+    "actualDimensions": [
+     1024,
+     512
+    ],
+    "actualMipCount": 11,
+    "exactUnresampledSource": false,
+    "KTX2Validated": true,
+    "actualTransferFunction": "linear",
+    "quality": 1,
+    "seconds": 4.298402309417725,
+    "codecComparison": "Level 0:\n    SSIM R: +0.995218, G: +0.995009, B: +0.986457\n    PSNR: 47.699478\nLevel 1:\n    SSIM R: +0.994363, G: +0.991608, B: +0.985118\n    PSNR: 47.637222\nLevel 2:\n    SSIM R: +0.996222, G: +0.989321, B: +0.987301\n    PSNR: 48.899723\nLevel 3:\n    SSIM R: +0.996589, G: +0.989024, B: +0.988555\n    PSNR: 50.193260\nLevel 4:\n    SSIM R: +0.997368, G: +0.984910, B: +0.990257\n    PSNR: 49.241070\nLevel 5:\n    SSIM R: +0.998332, G: +0.986761, B: +0.988272\n    PSNR: 50.118053\nLevel 6:\n    SSIM R: +0.996150, G: +0.993931, B: +0.983958\n    PSNR: 52.670780\nLevel 7:\n    SSIM R: +0.999116, G: +0.997292, B: +0.997451\n    PSNR: 54.731323\nLevel 8:\n    SSIM R: +1.000000, G: +0.996306, B: +0.990486\n    PSNR: 51.141102\nLevel 9:\n    SSIM R: +1.000000, G: +1.000000, B: +1.000000\n    PSNR: 100.000000\nLevel 10:\n    SSIM R: +1.000000, G: +1.000000, B: +1.000000\n    PSNR: 100.000000\n\nOverall:\n    SSIM Avg R: +0.997578, G: +0.993106, B: +0.990714\n    PSNR Max: 100.000000\n"
+   }
+  },
+  "trialB": {
+   "color": {
+    "raw": "maps/trialB/overview/color.png",
+    "ktx": "maps/trialB/overview/color.ktx2",
+    "role": "color",
+    "tier": "overview",
+    "sourceSHA256": "5c98ef1103e8235fd980a5f956d5ac78937dbc8a6b4567e8f3d7d0cd9d32458e",
+    "sourceDimensions": [
+     4096,
+     2048
+    ],
+    "rawSHA256": "e2bd0ffb05ec2d801f5e1a1a43faf0a2ed81edafc4131de841abb16778565105",
+    "rawBytes": 729639,
+    "ktxSHA256": "3262eab671f5a602b5fd269b1a0c80e41dcb0932138ce3905425fd7ba0142f1b",
+    "ktxBytes": 507819,
+    "actualDimensions": [
+     1024,
+     512
+    ],
+    "actualMipCount": 11,
+    "exactUnresampledSource": false,
+    "KTX2Validated": true,
+    "actualTransferFunction": "srgb",
+    "quality": 1,
+    "seconds": 3.3278932571411133,
+    "codecComparison": "Level 0:\n    SSIM R: +0.997529, G: +0.998219, B: +0.993385\n    PSNR: 49.699684\nLevel 1:\n    SSIM R: +0.995718, G: +0.994765, B: +0.985710\n    PSNR: 49.137993\nLevel 2:\n    SSIM R: +0.995804, G: +0.994862, B: +0.987260\n    PSNR: 50.727757\nLevel 3:\n    SSIM R: +0.996360, G: +0.995256, B: +0.990649\n    PSNR: 50.930019\nLevel 4:\n    SSIM R: +0.995841, G: +0.994126, B: +0.991625\n    PSNR: 50.141575\nLevel 5:\n    SSIM R: +0.996636, G: +0.994550, B: +0.993014\n    PSNR: 50.942154\nLevel 6:\n    SSIM R: +0.993980, G: +0.987425, B: +0.992501\n    PSNR: 48.303852\nLevel 7:\n    SSIM R: +0.944019, G: +0.957315, B: +0.962666\n    PSNR: 41.335388\nLevel 8:\n    SSIM R: +0.960345, G: +0.980499, B: +0.992272\n    PSNR: 47.619278\nLevel 9:\n    SSIM R: +1.000000, G: +0.996503, B: +0.996010\n    PSNR: 51.141102\nLevel 10:\n    SSIM R: +1.000000, G: +1.000000, B: +1.000000\n    PSNR: 100.000000\n\nOverall:\n    SSIM Avg R: +0.988748, G: +0.990320, B: +0.989554\n    PSNR Max: 100.000000\n"
+   },
+   "normal": {
+    "raw": "maps/trialB/overview/normal.png",
+    "ktx": "maps/trialB/overview/normal.ktx2",
+    "role": "normal",
+    "tier": "overview",
+    "sourceSHA256": "dd07724ff26f697ff2572f086a05edee226c4035dbc6f9d8f8b8d46d65e82430",
+    "sourceDimensions": [
+     4096,
+     2048
+    ],
+    "rawSHA256": "d0af02773598b291ce36aece8ad91bbdfca9c342be0a1654338b4e54e8abe191",
+    "rawBytes": 865226,
+    "ktxSHA256": "fefe1e59b8234fd5eeb25a7f7c3f03775989f6e2b062160a33c07f9b6174a514",
+    "ktxBytes": 533417,
+    "actualDimensions": [
+     1024,
+     512
+    ],
+    "actualMipCount": 11,
+    "exactUnresampledSource": false,
+    "KTX2Validated": true,
+    "actualTransferFunction": "linear",
+    "quality": 1,
+    "seconds": 3.424315929412842,
+    "codecComparison": "Level 0:\n    SSIM R: +0.984554, G: +0.957025, B: +0.995754\n    PSNR: 43.834885\nLevel 1:\n    SSIM R: +0.985904, G: +0.957653, B: +0.994310\n    PSNR: 44.772797\nLevel 2:\n    SSIM R: +0.993275, G: +0.975174, B: +0.995531\n    PSNR: 47.783020\nLevel 3:\n    SSIM R: +0.996944, G: +0.994173, B: +0.996862\n    PSNR: 53.240368\nLevel 4:\n    SSIM R: +0.996547, G: +0.995683, B: +0.997440\n    PSNR: 54.588295\nLevel 5:\n    SSIM R: +0.997182, G: +0.995459, B: +0.997625\n    PSNR: 54.929665\nLevel 6:\n    SSIM R: +0.998030, G: +1.000000, B: +0.996697\n    PSNR: 66.192604\nLevel 7:\n    SSIM R: +0.998794, G: +1.000000, B: +0.998838\n    PSNR: 60.172005\nLevel 8:\n    SSIM R: +1.000000, G: +1.000000, B: +0.996330\n    PSNR: 100.000000\nLevel 9:\n    SSIM R: +1.000000, G: +1.000000, B: +1.000000\n    PSNR: 100.000000\nLevel 10:\n    SSIM R: +1.000000, G: +1.000000, B: +1.000000\n    PSNR: 100.000000\n\nOverall:\n    SSIM Avg R: +0.995566, G: +0.988652, B: +0.997217\n    PSNR Max: 100.000000\n"
+   },
+   "orm": {
+    "raw": "maps/trialB/overview/orm.png",
+    "ktx": "maps/trialB/overview/orm.ktx2",
+    "role": "orm",
+    "tier": "overview",
+    "sourceSHA256": "48bc7297eb4f5ad3c3bff3e398ee386f9d0028a9b94782bf3b3efcb4422f7dba",
+    "sourceDimensions": [
+     4096,
+     2048
+    ],
+    "rawSHA256": "f4f46f394458246f6dd9aaa4e06d6f4bcf184112924ef6277fdec40e2a01c5f5",
+    "rawBytes": 720473,
+    "ktxSHA256": "c6f82a5c49f0d9163445b8b63ce1b5c6a1b1572de535457b265df49b19af1808",
+    "ktxBytes": 484085,
+    "actualDimensions": [
+     1024,
+     512
+    ],
+    "actualMipCount": 11,
+    "exactUnresampledSource": false,
+    "KTX2Validated": true,
+    "actualTransferFunction": "linear",
+    "quality": 1,
+    "seconds": 7.78092885017395,
+    "codecComparison": "Level 0:\n    SSIM R: +0.996515, G: +0.995472, B: +0.986585\n    PSNR: 48.150146\nLevel 1:\n    SSIM R: +0.995031, G: +0.992612, B: +0.984982\n    PSNR: 48.134682\nLevel 2:\n    SSIM R: +0.996566, G: +0.989762, B: +0.986459\n    PSNR: 49.026539\nLevel 3:\n    SSIM R: +0.997653, G: +0.988384, B: +0.988023\n    PSNR: 50.055672\nLevel 4:\n    SSIM R: +0.998170, G: +0.983907, B: +0.989215\n    PSNR: 49.040405\nLevel 5:\n    SSIM R: +0.999070, G: +0.988283, B: +0.987952\n    PSNR: 50.199234\nLevel 6:\n    SSIM R: +0.999092, G: +0.996770, B: +0.983295\n    PSNR: 54.289288\nLevel 7:\n    SSIM R: +1.000000, G: +0.998738, B: +0.996249\n    PSNR: 57.161705\nLevel 8:\n    SSIM R: +0.998484, G: +0.997020, B: +0.997405\n    PSNR: 50.172005\nLevel 9:\n    SSIM R: +1.000000, G: +1.000000, B: +1.000000\n    PSNR: 100.000000\nLevel 10:\n    SSIM R: +1.000000, G: +1.000000, B: +1.000000\n    PSNR: 100.000000\n\nOverall:\n    SSIM Avg R: +0.998235, G: +0.993722, B: +0.990924\n    PSNR Max: 100.000000\n"
+   }
+  },
+  "archiveCover": {
+   "color": {
+    "raw": "maps/archiveCover/overview/color.png",
+    "ktx": "maps/archiveCover/overview/color.ktx2",
+    "role": "color",
+    "tier": "overview",
+    "sourceSHA256": "decaf4398318642ac8ec4e2d26472cc5e60d0dda59bad3bc575ba67c576d65bd",
+    "sourceDimensions": [
+     4096,
+     4096
+    ],
+    "rawSHA256": "2f4843ba3121974d587605d62bcab787c9a7b039c6d23f12d68287a588c61641",
+    "rawBytes": 1186680,
+    "ktxSHA256": "485657ea1a0cf891c7985c7a9bce0962826c62a15914f3cdf6dd9f97896af5e7",
+    "ktxBytes": 826392,
+    "actualDimensions": [
+     1024,
+     1024
+    ],
+    "actualMipCount": 11,
+    "exactUnresampledSource": false,
+    "KTX2Validated": true,
+    "actualTransferFunction": "srgb",
+    "quality": 1,
+    "seconds": 8.304205656051636,
+    "codecComparison": "Level 0:\n    SSIM R: +0.999158, G: +0.999398, B: +0.998783\n    PSNR: 53.363636\nLevel 1:\n    SSIM R: +0.997943, G: +0.997677, B: +0.997042\n    PSNR: 53.350666\nLevel 2:\n    SSIM R: +0.997605, G: +0.997081, B: +0.996794\n    PSNR: 54.051308\nLevel 3:\n    SSIM R: +0.997517, G: +0.997045, B: +0.997053\n    PSNR: 54.151405\nLevel 4:\n    SSIM R: +0.997093, G: +0.996472, B: +0.996189\n    PSNR: 53.535583\nLevel 5:\n    SSIM R: +0.996757, G: +0.996144, B: +0.995261\n    PSNR: 52.843040\nLevel 6:\n    SSIM R: +0.996288, G: +0.994031, B: +0.993753\n    PSNR: 50.510586\nLevel 7:\n    SSIM R: +0.982916, G: +0.983608, B: +0.975781\n    PSNR: 42.463482\nLevel 8:\n    SSIM R: +0.964734, G: +0.871334, B: +0.934039\n    PSNR: 35.810379\nLevel 9:\n    SSIM R: +0.988311, G: +0.971317, B: +0.991033\n    PSNR: 46.369892\nLevel 10:\n    SSIM R: +1.000000, G: +1.000000, B: +1.000000\n    PSNR: 100.000000\n\nOverall:\n    SSIM Avg R: +0.992575, G: +0.982192, B: +0.988702\n    PSNR Max: 100.000000\n"
+   },
+   "normal": {
+    "raw": "maps/archiveCover/overview/normal.png",
+    "ktx": "maps/archiveCover/overview/normal.ktx2",
+    "role": "normal",
+    "tier": "overview",
+    "sourceSHA256": "7c31079e8d965a7e6478ec106e41ee2e7fbb21fd350e98367d60d946c5f44cc0",
+    "sourceDimensions": [
+     4096,
+     4096
+    ],
+    "rawSHA256": "f749b7c010511bfb89aba5213fd4fe7a1fe2260e76d52860dfe8ca3d83837c85",
+    "rawBytes": 1490959,
+    "ktxSHA256": "a62112a20eb87631b75c2aa1eb4e31b18b9075f03517d2b3306dd62ed6306479",
+    "ktxBytes": 899442,
+    "actualDimensions": [
+     1024,
+     1024
+    ],
+    "actualMipCount": 11,
+    "exactUnresampledSource": false,
+    "KTX2Validated": true,
+    "actualTransferFunction": "linear",
+    "quality": 1,
+    "seconds": 7.553927659988403,
+    "codecComparison": "Level 0:\n    SSIM R: +0.990534, G: +0.972506, B: +0.999222\n    PSNR: 45.847881\nLevel 1:\n    SSIM R: +0.988494, G: +0.983513, B: +0.998146\n    PSNR: 48.876644\nLevel 2:\n    SSIM R: +0.996098, G: +0.995465, B: +0.997656\n    PSNR: 54.007496\nLevel 3:\n    SSIM R: +0.997317, G: +0.997618, B: +0.998189\n    PSNR: 56.242081\nLevel 4:\n    SSIM R: +0.996740, G: +0.997245, B: +0.998416\n    PSNR: 55.942104\nLevel 5:\n    SSIM R: +0.997846, G: +0.998725, B: +0.998548\n    PSNR: 59.483189\nLevel 6:\n    SSIM R: +0.999431, G: +0.999947, B: +0.998835\n    PSNR: 66.192604\nLevel 7:\n    SSIM R: +1.000000, G: +0.998877, B: +0.999331\n    PSNR: 100.000000\nLevel 8:\n    SSIM R: +1.000000, G: +0.997810, B: +1.000000\n    PSNR: 100.000000\nLevel 9:\n    SSIM R: +1.000000, G: +1.000000, B: +1.000000\n    PSNR: 100.000000\nLevel 10:\n    SSIM R: +1.000000, G: +1.000000, B: +1.000000\n    PSNR: 100.000000\n\nOverall:\n    SSIM Avg R: +0.996951, G: +0.994700, B: +0.998940\n    PSNR Max: 100.000000\n"
+   },
+   "orm": {
+    "raw": "maps/archiveCover/overview/orm.png",
+    "ktx": "maps/archiveCover/overview/orm.ktx2",
+    "role": "orm",
+    "tier": "overview",
+    "sourceSHA256": "5c0842015b91ae35819cfa63bc9b5207a48f23f3b7c26f3f8fa30b03e8fdac8a",
+    "sourceDimensions": [
+     4096,
+     4096
+    ],
+    "rawSHA256": "c0bd4736d2b7c2f2f18c0baa6b6720398a794203e9ac68beacac94a03d7dacc4",
+    "rawBytes": 1293465,
+    "ktxSHA256": "d4addd47f265c0bc04adf98868e49006c9f076a874b0770987612ac46b1109ae",
+    "ktxBytes": 821994,
+    "actualDimensions": [
+     1024,
+     1024
+    ],
+    "actualMipCount": 11,
+    "exactUnresampledSource": false,
+    "KTX2Validated": true,
+    "actualTransferFunction": "linear",
+    "quality": 1,
+    "seconds": 8.154350757598877,
+    "codecComparison": "Level 0:\n    SSIM R: +0.998582, G: +0.998980, B: +0.994350\n    PSNR: 51.974613\nLevel 1:\n    SSIM R: +0.996644, G: +0.998313, B: +0.995399\n    PSNR: 53.457619\nLevel 2:\n    SSIM R: +0.996742, G: +0.997848, B: +0.996254\n    PSNR: 56.151237\nLevel 3:\n    SSIM R: +0.997466, G: +0.997448, B: +0.995052\n    PSNR: 55.958149\nLevel 4:\n    SSIM R: +0.997550, G: +0.996269, B: +0.993594\n    PSNR: 54.780067\nLevel 5:\n    SSIM R: +0.996494, G: +0.997372, B: +0.995776\n    PSNR: 54.413631\nLevel 6:\n    SSIM R: +0.997999, G: +0.997912, B: +0.977032\n    PSNR: 54.017765\nLevel 7:\n    SSIM R: +0.996128, G: +0.997791, B: +0.990705\n    PSNR: 54.431690\nLevel 8:\n    SSIM R: +0.997922, G: +0.997241, B: +0.971720\n    PSNR: 57.161705\nLevel 9:\n    SSIM R: +0.997001, G: +0.996942, B: +0.990834\n    PSNR: 51.141102\nLevel 10:\n    SSIM R: +1.000000, G: +1.000000, B: +1.000000\n    PSNR: 100.000000\n\nOverall:\n    SSIM Avg R: +0.997503, G: +0.997829, B: +0.990974\n    PSNR Max: 100.000000\n"
+   }
+  },
+  "archiveSpine": {
+   "color": {
+    "raw": "maps/archiveSpine/overview/color.png",
+    "ktx": "maps/archiveSpine/overview/color.ktx2",
+    "role": "color",
+    "tier": "overview",
+    "sourceSHA256": "880207d585e5e711725ddc768dfc21fd8d4027637599987fdd5ebb10949e3474",
+    "sourceDimensions": [
+     4096,
+     2048
+    ],
+    "rawSHA256": "5be16896275305f5bbd54790ce86e854c46f8287db04efa6f33054670d226558",
+    "rawBytes": 826450,
+    "ktxSHA256": "b9c16e95ad5413493555f7247985e3f8698a43822ff21da07dccb5c88ce86b0e",
+    "ktxBytes": 566295,
+    "actualDimensions": [
+     1024,
+     512
+    ],
+    "actualMipCount": 11,
+    "exactUnresampledSource": false,
+    "KTX2Validated": true,
+    "actualTransferFunction": "srgb",
+    "quality": 1,
+    "seconds": 4.772254943847656,
+    "codecComparison": "Level 0:\n    SSIM R: +0.996273, G: +0.997899, B: +0.991104\n    PSNR: 48.979313\nLevel 1:\n    SSIM R: +0.995167, G: +0.994542, B: +0.982109\n    PSNR: 48.687721\nLevel 2:\n    SSIM R: +0.995791, G: +0.995109, B: +0.984983\n    PSNR: 51.123379\nLevel 3:\n    SSIM R: +0.996648, G: +0.995699, B: +0.989418\n    PSNR: 51.902908\nLevel 4:\n    SSIM R: +0.995833, G: +0.995297, B: +0.990873\n    PSNR: 51.425919\nLevel 5:\n    SSIM R: +0.996259, G: +0.995644, B: +0.993046\n    PSNR: 51.878967\nLevel 6:\n    SSIM R: +0.992984, G: +0.989255, B: +0.993731\n    PSNR: 47.384468\nLevel 7:\n    SSIM R: +0.936064, G: +0.949315, B: +0.972313\n    PSNR: 40.751923\nLevel 8:\n    SSIM R: +0.975739, G: +0.981793, B: +0.971340\n    PSNR: 45.700424\nLevel 9:\n    SSIM R: +0.996371, G: +1.000000, B: +0.996007\n    PSNR: 100.000000\nLevel 10:\n    SSIM R: +1.000000, G: +1.000000, B: +1.000000\n    PSNR: 100.000000\n\nOverall:\n    SSIM Avg R: +0.988830, G: +0.990414, B: +0.987720\n    PSNR Max: 100.000000\n"
+   },
+   "normal": {
+    "raw": "maps/archiveSpine/overview/normal.png",
+    "ktx": "maps/archiveSpine/overview/normal.ktx2",
+    "role": "normal",
+    "tier": "overview",
+    "sourceSHA256": "d11733b09308ba70a4aada3b7e3e15b3bf06c04fb9beab05820432c3d8c4e18b",
+    "sourceDimensions": [
+     4096,
+     2048
+    ],
+    "rawSHA256": "09f889779117f654750f043e20a09d14b4b8e4a5a6ad672e17e3abeeaeb4b914",
+    "rawBytes": 980199,
+    "ktxSHA256": "38a4974704e312ba707124f41e961d1559f958068bbcc9ca310e152a9c23cc60",
+    "ktxBytes": 596930,
+    "actualDimensions": [
+     1024,
+     512
+    ],
+    "actualMipCount": 11,
+    "exactUnresampledSource": false,
+    "KTX2Validated": true,
+    "actualTransferFunction": "linear",
+    "quality": 1,
+    "seconds": 5.3372483253479,
+    "codecComparison": "Level 0:\n    SSIM R: +0.984358, G: +0.952412, B: +0.994262\n    PSNR: 43.303696\nLevel 1:\n    SSIM R: +0.985952, G: +0.956951, B: +0.993785\n    PSNR: 44.676445\nLevel 2:\n    SSIM R: +0.993119, G: +0.976693, B: +0.995534\n    PSNR: 48.015194\nLevel 3:\n    SSIM R: +0.996602, G: +0.993547, B: +0.996924\n    PSNR: 52.976879\nLevel 4:\n    SSIM R: +0.996411, G: +0.994966, B: +0.997478\n    PSNR: 54.059086\nLevel 5:\n    SSIM R: +0.997745, G: +0.994792, B: +0.997921\n    PSNR: 55.095131\nLevel 6:\n    SSIM R: +0.997072, G: +0.997488, B: +0.998796\n    PSNR: 56.650177\nLevel 7:\n    SSIM R: +1.000000, G: +1.000000, B: +0.997067\n    PSNR: 100.000000\nLevel 8:\n    SSIM R: +1.000000, G: +1.000000, B: +0.997551\n    PSNR: 100.000000\nLevel 9:\n    SSIM R: +1.000000, G: +1.000000, B: +1.000000\n    PSNR: 100.000000\nLevel 10:\n    SSIM R: +1.000000, G: +1.000000, B: +1.000000\n    PSNR: 100.000000\n\nOverall:\n    SSIM Avg R: +0.995569, G: +0.987895, B: +0.997211\n    PSNR Max: 100.000000\n"
+   },
+   "orm": {
+    "raw": "maps/archiveSpine/overview/orm.png",
+    "ktx": "maps/archiveSpine/overview/orm.ktx2",
+    "role": "orm",
+    "tier": "overview",
+    "sourceSHA256": "3154a5509d1f41408916366d40e7eaf871513f196029af0091b58a130bf4912b",
+    "sourceDimensions": [
+     4096,
+     2048
+    ],
+    "rawSHA256": "c79b040c7a6fe58c392542c1313276bf50dcc09a98d08ea61f6216aba8ef74bd",
+    "rawBytes": 803819,
+    "ktxSHA256": "fbcb282d68ed6f21140165c42361709218689b424380cc09b9122271d0693a0b",
+    "ktxBytes": 540461,
+    "actualDimensions": [
+     1024,
+     512
+    ],
+    "actualMipCount": 11,
+    "exactUnresampledSource": false,
+    "KTX2Validated": true,
+    "actualTransferFunction": "linear",
+    "quality": 1,
+    "seconds": 6.55651330947876,
+    "codecComparison": "Level 0:\n    SSIM R: +0.995235, G: +0.995875, B: +0.986305\n    PSNR: 48.295963\nLevel 1:\n    SSIM R: +0.994389, G: +0.992919, B: +0.985111\n    PSNR: 48.302750\nLevel 2:\n    SSIM R: +0.996297, G: +0.991937, B: +0.987697\n    PSNR: 50.087166\nLevel 3:\n    SSIM R: +0.996659, G: +0.992270, B: +0.988689\n    PSNR: 51.533665\nLevel 4:\n    SSIM R: +0.997261, G: +0.991989, B: +0.988527\n    PSNR: 51.750202\nLevel 5:\n    SSIM R: +0.998564, G: +0.995538, B: +0.984324\n    PSNR: 53.920166\nLevel 6:\n    SSIM R: +0.997496, G: +0.993953, B: +0.989574\n    PSNR: 51.007465\nLevel 7:\n    SSIM R: +0.998187, G: +0.993431, B: +0.979724\n    PSNR: 51.141102\nLevel 8:\n    SSIM R: +1.000000, G: +0.992577, B: +0.993039\n    PSNR: 50.172005\nLevel 9:\n    SSIM R: +1.000000, G: +1.000000, B: +1.000000\n    PSNR: 100.000000\nLevel 10:\n    SSIM R: +1.000000, G: +1.000000, B: +1.000000\n    PSNR: 100.000000\n\nOverall:\n    SSIM Avg R: +0.997644, G: +0.994590, B: +0.989363\n    PSNR Max: 100.000000\n"
+   }
+  }
+ },
+ "activeFullFamilies": {},
+ "covers": {
+  "chapter-a1-trial01": {
+   "roomMaterialName": "Placed cover physical • chapter-a1-trial01",
+   "donorRoomMaterialName": "V16 • special collection | Chapter cover • 06",
+   "maps": {
+    "color": {
+     "raw": "maps/covers/chapter-a1-trial01/selected/color.png",
+     "ktx": "maps/covers/chapter-a1-trial01/selected/color.ktx2",
+     "role": "color",
+     "tier": "selected-cover",
+     "sourceSHA256": "1276be7e85d2a183084b36b7fd6fb94c0145021571734cb528b7e47cedce61ed",
+     "rawSHA256": "1276be7e85d2a183084b36b7fd6fb94c0145021571734cb528b7e47cedce61ed",
+     "rawBytes": 1403232,
+     "ktxSHA256": "d032b249107f4a57200153f1066b7b30ec0b6770566e81efb051b571939dcbf8",
+     "ktxBytes": 1025181,
+     "actualDimensions": [
+      1024,
+      1024
+     ],
+     "exactUnresampledSource": true,
+     "KTX2Validated": true,
+     "actualMipCount": 11,
+     "actualTransferFunction": "srgb",
+     "quality": 2,
+     "seconds": 18.257675886154175,
+     "codecComparison": "Level 0:\n    SSIM R: +0.998515, G: +0.997289, B: +0.998827\n    PSNR: 51.181046\nLevel 1:\n    SSIM R: +0.996639, G: +0.991601, B: +0.994422\n    PSNR: 49.984566\nLevel 2:\n    SSIM R: +0.996368, G: +0.995027, B: +0.994751\n    PSNR: 50.630169\nLevel 3:\n    SSIM R: +0.996667, G: +0.995958, B: +0.995190\n    PSNR: 51.696251\nLevel 4:\n    SSIM R: +0.997492, G: +0.996381, B: +0.996283\n    PSNR: 51.985828\nLevel 5:\n    SSIM R: +0.997221, G: +0.995846, B: +0.997009\n    PSNR: 50.401917\nLevel 6:\n    SSIM R: +0.996341, G: +0.996226, B: +0.996476\n    PSNR: 51.244102\nLevel 7:\n    SSIM R: +0.996862, G: +0.996211, B: +0.996831\n    PSNR: 52.213203\nLevel 8:\n    SSIM R: +0.997473, G: +0.998790, B: +0.997084\n    PSNR: 57.161705\nLevel 9:\n    SSIM R: +1.000000, G: +0.996472, B: +0.996986\n    PSNR: 54.151405\nLevel 10:\n    SSIM R: +1.000000, G: +1.000000, B: +1.000000\n    PSNR: 100.000000\n\nOverall:\n    SSIM Avg R: +0.997598, G: +0.996346, B: +0.996714\n    PSNR Max: 100.000000\n",
+     "rawOnly": false,
+     "rawOnlyVerified": false
+    },
+    "normal": {
+     "raw": "maps/covers/chapter-a1-trial01/selected/normal.png",
+     "ktx": "maps/covers/chapter-a1-trial01/selected/normal.ktx2",
+     "role": "normal",
+     "tier": "selected-cover",
+     "sourceSHA256": "0192bf7a90cdb4a328fcd672d1dbd2c68a94e59b5937cefdcb6d038481ce6c40",
+     "rawSHA256": "0192bf7a90cdb4a328fcd672d1dbd2c68a94e59b5937cefdcb6d038481ce6c40",
+     "rawBytes": 1882004,
+     "ktxSHA256": "7d53b8f7a5cd17c168acaf8a92478e9c21d24b0b7882c451799a72f4f9ee26aa",
+     "ktxBytes": 1226488,
+     "actualDimensions": [
+      1024,
+      1024
+     ],
+     "exactUnresampledSource": true,
+     "KTX2Validated": true,
+     "actualMipCount": 11,
+     "actualTransferFunction": "linear",
+     "quality": 2,
+     "seconds": 16.801568508148193,
+     "codecComparison": "Level 0:\n    SSIM R: +0.992018, G: +0.969067, B: +0.963354\n    PSNR: 44.146858\nLevel 1:\n    SSIM R: +0.982891, G: +0.961385, B: +0.982474\n    PSNR: 43.762630\nLevel 2:\n    SSIM R: +0.982276, G: +0.966341, B: +0.990088\n    PSNR: 45.072624\nLevel 3:\n    SSIM R: +0.986594, G: +0.976565, B: +0.991669\n    PSNR: 47.441540\nLevel 4:\n    SSIM R: +0.996551, G: +0.991905, B: +0.996356\n    PSNR: 52.248634\nLevel 5:\n    SSIM R: +0.997329, G: +0.996662, B: +0.997073\n    PSNR: 55.201843\nLevel 6:\n    SSIM R: +0.998143, G: +0.996518, B: +0.997489\n    PSNR: 55.311241\nLevel 7:\n    SSIM R: +0.998090, G: +1.000000, B: +0.999592\n    PSNR: 56.650177\nLevel 8:\n    SSIM R: +1.000000, G: +1.000000, B: +0.999592\n    PSNR: 60.172005\nLevel 9:\n    SSIM R: +1.000000, G: +1.000000, B: +0.999592\n    PSNR: 100.000000\nLevel 10:\n    SSIM R: +1.000000, G: +1.000000, B: +1.000000\n    PSNR: 100.000000\n\nOverall:\n    SSIM Avg R: +0.993990, G: +0.987131, B: +0.992480\n    PSNR Max: 100.000000\n",
+     "rawOnly": false,
+     "rawOnlyVerified": false
+    },
+    "orm": {
+     "raw": "maps/covers/chapter-a1-trial01/selected/orm.png",
+     "ktx": "maps/covers/chapter-a1-trial01/selected/orm.ktx2",
+     "role": "orm",
+     "tier": "selected-cover",
+     "sourceSHA256": "bc0a1124c896a6fcbb23eca0e26a5120d0cc2df7cb533b8b54f2e850f3fb81db",
+     "rawSHA256": "bc0a1124c896a6fcbb23eca0e26a5120d0cc2df7cb533b8b54f2e850f3fb81db",
+     "rawBytes": 1808010,
+     "ktxSHA256": "2434da04f8ac93c6dcbf2215f748359e0d911a991be34f8102a0f4e6dc724ddb",
+     "ktxBytes": 1095956,
+     "actualDimensions": [
+      1024,
+      1024
+     ],
+     "exactUnresampledSource": true,
+     "KTX2Validated": true,
+     "actualMipCount": 11,
+     "actualTransferFunction": "linear",
+     "quality": 2,
+     "seconds": 26.932995796203613,
+     "codecComparison": "Level 0:\n    SSIM R: +0.970554, G: +0.996652, B: +0.957384\n    PSNR: 47.463745\nLevel 1:\n    SSIM R: +0.984547, G: +0.998282, B: +0.967689\n    PSNR: 50.091846\nLevel 2:\n    SSIM R: +0.993593, G: +0.996348, B: +0.988410\n    PSNR: 50.290340\nLevel 3:\n    SSIM R: +0.994773, G: +0.995560, B: +0.993767\n    PSNR: 51.278439\nLevel 4:\n    SSIM R: +0.995621, G: +0.996416, B: +0.995366\n    PSNR: 54.202599\nLevel 5:\n    SSIM R: +0.996175, G: +0.994107, B: +0.994238\n    PSNR: 52.880863\nLevel 6:\n    SSIM R: +0.996688, G: +0.994108, B: +0.993063\n    PSNR: 52.768375\nLevel 7:\n    SSIM R: +0.997694, G: +0.985428, B: +0.982873\n    PSNR: 48.558323\nLevel 8:\n    SSIM R: +0.999592, G: +0.997820, B: +0.971965\n    PSNR: 51.141102\nLevel 9:\n    SSIM R: +1.000000, G: +1.000000, B: +0.977053\n    PSNR: 100.000000\nLevel 10:\n    SSIM R: +1.000000, G: +1.000000, B: +1.000000\n    PSNR: 100.000000\n\nOverall:\n    SSIM Avg R: +0.993567, G: +0.995884, B: +0.983801\n    PSNR Max: 100.000000\n",
+     "rawOnly": false,
+     "rawOnlyVerified": false
+    }
+   },
+   "actualUVTransformGLTF": [
+    0.9765625,
+    0.9765625,
+    0.01171875,
+    0.01171875
+   ],
+   "sourceSHA256": {
+    "color": "1276be7e85d2a183084b36b7fd6fb94c0145021571734cb528b7e47cedce61ed",
+    "normal": "0192bf7a90cdb4a328fcd672d1dbd2c68a94e59b5937cefdcb6d038481ce6c40",
+    "orm": "bc0a1124c896a6fcbb23eca0e26a5120d0cc2df7cb533b8b54f2e850f3fb81db"
+   }
+  },
+  "chapter-a1-02": {
+   "roomMaterialName": "Placed cover physical • chapter-a1-02",
+   "donorRoomMaterialName": "V16 • special collection | Chapter cover • 01",
+   "maps": {
+    "color": {
+     "raw": "maps/covers/chapter-a1-02/selected/color.png",
+     "ktx": null,
+     "role": "color",
+     "tier": "selected-cover",
+     "sourceSHA256": "6c7b4592c5aba41a14bbbf295f1c692c77f6ccf188d077b7f1ba3a5c6c7a4aa8",
+     "rawSHA256": "6c7b4592c5aba41a14bbbf295f1c692c77f6ccf188d077b7f1ba3a5c6c7a4aa8",
+     "rawBytes": 1274083,
+     "ktxSHA256": null,
+     "ktxBytes": 0,
+     "actualDimensions": [
+      1024,
+      1024
+     ],
+     "exactUnresampledSource": true,
+     "KTX2Validated": false,
+     "rawOnly": true,
+     "rawOnlyVerified": true,
+     "rawOnlyReason": "Exact source lossless PNG loaded on demand; fully supported and not a missing/failed encoded source."
+    },
+    "normal": {
+     "raw": "maps/covers/chapter-a1-02/selected/normal.png",
+     "ktx": null,
+     "role": "normal",
+     "tier": "selected-cover",
+     "sourceSHA256": "80f3186a077ed333f0a3d001576ebfd233dd3df02f06dbf858be01913b4bc27c",
+     "rawSHA256": "80f3186a077ed333f0a3d001576ebfd233dd3df02f06dbf858be01913b4bc27c",
+     "rawBytes": 1889329,
+     "ktxSHA256": null,
+     "ktxBytes": 0,
+     "actualDimensions": [
+      1024,
+      1024
+     ],
+     "exactUnresampledSource": true,
+     "KTX2Validated": false,
+     "rawOnly": true,
+     "rawOnlyVerified": true,
+     "rawOnlyReason": "Exact source lossless PNG loaded on demand; fully supported and not a missing/failed encoded source."
+    },
+    "orm": {
+     "raw": "maps/covers/chapter-a1-02/selected/orm.png",
+     "ktx": null,
+     "role": "orm",
+     "tier": "selected-cover",
+     "sourceSHA256": "6cc5e9e481c9687288cd81efc504452d353ae3381be36cb12e4ec7f996dc1f40",
+     "rawSHA256": "6cc5e9e481c9687288cd81efc504452d353ae3381be36cb12e4ec7f996dc1f40",
+     "rawBytes": 1816734,
+     "ktxSHA256": null,
+     "ktxBytes": 0,
+     "actualDimensions": [
+      1024,
+      1024
+     ],
+     "exactUnresampledSource": true,
+     "KTX2Validated": false,
+     "rawOnly": true,
+     "rawOnlyVerified": true,
+     "rawOnlyReason": "Exact source lossless PNG loaded on demand; fully supported and not a missing/failed encoded source."
+    }
+   },
+   "actualUVTransformGLTF": [
+    0.9765625,
+    0.9765625,
+    0.01171875,
+    0.01171875
+   ],
+   "sourceSHA256": {
+    "color": "6c7b4592c5aba41a14bbbf295f1c692c77f6ccf188d077b7f1ba3a5c6c7a4aa8",
+    "normal": "80f3186a077ed333f0a3d001576ebfd233dd3df02f06dbf858be01913b4bc27c",
+    "orm": "6cc5e9e481c9687288cd81efc504452d353ae3381be36cb12e4ec7f996dc1f40"
+   }
+  },
+  "chapter-a1-trial02": {
+   "roomMaterialName": "Placed cover physical • chapter-a1-trial02",
+   "donorRoomMaterialName": "V16 • special collection | Chapter cover • 01",
+   "maps": {
+    "color": {
+     "raw": "maps/covers/chapter-a1-trial02/selected/color.png",
+     "ktx": null,
+     "role": "color",
+     "tier": "selected-cover",
+     "sourceSHA256": "590d247aa7a8e4e4ed6f706d801f6959e553799500d0cb87193ddfbdd48733db",
+     "rawSHA256": "590d247aa7a8e4e4ed6f706d801f6959e553799500d0cb87193ddfbdd48733db",
+     "rawBytes": 1254075,
+     "ktxSHA256": null,
+     "ktxBytes": 0,
+     "actualDimensions": [
+      1024,
+      1024
+     ],
+     "exactUnresampledSource": true,
+     "KTX2Validated": false,
+     "rawOnly": true,
+     "rawOnlyVerified": true,
+     "rawOnlyReason": "Exact source lossless PNG loaded on demand; fully supported and not a missing/failed encoded source."
+    },
+    "normal": {
+     "raw": "maps/covers/chapter-a1-trial02/selected/normal.png",
+     "ktx": null,
+     "role": "normal",
+     "tier": "selected-cover",
+     "sourceSHA256": "73910391a9053e74efd740f690ea81bc10490deb9d1b5c188a6175b483d0c7e5",
+     "rawSHA256": "73910391a9053e74efd740f690ea81bc10490deb9d1b5c188a6175b483d0c7e5",
+     "rawBytes": 1890638,
+     "ktxSHA256": null,
+     "ktxBytes": 0,
+     "actualDimensions": [
+      1024,
+      1024
+     ],
+     "exactUnresampledSource": true,
+     "KTX2Validated": false,
+     "rawOnly": true,
+     "rawOnlyVerified": true,
+     "rawOnlyReason": "Exact source lossless PNG loaded on demand; fully supported and not a missing/failed encoded source."
+    },
+    "orm": {
+     "raw": "maps/covers/chapter-a1-trial02/selected/orm.png",
+     "ktx": null,
+     "role": "orm",
+     "tier": "selected-cover",
+     "sourceSHA256": "88cf57d7162e5b737859010641e1f927fe4ed6a312db310df419682a6f342343",
+     "rawSHA256": "88cf57d7162e5b737859010641e1f927fe4ed6a312db310df419682a6f342343",
+     "rawBytes": 1811019,
+     "ktxSHA256": null,
+     "ktxBytes": 0,
+     "actualDimensions": [
+      1024,
+      1024
+     ],
+     "exactUnresampledSource": true,
+     "KTX2Validated": false,
+     "rawOnly": true,
+     "rawOnlyVerified": true,
+     "rawOnlyReason": "Exact source lossless PNG loaded on demand; fully supported and not a missing/failed encoded source."
+    }
+   },
+   "actualUVTransformGLTF": [
+    0.9765625,
+    0.9765625,
+    0.01171875,
+    0.01171875
+   ],
+   "sourceSHA256": {
+    "color": "590d247aa7a8e4e4ed6f706d801f6959e553799500d0cb87193ddfbdd48733db",
+    "normal": "73910391a9053e74efd740f690ea81bc10490deb9d1b5c188a6175b483d0c7e5",
+    "orm": "88cf57d7162e5b737859010641e1f927fe4ed6a312db310df419682a6f342343"
+   }
+  },
+  "chapter-a2-01": {
+   "roomMaterialName": "Placed cover physical • chapter-a2-01",
+   "donorRoomMaterialName": "V16 • special collection | Chapter cover • 06",
+   "maps": {
+    "color": {
+     "raw": "maps/covers/chapter-a2-01/selected/color.png",
+     "ktx": null,
+     "role": "color",
+     "tier": "selected-cover",
+     "sourceSHA256": "cdf17d735b9b4349c08c3e7a313f9bb12c641bddf58a76156c90abe70e7b3846",
+     "rawSHA256": "cdf17d735b9b4349c08c3e7a313f9bb12c641bddf58a76156c90abe70e7b3846",
+     "rawBytes": 1423505,
+     "ktxSHA256": null,
+     "ktxBytes": 0,
+     "actualDimensions": [
+      1024,
+      1024
+     ],
+     "exactUnresampledSource": true,
+     "KTX2Validated": false,
+     "rawOnly": true,
+     "rawOnlyVerified": true,
+     "rawOnlyReason": "Exact source lossless PNG loaded on demand; fully supported and not a missing/failed encoded source."
+    },
+    "normal": {
+     "raw": "maps/covers/chapter-a2-01/selected/normal.png",
+     "ktx": null,
+     "role": "normal",
+     "tier": "selected-cover",
+     "sourceSHA256": "18117086922e24cf58f7ac56a647d4204d3121a24616a0171a4531509af22c24",
+     "rawSHA256": "18117086922e24cf58f7ac56a647d4204d3121a24616a0171a4531509af22c24",
+     "rawBytes": 1879384,
+     "ktxSHA256": null,
+     "ktxBytes": 0,
+     "actualDimensions": [
+      1024,
+      1024
+     ],
+     "exactUnresampledSource": true,
+     "KTX2Validated": false,
+     "rawOnly": true,
+     "rawOnlyVerified": true,
+     "rawOnlyReason": "Exact source lossless PNG loaded on demand; fully supported and not a missing/failed encoded source."
+    },
+    "orm": {
+     "raw": "maps/covers/chapter-a2-01/selected/orm.png",
+     "ktx": null,
+     "role": "orm",
+     "tier": "selected-cover",
+     "sourceSHA256": "11f2ffb0d17838a70dbcc14797c46e7de3cdfeac1532465fc9a84a7bf6bf3cac",
+     "rawSHA256": "11f2ffb0d17838a70dbcc14797c46e7de3cdfeac1532465fc9a84a7bf6bf3cac",
+     "rawBytes": 1814865,
+     "ktxSHA256": null,
+     "ktxBytes": 0,
+     "actualDimensions": [
+      1024,
+      1024
+     ],
+     "exactUnresampledSource": true,
+     "KTX2Validated": false,
+     "rawOnly": true,
+     "rawOnlyVerified": true,
+     "rawOnlyReason": "Exact source lossless PNG loaded on demand; fully supported and not a missing/failed encoded source."
+    }
+   },
+   "actualUVTransformGLTF": [
+    0.9765625,
+    0.9765625,
+    0.01171875,
+    0.01171875
+   ],
+   "sourceSHA256": {
+    "color": "cdf17d735b9b4349c08c3e7a313f9bb12c641bddf58a76156c90abe70e7b3846",
+    "normal": "18117086922e24cf58f7ac56a647d4204d3121a24616a0171a4531509af22c24",
+    "orm": "11f2ffb0d17838a70dbcc14797c46e7de3cdfeac1532465fc9a84a7bf6bf3cac"
+   }
+  },
+  "chapter-a2-trial01": {
+   "roomMaterialName": "Placed cover physical • chapter-a2-trial01",
+   "donorRoomMaterialName": "V16 • special collection | Chapter cover • 06",
+   "maps": {
+    "color": {
+     "raw": "maps/covers/chapter-a2-trial01/selected/color.png",
+     "ktx": null,
+     "role": "color",
+     "tier": "selected-cover",
+     "sourceSHA256": "10c7a531c027aa431b7d9dac82457df4704aa62998f005be4596343afd75963b",
+     "rawSHA256": "10c7a531c027aa431b7d9dac82457df4704aa62998f005be4596343afd75963b",
+     "rawBytes": 1401021,
+     "ktxSHA256": null,
+     "ktxBytes": 0,
+     "actualDimensions": [
+      1024,
+      1024
+     ],
+     "exactUnresampledSource": true,
+     "KTX2Validated": false,
+     "rawOnly": true,
+     "rawOnlyVerified": true,
+     "rawOnlyReason": "Exact source lossless PNG loaded on demand; fully supported and not a missing/failed encoded source."
+    },
+    "normal": {
+     "raw": "maps/covers/chapter-a2-trial01/selected/normal.png",
+     "ktx": null,
+     "role": "normal",
+     "tier": "selected-cover",
+     "sourceSHA256": "3ab80a4df719b18e6e962e5f74d41da93f6f7c7dfb033b65d552bed0717e963f",
+     "rawSHA256": "3ab80a4df719b18e6e962e5f74d41da93f6f7c7dfb033b65d552bed0717e963f",
+     "rawBytes": 1883130,
+     "ktxSHA256": null,
+     "ktxBytes": 0,
+     "actualDimensions": [
+      1024,
+      1024
+     ],
+     "exactUnresampledSource": true,
+     "KTX2Validated": false,
+     "rawOnly": true,
+     "rawOnlyVerified": true,
+     "rawOnlyReason": "Exact source lossless PNG loaded on demand; fully supported and not a missing/failed encoded source."
+    },
+    "orm": {
+     "raw": "maps/covers/chapter-a2-trial01/selected/orm.png",
+     "ktx": null,
+     "role": "orm",
+     "tier": "selected-cover",
+     "sourceSHA256": "5ddf9d98e7185ad1a5ed47f80ba1c48065adc0681182b7407a263603295571e4",
+     "rawSHA256": "5ddf9d98e7185ad1a5ed47f80ba1c48065adc0681182b7407a263603295571e4",
+     "rawBytes": 1806802,
+     "ktxSHA256": null,
+     "ktxBytes": 0,
+     "actualDimensions": [
+      1024,
+      1024
+     ],
+     "exactUnresampledSource": true,
+     "KTX2Validated": false,
+     "rawOnly": true,
+     "rawOnlyVerified": true,
+     "rawOnlyReason": "Exact source lossless PNG loaded on demand; fully supported and not a missing/failed encoded source."
+    }
+   },
+   "actualUVTransformGLTF": [
+    0.9765625,
+    0.9765625,
+    0.01171875,
+    0.01171875
+   ],
+   "sourceSHA256": {
+    "color": "10c7a531c027aa431b7d9dac82457df4704aa62998f005be4596343afd75963b",
+    "normal": "3ab80a4df719b18e6e962e5f74d41da93f6f7c7dfb033b65d552bed0717e963f",
+    "orm": "5ddf9d98e7185ad1a5ed47f80ba1c48065adc0681182b7407a263603295571e4"
+   }
+  },
+  "chapter-a2-02": {
+   "roomMaterialName": "Placed cover physical • chapter-a2-02",
+   "donorRoomMaterialName": "V16 • special collection | Chapter cover • 07",
+   "maps": {
+    "color": {
+     "raw": "maps/covers/chapter-a2-02/selected/color.png",
+     "ktx": null,
+     "role": "color",
+     "tier": "selected-cover",
+     "sourceSHA256": "d9016f76f5751995cd7728a9bfc839b94a4c3c29a86bc2bfb24dcc282fe059b0",
+     "rawSHA256": "d9016f76f5751995cd7728a9bfc839b94a4c3c29a86bc2bfb24dcc282fe059b0",
+     "rawBytes": 1345565,
+     "ktxSHA256": null,
+     "ktxBytes": 0,
+     "actualDimensions": [
+      1024,
+      1024
+     ],
+     "exactUnresampledSource": true,
+     "KTX2Validated": false,
+     "rawOnly": true,
+     "rawOnlyVerified": true,
+     "rawOnlyReason": "Exact source lossless PNG loaded on demand; fully supported and not a missing/failed encoded source."
+    },
+    "normal": {
+     "raw": "maps/covers/chapter-a2-02/selected/normal.png",
+     "ktx": null,
+     "role": "normal",
+     "tier": "selected-cover",
+     "sourceSHA256": "f7d59d6ad63f5f334abf5b92c5a9da80af7cc66e7f0ff912e62d9bc68d886b5f",
+     "rawSHA256": "f7d59d6ad63f5f334abf5b92c5a9da80af7cc66e7f0ff912e62d9bc68d886b5f",
+     "rawBytes": 1841617,
+     "ktxSHA256": null,
+     "ktxBytes": 0,
+     "actualDimensions": [
+      1024,
+      1024
+     ],
+     "exactUnresampledSource": true,
+     "KTX2Validated": false,
+     "rawOnly": true,
+     "rawOnlyVerified": true,
+     "rawOnlyReason": "Exact source lossless PNG loaded on demand; fully supported and not a missing/failed encoded source."
+    },
+    "orm": {
+     "raw": "maps/covers/chapter-a2-02/selected/orm.png",
+     "ktx": null,
+     "role": "orm",
+     "tier": "selected-cover",
+     "sourceSHA256": "de1ab4de3e0ba261ccfe27950a49a69212c1254e4166992361059adbb698c506",
+     "rawSHA256": "de1ab4de3e0ba261ccfe27950a49a69212c1254e4166992361059adbb698c506",
+     "rawBytes": 1826388,
+     "ktxSHA256": null,
+     "ktxBytes": 0,
+     "actualDimensions": [
+      1024,
+      1024
+     ],
+     "exactUnresampledSource": true,
+     "KTX2Validated": false,
+     "rawOnly": true,
+     "rawOnlyVerified": true,
+     "rawOnlyReason": "Exact source lossless PNG loaded on demand; fully supported and not a missing/failed encoded source."
+    }
+   },
+   "actualUVTransformGLTF": [
+    0.9765625,
+    0.9765625,
+    0.01171875,
+    0.01171875
+   ],
+   "sourceSHA256": {
+    "color": "d9016f76f5751995cd7728a9bfc839b94a4c3c29a86bc2bfb24dcc282fe059b0",
+    "normal": "f7d59d6ad63f5f334abf5b92c5a9da80af7cc66e7f0ff912e62d9bc68d886b5f",
+    "orm": "de1ab4de3e0ba261ccfe27950a49a69212c1254e4166992361059adbb698c506"
+   }
+  },
+  "chapter-a2-trial02": {
+   "roomMaterialName": "Placed cover physical • chapter-a2-trial02",
+   "donorRoomMaterialName": "V16 • special collection | Chapter cover • 07",
+   "maps": {
+    "color": {
+     "raw": "maps/covers/chapter-a2-trial02/selected/color.png",
+     "ktx": null,
+     "role": "color",
+     "tier": "selected-cover",
+     "sourceSHA256": "fd158a090eb2695676f75e37c920b106a6f2378af3c7e4b04d561b2c0e0976ea",
+     "rawSHA256": "fd158a090eb2695676f75e37c920b106a6f2378af3c7e4b04d561b2c0e0976ea",
+     "rawBytes": 1317454,
+     "ktxSHA256": null,
+     "ktxBytes": 0,
+     "actualDimensions": [
+      1024,
+      1024
+     ],
+     "exactUnresampledSource": true,
+     "KTX2Validated": false,
+     "rawOnly": true,
+     "rawOnlyVerified": true,
+     "rawOnlyReason": "Exact source lossless PNG loaded on demand; fully supported and not a missing/failed encoded source."
+    },
+    "normal": {
+     "raw": "maps/covers/chapter-a2-trial02/selected/normal.png",
+     "ktx": null,
+     "role": "normal",
+     "tier": "selected-cover",
+     "sourceSHA256": "4e2082c4650b3592aea40c7f4ebbd7592881449226b21d1a92c04e0c9473f287",
+     "rawSHA256": "4e2082c4650b3592aea40c7f4ebbd7592881449226b21d1a92c04e0c9473f287",
+     "rawBytes": 1841618,
+     "ktxSHA256": null,
+     "ktxBytes": 0,
+     "actualDimensions": [
+      1024,
+      1024
+     ],
+     "exactUnresampledSource": true,
+     "KTX2Validated": false,
+     "rawOnly": true,
+     "rawOnlyVerified": true,
+     "rawOnlyReason": "Exact source lossless PNG loaded on demand; fully supported and not a missing/failed encoded source."
+    },
+    "orm": {
+     "raw": "maps/covers/chapter-a2-trial02/selected/orm.png",
+     "ktx": null,
+     "role": "orm",
+     "tier": "selected-cover",
+     "sourceSHA256": "e43aa8b2d3c9d77f689253711d3991ea53c2b61e17b60b88f070bf3ef94cdf5f",
+     "rawSHA256": "e43aa8b2d3c9d77f689253711d3991ea53c2b61e17b60b88f070bf3ef94cdf5f",
+     "rawBytes": 1816860,
+     "ktxSHA256": null,
+     "ktxBytes": 0,
+     "actualDimensions": [
+      1024,
+      1024
+     ],
+     "exactUnresampledSource": true,
+     "KTX2Validated": false,
+     "rawOnly": true,
+     "rawOnlyVerified": true,
+     "rawOnlyReason": "Exact source lossless PNG loaded on demand; fully supported and not a missing/failed encoded source."
+    }
+   },
+   "actualUVTransformGLTF": [
+    0.9765625,
+    0.9765625,
+    0.01171875,
+    0.01171875
+   ],
+   "sourceSHA256": {
+    "color": "fd158a090eb2695676f75e37c920b106a6f2378af3c7e4b04d561b2c0e0976ea",
+    "normal": "4e2082c4650b3592aea40c7f4ebbd7592881449226b21d1a92c04e0c9473f287",
+    "orm": "e43aa8b2d3c9d77f689253711d3991ea53c2b61e17b60b88f070bf3ef94cdf5f"
+   }
+  },
+  "chapter-a1-03": {
+   "roomMaterialName": "Placed cover physical • chapter-a1-03",
+   "donorRoomMaterialName": "V16 • special collection | Chapter cover • 02",
+   "maps": {
+    "color": {
+     "raw": "maps/covers/chapter-a1-03/selected/color.png",
+     "ktx": null,
+     "role": "color",
+     "tier": "selected-cover",
+     "sourceSHA256": "48b3e83396919513e30728c87966af98b0deffcf3032cf4bf3da719b0ee3440d",
+     "rawSHA256": "48b3e83396919513e30728c87966af98b0deffcf3032cf4bf3da719b0ee3440d",
+     "rawBytes": 1215213,
+     "ktxSHA256": null,
+     "ktxBytes": 0,
+     "actualDimensions": [
+      1024,
+      1024
+     ],
+     "exactUnresampledSource": true,
+     "KTX2Validated": false,
+     "rawOnly": true,
+     "rawOnlyVerified": true,
+     "rawOnlyReason": "Exact source lossless PNG loaded on demand; fully supported and not a missing/failed encoded source."
+    },
+    "normal": {
+     "raw": "maps/covers/chapter-a1-03/selected/normal.png",
+     "ktx": null,
+     "role": "normal",
+     "tier": "selected-cover",
+     "sourceSHA256": "f2b5ddcd62266fe4298f714498738b26dd747bcd5f6317d34e48e7f25e38c1b5",
+     "rawSHA256": "f2b5ddcd62266fe4298f714498738b26dd747bcd5f6317d34e48e7f25e38c1b5",
+     "rawBytes": 1831934,
+     "ktxSHA256": null,
+     "ktxBytes": 0,
+     "actualDimensions": [
+      1024,
+      1024
+     ],
+     "exactUnresampledSource": true,
+     "KTX2Validated": false,
+     "rawOnly": true,
+     "rawOnlyVerified": true,
+     "rawOnlyReason": "Exact source lossless PNG loaded on demand; fully supported and not a missing/failed encoded source."
+    },
+    "orm": {
+     "raw": "maps/covers/chapter-a1-03/selected/orm.png",
+     "ktx": null,
+     "role": "orm",
+     "tier": "selected-cover",
+     "sourceSHA256": "2f78dda47f71af04b04f0697754ede36f0007dee2d63772dcccd5ab5beef0e4b",
+     "rawSHA256": "2f78dda47f71af04b04f0697754ede36f0007dee2d63772dcccd5ab5beef0e4b",
+     "rawBytes": 1830658,
+     "ktxSHA256": null,
+     "ktxBytes": 0,
+     "actualDimensions": [
+      1024,
+      1024
+     ],
+     "exactUnresampledSource": true,
+     "KTX2Validated": false,
+     "rawOnly": true,
+     "rawOnlyVerified": true,
+     "rawOnlyReason": "Exact source lossless PNG loaded on demand; fully supported and not a missing/failed encoded source."
+    }
+   },
+   "actualUVTransformGLTF": [
+    0.9765625,
+    0.9765625,
+    0.01171875,
+    0.01171875
+   ],
+   "sourceSHA256": {
+    "color": "48b3e83396919513e30728c87966af98b0deffcf3032cf4bf3da719b0ee3440d",
+    "normal": "f2b5ddcd62266fe4298f714498738b26dd747bcd5f6317d34e48e7f25e38c1b5",
+    "orm": "2f78dda47f71af04b04f0697754ede36f0007dee2d63772dcccd5ab5beef0e4b"
+   }
+  },
+  "chapter-a1-trial03": {
+   "roomMaterialName": "Placed cover physical • chapter-a1-trial03",
+   "donorRoomMaterialName": "V16 • special collection | Chapter cover • 02",
+   "maps": {
+    "color": {
+     "raw": "maps/covers/chapter-a1-trial03/selected/color.png",
+     "ktx": null,
+     "role": "color",
+     "tier": "selected-cover",
+     "sourceSHA256": "52cabf1daa86123bbdef279999d5982d51ee48dd3070348682340cc394982308",
+     "rawSHA256": "52cabf1daa86123bbdef279999d5982d51ee48dd3070348682340cc394982308",
+     "rawBytes": 1195012,
+     "ktxSHA256": null,
+     "ktxBytes": 0,
+     "actualDimensions": [
+      1024,
+      1024
+     ],
+     "exactUnresampledSource": true,
+     "KTX2Validated": false,
+     "rawOnly": true,
+     "rawOnlyVerified": true,
+     "rawOnlyReason": "Exact source lossless PNG loaded on demand; fully supported and not a missing/failed encoded source."
+    },
+    "normal": {
+     "raw": "maps/covers/chapter-a1-trial03/selected/normal.png",
+     "ktx": null,
+     "role": "normal",
+     "tier": "selected-cover",
+     "sourceSHA256": "6ebca66658ba768af90bd41fb01d6cdeab5b51ab51ec490553ccc546fb35bb00",
+     "rawSHA256": "6ebca66658ba768af90bd41fb01d6cdeab5b51ab51ec490553ccc546fb35bb00",
+     "rawBytes": 1830984,
+     "ktxSHA256": null,
+     "ktxBytes": 0,
+     "actualDimensions": [
+      1024,
+      1024
+     ],
+     "exactUnresampledSource": true,
+     "KTX2Validated": false,
+     "rawOnly": true,
+     "rawOnlyVerified": true,
+     "rawOnlyReason": "Exact source lossless PNG loaded on demand; fully supported and not a missing/failed encoded source."
+    },
+    "orm": {
+     "raw": "maps/covers/chapter-a1-trial03/selected/orm.png",
+     "ktx": null,
+     "role": "orm",
+     "tier": "selected-cover",
+     "sourceSHA256": "4294afbded309d5e22c72ccbf79033470814c460d66510bff8a882fc16969b30",
+     "rawSHA256": "4294afbded309d5e22c72ccbf79033470814c460d66510bff8a882fc16969b30",
+     "rawBytes": 1826061,
+     "ktxSHA256": null,
+     "ktxBytes": 0,
+     "actualDimensions": [
+      1024,
+      1024
+     ],
+     "exactUnresampledSource": true,
+     "KTX2Validated": false,
+     "rawOnly": true,
+     "rawOnlyVerified": true,
+     "rawOnlyReason": "Exact source lossless PNG loaded on demand; fully supported and not a missing/failed encoded source."
+    }
+   },
+   "actualUVTransformGLTF": [
+    0.9765625,
+    0.9765625,
+    0.01171875,
+    0.01171875
+   ],
+   "sourceSHA256": {
+    "color": "52cabf1daa86123bbdef279999d5982d51ee48dd3070348682340cc394982308",
+    "normal": "6ebca66658ba768af90bd41fb01d6cdeab5b51ab51ec490553ccc546fb35bb00",
+    "orm": "4294afbded309d5e22c72ccbf79033470814c460d66510bff8a882fc16969b30"
+   }
+  },
+  "chapter-a1-04": {
+   "roomMaterialName": "Placed cover physical • chapter-a1-04",
+   "donorRoomMaterialName": "V16 • special collection | Chapter cover • 03",
+   "maps": {
+    "color": {
+     "raw": "maps/covers/chapter-a1-04/selected/color.png",
+     "ktx": null,
+     "role": "color",
+     "tier": "selected-cover",
+     "sourceSHA256": "124addf5d6631010ee0e1390ee3339d2798b07b31a8d0f10082b31d6bc51fc11",
+     "rawSHA256": "124addf5d6631010ee0e1390ee3339d2798b07b31a8d0f10082b31d6bc51fc11",
+     "rawBytes": 1313987,
+     "ktxSHA256": null,
+     "ktxBytes": 0,
+     "actualDimensions": [
+      1024,
+      1024
+     ],
+     "exactUnresampledSource": true,
+     "KTX2Validated": false,
+     "rawOnly": true,
+     "rawOnlyVerified": true,
+     "rawOnlyReason": "Exact source lossless PNG loaded on demand; fully supported and not a missing/failed encoded source."
+    },
+    "normal": {
+     "raw": "maps/covers/chapter-a1-04/selected/normal.png",
+     "ktx": null,
+     "role": "normal",
+     "tier": "selected-cover",
+     "sourceSHA256": "ab37718b223bc646af8812e8430c27e46041d66b5527e89067f40b5fc1768d0f",
+     "rawSHA256": "ab37718b223bc646af8812e8430c27e46041d66b5527e89067f40b5fc1768d0f",
+     "rawBytes": 1850506,
+     "ktxSHA256": null,
+     "ktxBytes": 0,
+     "actualDimensions": [
+      1024,
+      1024
+     ],
+     "exactUnresampledSource": true,
+     "KTX2Validated": false,
+     "rawOnly": true,
+     "rawOnlyVerified": true,
+     "rawOnlyReason": "Exact source lossless PNG loaded on demand; fully supported and not a missing/failed encoded source."
+    },
+    "orm": {
+     "raw": "maps/covers/chapter-a1-04/selected/orm.png",
+     "ktx": null,
+     "role": "orm",
+     "tier": "selected-cover",
+     "sourceSHA256": "cdb6bf5be9147f5100199d1bf99e5d11eef8fe7f06e93f83434afd8d85e7a2d8",
+     "rawSHA256": "cdb6bf5be9147f5100199d1bf99e5d11eef8fe7f06e93f83434afd8d85e7a2d8",
+     "rawBytes": 1824490,
+     "ktxSHA256": null,
+     "ktxBytes": 0,
+     "actualDimensions": [
+      1024,
+      1024
+     ],
+     "exactUnresampledSource": true,
+     "KTX2Validated": false,
+     "rawOnly": true,
+     "rawOnlyVerified": true,
+     "rawOnlyReason": "Exact source lossless PNG loaded on demand; fully supported and not a missing/failed encoded source."
+    }
+   },
+   "actualUVTransformGLTF": [
+    0.9765625,
+    0.9765625,
+    0.01171875,
+    0.01171875
+   ],
+   "sourceSHA256": {
+    "color": "124addf5d6631010ee0e1390ee3339d2798b07b31a8d0f10082b31d6bc51fc11",
+    "normal": "ab37718b223bc646af8812e8430c27e46041d66b5527e89067f40b5fc1768d0f",
+    "orm": "cdb6bf5be9147f5100199d1bf99e5d11eef8fe7f06e93f83434afd8d85e7a2d8"
+   }
+  },
+  "chapter-a1-trial04": {
+   "roomMaterialName": "Placed cover physical • chapter-a1-trial04",
+   "donorRoomMaterialName": "V16 • special collection | Chapter cover • 03",
+   "maps": {
+    "color": {
+     "raw": "maps/covers/chapter-a1-trial04/selected/color.png",
+     "ktx": null,
+     "role": "color",
+     "tier": "selected-cover",
+     "sourceSHA256": "be5d3eb24fbb0893e7a079c88004d2517ed02797665eeb1be04b761e3340bf84",
+     "rawSHA256": "be5d3eb24fbb0893e7a079c88004d2517ed02797665eeb1be04b761e3340bf84",
+     "rawBytes": 1288269,
+     "ktxSHA256": null,
+     "ktxBytes": 0,
+     "actualDimensions": [
+      1024,
+      1024
+     ],
+     "exactUnresampledSource": true,
+     "KTX2Validated": false,
+     "rawOnly": true,
+     "rawOnlyVerified": true,
+     "rawOnlyReason": "Exact source lossless PNG loaded on demand; fully supported and not a missing/failed encoded source."
+    },
+    "normal": {
+     "raw": "maps/covers/chapter-a1-trial04/selected/normal.png",
+     "ktx": null,
+     "role": "normal",
+     "tier": "selected-cover",
+     "sourceSHA256": "26acb69773302dd640c5aca781693349721c9f11f752a761323006854d14bd97",
+     "rawSHA256": "26acb69773302dd640c5aca781693349721c9f11f752a761323006854d14bd97",
+     "rawBytes": 1847566,
+     "ktxSHA256": null,
+     "ktxBytes": 0,
+     "actualDimensions": [
+      1024,
+      1024
+     ],
+     "exactUnresampledSource": true,
+     "KTX2Validated": false,
+     "rawOnly": true,
+     "rawOnlyVerified": true,
+     "rawOnlyReason": "Exact source lossless PNG loaded on demand; fully supported and not a missing/failed encoded source."
+    },
+    "orm": {
+     "raw": "maps/covers/chapter-a1-trial04/selected/orm.png",
+     "ktx": null,
+     "role": "orm",
+     "tier": "selected-cover",
+     "sourceSHA256": "f153ad4c14b1caf45617574da597066257dba0148fa4fe203fe57589a94fe054",
+     "rawSHA256": "f153ad4c14b1caf45617574da597066257dba0148fa4fe203fe57589a94fe054",
+     "rawBytes": 1815524,
+     "ktxSHA256": null,
+     "ktxBytes": 0,
+     "actualDimensions": [
+      1024,
+      1024
+     ],
+     "exactUnresampledSource": true,
+     "KTX2Validated": false,
+     "rawOnly": true,
+     "rawOnlyVerified": true,
+     "rawOnlyReason": "Exact source lossless PNG loaded on demand; fully supported and not a missing/failed encoded source."
+    }
+   },
+   "actualUVTransformGLTF": [
+    0.9765625,
+    0.9765625,
+    0.01171875,
+    0.01171875
+   ],
+   "sourceSHA256": {
+    "color": "be5d3eb24fbb0893e7a079c88004d2517ed02797665eeb1be04b761e3340bf84",
+    "normal": "26acb69773302dd640c5aca781693349721c9f11f752a761323006854d14bd97",
+    "orm": "f153ad4c14b1caf45617574da597066257dba0148fa4fe203fe57589a94fe054"
+   }
+  },
+  "chapter-a2-03": {
+   "roomMaterialName": "Placed cover physical • chapter-a2-03",
+   "donorRoomMaterialName": "V16 • special collection | Chapter cover • 08",
+   "maps": {
+    "color": {
+     "raw": "maps/covers/chapter-a2-03/selected/color.png",
+     "ktx": null,
+     "role": "color",
+     "tier": "selected-cover",
+     "sourceSHA256": "ea3b665f1d835420d99b3c0b2bb3da32aee72213de31eb4da3011111f63041f0",
+     "rawSHA256": "ea3b665f1d835420d99b3c0b2bb3da32aee72213de31eb4da3011111f63041f0",
+     "rawBytes": 1457627,
+     "ktxSHA256": null,
+     "ktxBytes": 0,
+     "actualDimensions": [
+      1024,
+      1024
+     ],
+     "exactUnresampledSource": true,
+     "KTX2Validated": false,
+     "rawOnly": true,
+     "rawOnlyVerified": true,
+     "rawOnlyReason": "Exact source lossless PNG loaded on demand; fully supported and not a missing/failed encoded source."
+    },
+    "normal": {
+     "raw": "maps/covers/chapter-a2-03/selected/normal.png",
+     "ktx": null,
+     "role": "normal",
+     "tier": "selected-cover",
+     "sourceSHA256": "c9d5c975740873ddbdd4b6ba31ed88a0c1336db12e5f256f369d5759fabd5ea8",
+     "rawSHA256": "c9d5c975740873ddbdd4b6ba31ed88a0c1336db12e5f256f369d5759fabd5ea8",
+     "rawBytes": 1860583,
+     "ktxSHA256": null,
+     "ktxBytes": 0,
+     "actualDimensions": [
+      1024,
+      1024
+     ],
+     "exactUnresampledSource": true,
+     "KTX2Validated": false,
+     "rawOnly": true,
+     "rawOnlyVerified": true,
+     "rawOnlyReason": "Exact source lossless PNG loaded on demand; fully supported and not a missing/failed encoded source."
+    },
+    "orm": {
+     "raw": "maps/covers/chapter-a2-03/selected/orm.png",
+     "ktx": null,
+     "role": "orm",
+     "tier": "selected-cover",
+     "sourceSHA256": "f4693a9e71e1fa586af72f3f6b84c1078c4eb461aa7cac9d8244d3a2b21f43a1",
+     "rawSHA256": "f4693a9e71e1fa586af72f3f6b84c1078c4eb461aa7cac9d8244d3a2b21f43a1",
+     "rawBytes": 1816494,
+     "ktxSHA256": null,
+     "ktxBytes": 0,
+     "actualDimensions": [
+      1024,
+      1024
+     ],
+     "exactUnresampledSource": true,
+     "KTX2Validated": false,
+     "rawOnly": true,
+     "rawOnlyVerified": true,
+     "rawOnlyReason": "Exact source lossless PNG loaded on demand; fully supported and not a missing/failed encoded source."
+    }
+   },
+   "actualUVTransformGLTF": [
+    0.9765625,
+    0.9765625,
+    0.01171875,
+    0.01171875
+   ],
+   "sourceSHA256": {
+    "color": "ea3b665f1d835420d99b3c0b2bb3da32aee72213de31eb4da3011111f63041f0",
+    "normal": "c9d5c975740873ddbdd4b6ba31ed88a0c1336db12e5f256f369d5759fabd5ea8",
+    "orm": "f4693a9e71e1fa586af72f3f6b84c1078c4eb461aa7cac9d8244d3a2b21f43a1"
+   }
+  },
+  "chapter-a2-trial03": {
+   "roomMaterialName": "Placed cover physical • chapter-a2-trial03",
+   "donorRoomMaterialName": "V16 • special collection | Chapter cover • 08",
+   "maps": {
+    "color": {
+     "raw": "maps/covers/chapter-a2-trial03/selected/color.png",
+     "ktx": null,
+     "role": "color",
+     "tier": "selected-cover",
+     "sourceSHA256": "89cb9fb3e78b292bfbca1b7f48b318fa0d9940e4880da372aba130a6fd503cd3",
+     "rawSHA256": "89cb9fb3e78b292bfbca1b7f48b318fa0d9940e4880da372aba130a6fd503cd3",
+     "rawBytes": 1441143,
+     "ktxSHA256": null,
+     "ktxBytes": 0,
+     "actualDimensions": [
+      1024,
+      1024
+     ],
+     "exactUnresampledSource": true,
+     "KTX2Validated": false,
+     "rawOnly": true,
+     "rawOnlyVerified": true,
+     "rawOnlyReason": "Exact source lossless PNG loaded on demand; fully supported and not a missing/failed encoded source."
+    },
+    "normal": {
+     "raw": "maps/covers/chapter-a2-trial03/selected/normal.png",
+     "ktx": null,
+     "role": "normal",
+     "tier": "selected-cover",
+     "sourceSHA256": "2ee2b20c10074ca9a6a92b066e7bd1d0c761f65d160cd646cf3f2e054c3d95f8",
+     "rawSHA256": "2ee2b20c10074ca9a6a92b066e7bd1d0c761f65d160cd646cf3f2e054c3d95f8",
+     "rawBytes": 1865431,
+     "ktxSHA256": null,
+     "ktxBytes": 0,
+     "actualDimensions": [
+      1024,
+      1024
+     ],
+     "exactUnresampledSource": true,
+     "KTX2Validated": false,
+     "rawOnly": true,
+     "rawOnlyVerified": true,
+     "rawOnlyReason": "Exact source lossless PNG loaded on demand; fully supported and not a missing/failed encoded source."
+    },
+    "orm": {
+     "raw": "maps/covers/chapter-a2-trial03/selected/orm.png",
+     "ktx": null,
+     "role": "orm",
+     "tier": "selected-cover",
+     "sourceSHA256": "e2fa69d6c6410bab170e7d10af51f996dff9d422cb88471e3663941c97371095",
+     "rawSHA256": "e2fa69d6c6410bab170e7d10af51f996dff9d422cb88471e3663941c97371095",
+     "rawBytes": 1810351,
+     "ktxSHA256": null,
+     "ktxBytes": 0,
+     "actualDimensions": [
+      1024,
+      1024
+     ],
+     "exactUnresampledSource": true,
+     "KTX2Validated": false,
+     "rawOnly": true,
+     "rawOnlyVerified": true,
+     "rawOnlyReason": "Exact source lossless PNG loaded on demand; fully supported and not a missing/failed encoded source."
+    }
+   },
+   "actualUVTransformGLTF": [
+    0.9765625,
+    0.9765625,
+    0.01171875,
+    0.01171875
+   ],
+   "sourceSHA256": {
+    "color": "89cb9fb3e78b292bfbca1b7f48b318fa0d9940e4880da372aba130a6fd503cd3",
+    "normal": "2ee2b20c10074ca9a6a92b066e7bd1d0c761f65d160cd646cf3f2e054c3d95f8",
+    "orm": "e2fa69d6c6410bab170e7d10af51f996dff9d422cb88471e3663941c97371095"
+   }
+  },
+  "chapter-a2-04": {
+   "roomMaterialName": "Placed cover physical • chapter-a2-04",
+   "donorRoomMaterialName": "V16 • special collection | Chapter cover • 09",
+   "maps": {
+    "color": {
+     "raw": "maps/covers/chapter-a2-04/selected/color.png",
+     "ktx": null,
+     "role": "color",
+     "tier": "selected-cover",
+     "sourceSHA256": "272d81591a8d55c579bb05f8a7fa2fcfd5917bec575435a5e5c5b8264b0713f3",
+     "rawSHA256": "272d81591a8d55c579bb05f8a7fa2fcfd5917bec575435a5e5c5b8264b0713f3",
+     "rawBytes": 1141654,
+     "ktxSHA256": null,
+     "ktxBytes": 0,
+     "actualDimensions": [
+      1024,
+      1024
+     ],
+     "exactUnresampledSource": true,
+     "KTX2Validated": false,
+     "rawOnly": true,
+     "rawOnlyVerified": true,
+     "rawOnlyReason": "Exact source lossless PNG loaded on demand; fully supported and not a missing/failed encoded source."
+    },
+    "normal": {
+     "raw": "maps/covers/chapter-a2-04/selected/normal.png",
+     "ktx": null,
+     "role": "normal",
+     "tier": "selected-cover",
+     "sourceSHA256": "30f993f129ba1855bdeb98d4f3208b503a8f923037a1d3082103fab838b9fc07",
+     "rawSHA256": "30f993f129ba1855bdeb98d4f3208b503a8f923037a1d3082103fab838b9fc07",
+     "rawBytes": 1865369,
+     "ktxSHA256": null,
+     "ktxBytes": 0,
+     "actualDimensions": [
+      1024,
+      1024
+     ],
+     "exactUnresampledSource": true,
+     "KTX2Validated": false,
+     "rawOnly": true,
+     "rawOnlyVerified": true,
+     "rawOnlyReason": "Exact source lossless PNG loaded on demand; fully supported and not a missing/failed encoded source."
+    },
+    "orm": {
+     "raw": "maps/covers/chapter-a2-04/selected/orm.png",
+     "ktx": null,
+     "role": "orm",
+     "tier": "selected-cover",
+     "sourceSHA256": "a9373b417a59534c87869ed74945fe177bffb91be977ff5cafd935d9d9017531",
+     "rawSHA256": "a9373b417a59534c87869ed74945fe177bffb91be977ff5cafd935d9d9017531",
+     "rawBytes": 1809001,
+     "ktxSHA256": null,
+     "ktxBytes": 0,
+     "actualDimensions": [
+      1024,
+      1024
+     ],
+     "exactUnresampledSource": true,
+     "KTX2Validated": false,
+     "rawOnly": true,
+     "rawOnlyVerified": true,
+     "rawOnlyReason": "Exact source lossless PNG loaded on demand; fully supported and not a missing/failed encoded source."
+    }
+   },
+   "actualUVTransformGLTF": [
+    0.9765625,
+    0.9765625,
+    0.01171875,
+    0.01171875
+   ],
+   "sourceSHA256": {
+    "color": "272d81591a8d55c579bb05f8a7fa2fcfd5917bec575435a5e5c5b8264b0713f3",
+    "normal": "30f993f129ba1855bdeb98d4f3208b503a8f923037a1d3082103fab838b9fc07",
+    "orm": "a9373b417a59534c87869ed74945fe177bffb91be977ff5cafd935d9d9017531"
+   }
+  },
+  "chapter-a2-trial04": {
+   "roomMaterialName": "Placed cover physical • chapter-a2-trial04",
+   "donorRoomMaterialName": "V16 • special collection | Chapter cover • 09",
+   "maps": {
+    "color": {
+     "raw": "maps/covers/chapter-a2-trial04/selected/color.png",
+     "ktx": null,
+     "role": "color",
+     "tier": "selected-cover",
+     "sourceSHA256": "b4da8f5e271a109b1e66b279830dedc2d2ee79cfb9f1e30176a83ef4ca7c78b3",
+     "rawSHA256": "b4da8f5e271a109b1e66b279830dedc2d2ee79cfb9f1e30176a83ef4ca7c78b3",
+     "rawBytes": 1116867,
+     "ktxSHA256": null,
+     "ktxBytes": 0,
+     "actualDimensions": [
+      1024,
+      1024
+     ],
+     "exactUnresampledSource": true,
+     "KTX2Validated": false,
+     "rawOnly": true,
+     "rawOnlyVerified": true,
+     "rawOnlyReason": "Exact source lossless PNG loaded on demand; fully supported and not a missing/failed encoded source."
+    },
+    "normal": {
+     "raw": "maps/covers/chapter-a2-trial04/selected/normal.png",
+     "ktx": null,
+     "role": "normal",
+     "tier": "selected-cover",
+     "sourceSHA256": "f7f89eb15b9946f4793179965de4905f9216bad39e7786fa5facc7643ba882ae",
+     "rawSHA256": "f7f89eb15b9946f4793179965de4905f9216bad39e7786fa5facc7643ba882ae",
+     "rawBytes": 1863683,
+     "ktxSHA256": null,
+     "ktxBytes": 0,
+     "actualDimensions": [
+      1024,
+      1024
+     ],
+     "exactUnresampledSource": true,
+     "KTX2Validated": false,
+     "rawOnly": true,
+     "rawOnlyVerified": true,
+     "rawOnlyReason": "Exact source lossless PNG loaded on demand; fully supported and not a missing/failed encoded source."
+    },
+    "orm": {
+     "raw": "maps/covers/chapter-a2-trial04/selected/orm.png",
+     "ktx": null,
+     "role": "orm",
+     "tier": "selected-cover",
+     "sourceSHA256": "50198894f362d1fbfa4a89456f422fd4539d9d3fb98df6c5957e61b058688e55",
+     "rawSHA256": "50198894f362d1fbfa4a89456f422fd4539d9d3fb98df6c5957e61b058688e55",
+     "rawBytes": 1802841,
+     "ktxSHA256": null,
+     "ktxBytes": 0,
+     "actualDimensions": [
+      1024,
+      1024
+     ],
+     "exactUnresampledSource": true,
+     "KTX2Validated": false,
+     "rawOnly": true,
+     "rawOnlyVerified": true,
+     "rawOnlyReason": "Exact source lossless PNG loaded on demand; fully supported and not a missing/failed encoded source."
+    }
+   },
+   "actualUVTransformGLTF": [
+    0.9765625,
+    0.9765625,
+    0.01171875,
+    0.01171875
+   ],
+   "sourceSHA256": {
+    "color": "b4da8f5e271a109b1e66b279830dedc2d2ee79cfb9f1e30176a83ef4ca7c78b3",
+    "normal": "f7f89eb15b9946f4793179965de4905f9216bad39e7786fa5facc7643ba882ae",
+    "orm": "50198894f362d1fbfa4a89456f422fd4539d9d3fb98df6c5957e61b058688e55"
+   }
+  },
+  "chapter-a1-05": {
+   "roomMaterialName": "Placed cover physical • chapter-a1-05",
+   "donorRoomMaterialName": "V16 • special collection | Chapter cover • 04",
+   "maps": {
+    "color": {
+     "raw": "maps/covers/chapter-a1-05/selected/color.png",
+     "ktx": null,
+     "role": "color",
+     "tier": "selected-cover",
+     "sourceSHA256": "cc63bc333c6d9500c10182a24099e52bdffd96ff2210262729e1fb9d2b552148",
+     "rawSHA256": "cc63bc333c6d9500c10182a24099e52bdffd96ff2210262729e1fb9d2b552148",
+     "rawBytes": 1437702,
+     "ktxSHA256": null,
+     "ktxBytes": 0,
+     "actualDimensions": [
+      1024,
+      1024
+     ],
+     "exactUnresampledSource": true,
+     "KTX2Validated": false,
+     "rawOnly": true,
+     "rawOnlyVerified": true,
+     "rawOnlyReason": "Exact source lossless PNG loaded on demand; fully supported and not a missing/failed encoded source."
+    },
+    "normal": {
+     "raw": "maps/covers/chapter-a1-05/selected/normal.png",
+     "ktx": null,
+     "role": "normal",
+     "tier": "selected-cover",
+     "sourceSHA256": "f3197e3baca7f86e72e6c345f185dd8c05fcf88288ea97cb90be001ab55c5e87",
+     "rawSHA256": "f3197e3baca7f86e72e6c345f185dd8c05fcf88288ea97cb90be001ab55c5e87",
+     "rawBytes": 1873089,
+     "ktxSHA256": null,
+     "ktxBytes": 0,
+     "actualDimensions": [
+      1024,
+      1024
+     ],
+     "exactUnresampledSource": true,
+     "KTX2Validated": false,
+     "rawOnly": true,
+     "rawOnlyVerified": true,
+     "rawOnlyReason": "Exact source lossless PNG loaded on demand; fully supported and not a missing/failed encoded source."
+    },
+    "orm": {
+     "raw": "maps/covers/chapter-a1-05/selected/orm.png",
+     "ktx": null,
+     "role": "orm",
+     "tier": "selected-cover",
+     "sourceSHA256": "b2ae020247482c20a115eb26c6a76fcc93bea22430eb4f1423abbf5ea96429ce",
+     "rawSHA256": "b2ae020247482c20a115eb26c6a76fcc93bea22430eb4f1423abbf5ea96429ce",
+     "rawBytes": 1809336,
+     "ktxSHA256": null,
+     "ktxBytes": 0,
+     "actualDimensions": [
+      1024,
+      1024
+     ],
+     "exactUnresampledSource": true,
+     "KTX2Validated": false,
+     "rawOnly": true,
+     "rawOnlyVerified": true,
+     "rawOnlyReason": "Exact source lossless PNG loaded on demand; fully supported and not a missing/failed encoded source."
+    }
+   },
+   "actualUVTransformGLTF": [
+    0.9765625,
+    0.9765625,
+    0.01171875,
+    0.01171875
+   ],
+   "sourceSHA256": {
+    "color": "cc63bc333c6d9500c10182a24099e52bdffd96ff2210262729e1fb9d2b552148",
+    "normal": "f3197e3baca7f86e72e6c345f185dd8c05fcf88288ea97cb90be001ab55c5e87",
+    "orm": "b2ae020247482c20a115eb26c6a76fcc93bea22430eb4f1423abbf5ea96429ce"
+   }
+  },
+  "chapter-a1-trial05": {
+   "roomMaterialName": "Placed cover physical • chapter-a1-trial05",
+   "donorRoomMaterialName": "V16 • special collection | Chapter cover • 04",
+   "maps": {
+    "color": {
+     "raw": "maps/covers/chapter-a1-trial05/selected/color.png",
+     "ktx": null,
+     "role": "color",
+     "tier": "selected-cover",
+     "sourceSHA256": "1805a7e55d5601c7b16353fb215dcc67ed429a78e211b8dcf8b6d81816ba4591",
+     "rawSHA256": "1805a7e55d5601c7b16353fb215dcc67ed429a78e211b8dcf8b6d81816ba4591",
+     "rawBytes": 1424989,
+     "ktxSHA256": null,
+     "ktxBytes": 0,
+     "actualDimensions": [
+      1024,
+      1024
+     ],
+     "exactUnresampledSource": true,
+     "KTX2Validated": false,
+     "rawOnly": true,
+     "rawOnlyVerified": true,
+     "rawOnlyReason": "Exact source lossless PNG loaded on demand; fully supported and not a missing/failed encoded source."
+    },
+    "normal": {
+     "raw": "maps/covers/chapter-a1-trial05/selected/normal.png",
+     "ktx": null,
+     "role": "normal",
+     "tier": "selected-cover",
+     "sourceSHA256": "9a548d2bad3bbbac0b05f56f597179c517d9e3f170eb1fbbfd4be798c699037c",
+     "rawSHA256": "9a548d2bad3bbbac0b05f56f597179c517d9e3f170eb1fbbfd4be798c699037c",
+     "rawBytes": 1873667,
+     "ktxSHA256": null,
+     "ktxBytes": 0,
+     "actualDimensions": [
+      1024,
+      1024
+     ],
+     "exactUnresampledSource": true,
+     "KTX2Validated": false,
+     "rawOnly": true,
+     "rawOnlyVerified": true,
+     "rawOnlyReason": "Exact source lossless PNG loaded on demand; fully supported and not a missing/failed encoded source."
+    },
+    "orm": {
+     "raw": "maps/covers/chapter-a1-trial05/selected/orm.png",
+     "ktx": null,
+     "role": "orm",
+     "tier": "selected-cover",
+     "sourceSHA256": "2254d1e45fd29a57565c1e07c573b006f7f65c6004454d87baa3bbafab2aa432",
+     "rawSHA256": "2254d1e45fd29a57565c1e07c573b006f7f65c6004454d87baa3bbafab2aa432",
+     "rawBytes": 1803452,
+     "ktxSHA256": null,
+     "ktxBytes": 0,
+     "actualDimensions": [
+      1024,
+      1024
+     ],
+     "exactUnresampledSource": true,
+     "KTX2Validated": false,
+     "rawOnly": true,
+     "rawOnlyVerified": true,
+     "rawOnlyReason": "Exact source lossless PNG loaded on demand; fully supported and not a missing/failed encoded source."
+    }
+   },
+   "actualUVTransformGLTF": [
+    0.9765625,
+    0.9765625,
+    0.01171875,
+    0.01171875
+   ],
+   "sourceSHA256": {
+    "color": "1805a7e55d5601c7b16353fb215dcc67ed429a78e211b8dcf8b6d81816ba4591",
+    "normal": "9a548d2bad3bbbac0b05f56f597179c517d9e3f170eb1fbbfd4be798c699037c",
+    "orm": "2254d1e45fd29a57565c1e07c573b006f7f65c6004454d87baa3bbafab2aa432"
+   }
+  },
+  "chapter-a1-ex": {
+   "roomMaterialName": "Placed cover physical • chapter-a1-ex",
+   "donorRoomMaterialName": "V16 • special collection | Chapter cover • 05",
+   "maps": {
+    "color": {
+     "raw": "maps/covers/chapter-a1-ex/selected/color.png",
+     "ktx": null,
+     "role": "color",
+     "tier": "selected-cover",
+     "sourceSHA256": "8987bf5e5de6fa53da1988eebc87756a88353fa6aadbaf53f51735e7a64121f9",
+     "rawSHA256": "8987bf5e5de6fa53da1988eebc87756a88353fa6aadbaf53f51735e7a64121f9",
+     "rawBytes": 1349242,
+     "ktxSHA256": null,
+     "ktxBytes": 0,
+     "actualDimensions": [
+      1024,
+      1024
+     ],
+     "exactUnresampledSource": true,
+     "KTX2Validated": false,
+     "rawOnly": true,
+     "rawOnlyVerified": true,
+     "rawOnlyReason": "Exact source lossless PNG loaded on demand; fully supported and not a missing/failed encoded source."
+    },
+    "normal": {
+     "raw": "maps/covers/chapter-a1-ex/selected/normal.png",
+     "ktx": null,
+     "role": "normal",
+     "tier": "selected-cover",
+     "sourceSHA256": "553096bee7814671a21687ad4154b2623708a47c0441ffa499ace5aa23b35afe",
+     "rawSHA256": "553096bee7814671a21687ad4154b2623708a47c0441ffa499ace5aa23b35afe",
+     "rawBytes": 1884103,
+     "ktxSHA256": null,
+     "ktxBytes": 0,
+     "actualDimensions": [
+      1024,
+      1024
+     ],
+     "exactUnresampledSource": true,
+     "KTX2Validated": false,
+     "rawOnly": true,
+     "rawOnlyVerified": true,
+     "rawOnlyReason": "Exact source lossless PNG loaded on demand; fully supported and not a missing/failed encoded source."
+    },
+    "orm": {
+     "raw": "maps/covers/chapter-a1-ex/selected/orm.png",
+     "ktx": null,
+     "role": "orm",
+     "tier": "selected-cover",
+     "sourceSHA256": "babfcbc03518dbb94e5aab9f417336d542ee75407a78dc95dd827674914c9525",
+     "rawSHA256": "babfcbc03518dbb94e5aab9f417336d542ee75407a78dc95dd827674914c9525",
+     "rawBytes": 1813590,
+     "ktxSHA256": null,
+     "ktxBytes": 0,
+     "actualDimensions": [
+      1024,
+      1024
+     ],
+     "exactUnresampledSource": true,
+     "KTX2Validated": false,
+     "rawOnly": true,
+     "rawOnlyVerified": true,
+     "rawOnlyReason": "Exact source lossless PNG loaded on demand; fully supported and not a missing/failed encoded source."
+    }
+   },
+   "actualUVTransformGLTF": [
+    0.9765625,
+    0.9765625,
+    0.01171875,
+    0.01171875
+   ],
+   "sourceSHA256": {
+    "color": "8987bf5e5de6fa53da1988eebc87756a88353fa6aadbaf53f51735e7a64121f9",
+    "normal": "553096bee7814671a21687ad4154b2623708a47c0441ffa499ace5aa23b35afe",
+    "orm": "babfcbc03518dbb94e5aab9f417336d542ee75407a78dc95dd827674914c9525"
+   }
+  },
+  "chapter-a2-05": {
+   "roomMaterialName": "Placed cover physical • chapter-a2-05",
+   "donorRoomMaterialName": "V16 • special collection | Chapter cover • 10",
+   "maps": {
+    "color": {
+     "raw": "maps/covers/chapter-a2-05/selected/color.png",
+     "ktx": null,
+     "role": "color",
+     "tier": "selected-cover",
+     "sourceSHA256": "c8cc1d5f43025773b681c831fb9fe803bc9d198a1283917a9106518aa4a2ced7",
+     "rawSHA256": "c8cc1d5f43025773b681c831fb9fe803bc9d198a1283917a9106518aa4a2ced7",
+     "rawBytes": 1460980,
+     "ktxSHA256": null,
+     "ktxBytes": 0,
+     "actualDimensions": [
+      1024,
+      1024
+     ],
+     "exactUnresampledSource": true,
+     "KTX2Validated": false,
+     "rawOnly": true,
+     "rawOnlyVerified": true,
+     "rawOnlyReason": "Exact source lossless PNG loaded on demand; fully supported and not a missing/failed encoded source."
+    },
+    "normal": {
+     "raw": "maps/covers/chapter-a2-05/selected/normal.png",
+     "ktx": null,
+     "role": "normal",
+     "tier": "selected-cover",
+     "sourceSHA256": "d8f5e84c7a068bc3c4476afb3c0329b434277cd73ba6d03a9dfa5fa8dc5de810",
+     "rawSHA256": "d8f5e84c7a068bc3c4476afb3c0329b434277cd73ba6d03a9dfa5fa8dc5de810",
+     "rawBytes": 1882948,
+     "ktxSHA256": null,
+     "ktxBytes": 0,
+     "actualDimensions": [
+      1024,
+      1024
+     ],
+     "exactUnresampledSource": true,
+     "KTX2Validated": false,
+     "rawOnly": true,
+     "rawOnlyVerified": true,
+     "rawOnlyReason": "Exact source lossless PNG loaded on demand; fully supported and not a missing/failed encoded source."
+    },
+    "orm": {
+     "raw": "maps/covers/chapter-a2-05/selected/orm.png",
+     "ktx": null,
+     "role": "orm",
+     "tier": "selected-cover",
+     "sourceSHA256": "5387193bdafeb8fe4fdd96a841f24727f2ebd1a264faef7dff6034cfb3ce4d1b",
+     "rawSHA256": "5387193bdafeb8fe4fdd96a841f24727f2ebd1a264faef7dff6034cfb3ce4d1b",
+     "rawBytes": 1814081,
+     "ktxSHA256": null,
+     "ktxBytes": 0,
+     "actualDimensions": [
+      1024,
+      1024
+     ],
+     "exactUnresampledSource": true,
+     "KTX2Validated": false,
+     "rawOnly": true,
+     "rawOnlyVerified": true,
+     "rawOnlyReason": "Exact source lossless PNG loaded on demand; fully supported and not a missing/failed encoded source."
+    }
+   },
+   "actualUVTransformGLTF": [
+    0.9765625,
+    0.9765625,
+    0.01171875,
+    0.01171875
+   ],
+   "sourceSHA256": {
+    "color": "c8cc1d5f43025773b681c831fb9fe803bc9d198a1283917a9106518aa4a2ced7",
+    "normal": "d8f5e84c7a068bc3c4476afb3c0329b434277cd73ba6d03a9dfa5fa8dc5de810",
+    "orm": "5387193bdafeb8fe4fdd96a841f24727f2ebd1a264faef7dff6034cfb3ce4d1b"
+   }
+  },
+  "chapter-a2-trial05": {
+   "roomMaterialName": "Placed cover physical • chapter-a2-trial05",
+   "donorRoomMaterialName": "V16 • special collection | Chapter cover • 10",
+   "maps": {
+    "color": {
+     "raw": "maps/covers/chapter-a2-trial05/selected/color.png",
+     "ktx": null,
+     "role": "color",
+     "tier": "selected-cover",
+     "sourceSHA256": "28fde508dbf11b881b13351721165db33e583a30929083cd9e96be7b089b2b82",
+     "rawSHA256": "28fde508dbf11b881b13351721165db33e583a30929083cd9e96be7b089b2b82",
+     "rawBytes": 1448033,
+     "ktxSHA256": null,
+     "ktxBytes": 0,
+     "actualDimensions": [
+      1024,
+      1024
+     ],
+     "exactUnresampledSource": true,
+     "KTX2Validated": false,
+     "rawOnly": true,
+     "rawOnlyVerified": true,
+     "rawOnlyReason": "Exact source lossless PNG loaded on demand; fully supported and not a missing/failed encoded source."
+    },
+    "normal": {
+     "raw": "maps/covers/chapter-a2-trial05/selected/normal.png",
+     "ktx": null,
+     "role": "normal",
+     "tier": "selected-cover",
+     "sourceSHA256": "0e60871385e1c4f5d01e49303781f453b59850f788d8c35abe5da0d07b7d73ad",
+     "rawSHA256": "0e60871385e1c4f5d01e49303781f453b59850f788d8c35abe5da0d07b7d73ad",
+     "rawBytes": 1880421,
+     "ktxSHA256": null,
+     "ktxBytes": 0,
+     "actualDimensions": [
+      1024,
+      1024
+     ],
+     "exactUnresampledSource": true,
+     "KTX2Validated": false,
+     "rawOnly": true,
+     "rawOnlyVerified": true,
+     "rawOnlyReason": "Exact source lossless PNG loaded on demand; fully supported and not a missing/failed encoded source."
+    },
+    "orm": {
+     "raw": "maps/covers/chapter-a2-trial05/selected/orm.png",
+     "ktx": null,
+     "role": "orm",
+     "tier": "selected-cover",
+     "sourceSHA256": "3da5a014a419c6e86269e93da9c695b8777b73118fe49b5f9c5489287c348697",
+     "rawSHA256": "3da5a014a419c6e86269e93da9c695b8777b73118fe49b5f9c5489287c348697",
+     "rawBytes": 1807864,
+     "ktxSHA256": null,
+     "ktxBytes": 0,
+     "actualDimensions": [
+      1024,
+      1024
+     ],
+     "exactUnresampledSource": true,
+     "KTX2Validated": false,
+     "rawOnly": true,
+     "rawOnlyVerified": true,
+     "rawOnlyReason": "Exact source lossless PNG loaded on demand; fully supported and not a missing/failed encoded source."
+    }
+   },
+   "actualUVTransformGLTF": [
+    0.9765625,
+    0.9765625,
+    0.01171875,
+    0.01171875
+   ],
+   "sourceSHA256": {
+    "color": "28fde508dbf11b881b13351721165db33e583a30929083cd9e96be7b089b2b82",
+    "normal": "0e60871385e1c4f5d01e49303781f453b59850f788d8c35abe5da0d07b7d73ad",
+    "orm": "3da5a014a419c6e86269e93da9c695b8777b73118fe49b5f9c5489287c348697"
+   }
+  },
+  "chapter-a2-trial06": {
+   "roomMaterialName": "Placed cover physical • chapter-a2-trial06",
+   "donorRoomMaterialName": "V16 • special collection | Chapter cover • 11",
+   "maps": {
+    "color": {
+     "raw": "maps/covers/chapter-a2-trial06/selected/color.png",
+     "ktx": "maps/covers/chapter-a2-trial06/selected/color.ktx2",
+     "role": "color",
+     "tier": "selected-cover",
+     "sourceSHA256": "627c0cac054107d8ace9e5d9b9abbe73d4fef13f3ecb3f9573cddad582cb0889",
+     "rawSHA256": "627c0cac054107d8ace9e5d9b9abbe73d4fef13f3ecb3f9573cddad582cb0889",
+     "rawBytes": 1256097,
+     "ktxSHA256": "89a953fb27f9b6a0d322860721ebad76968006dc79b03f7f9cf203af069ab289",
+     "ktxBytes": 971961,
+     "actualDimensions": [
+      1024,
+      1024
+     ],
+     "exactUnresampledSource": true,
+     "KTX2Validated": true,
+     "actualMipCount": 11,
+     "actualTransferFunction": "srgb",
+     "quality": 2,
+     "seconds": 22.452542304992676,
+     "codecComparison": "Level 0:\n    SSIM R: +0.999557, G: +0.999372, B: +0.999198\n    PSNR: 52.376389\nLevel 1:\n    SSIM R: +0.998229, G: +0.996987, B: +0.997790\n    PSNR: 50.731281\nLevel 2:\n    SSIM R: +0.996518, G: +0.995901, B: +0.994676\n    PSNR: 50.137997\nLevel 3:\n    SSIM R: +0.996654, G: +0.996125, B: +0.994002\n    PSNR: 50.397446\nLevel 4:\n    SSIM R: +0.996916, G: +0.996868, B: +0.995216\n    PSNR: 51.796810\nLevel 5:\n    SSIM R: +0.996798, G: +0.997337, B: +0.995239\n    PSNR: 51.730728\nLevel 6:\n    SSIM R: +0.997144, G: +0.997249, B: +0.994911\n    PSNR: 51.385349\nLevel 7:\n    SSIM R: +0.997022, G: +0.999071, B: +0.995885\n    PSNR: 53.888115\nLevel 8:\n    SSIM R: +0.998036, G: +0.996868, B: +0.997568\n    PSNR: 52.390491\nLevel 9:\n    SSIM R: +1.000000, G: +1.000000, B: +0.996943\n    PSNR: 100.000000\nLevel 10:\n    SSIM R: +1.000000, G: +1.000000, B: +1.000000\n    PSNR: 100.000000\n\nOverall:\n    SSIM Avg R: +0.997898, G: +0.997798, B: +0.996494\n    PSNR Max: 100.000000\n",
+     "rawOnly": false,
+     "rawOnlyVerified": false
+    },
+    "normal": {
+     "raw": "maps/covers/chapter-a2-trial06/selected/normal.png",
+     "ktx": "maps/covers/chapter-a2-trial06/selected/normal.ktx2",
+     "role": "normal",
+     "tier": "selected-cover",
+     "sourceSHA256": "22974292d17e48146807659172758c5bb324eb78ce29a9a129bbe431b32edb01",
+     "rawSHA256": "22974292d17e48146807659172758c5bb324eb78ce29a9a129bbe431b32edb01",
+     "rawBytes": 1830727,
+     "ktxSHA256": "7bbb2fe23184843d6b6fcf908a2b9b38a3be7a3091f6c877ee6c801fe23bb78d",
+     "ktxBytes": 1228933,
+     "actualDimensions": [
+      1024,
+      1024
+     ],
+     "exactUnresampledSource": true,
+     "KTX2Validated": true,
+     "actualMipCount": 11,
+     "actualTransferFunction": "linear",
+     "quality": 2,
+     "seconds": 21.1749050617218,
+     "codecComparison": "Level 0:\n    SSIM R: +0.994116, G: +0.968234, B: +0.967472\n    PSNR: 44.451664\nLevel 1:\n    SSIM R: +0.985713, G: +0.957758, B: +0.983432\n    PSNR: 43.761833\nLevel 2:\n    SSIM R: +0.985332, G: +0.959319, B: +0.990222\n    PSNR: 44.576584\nLevel 3:\n    SSIM R: +0.988438, G: +0.972226, B: +0.991687\n    PSNR: 46.849987\nLevel 4:\n    SSIM R: +0.996159, G: +0.991799, B: +0.995854\n    PSNR: 52.124542\nLevel 5:\n    SSIM R: +0.996973, G: +0.997357, B: +0.996993\n    PSNR: 55.609291\nLevel 6:\n    SSIM R: +0.996673, G: +0.998742, B: +0.997505\n    PSNR: 57.589222\nLevel 7:\n    SSIM R: +0.998081, G: +0.997435, B: +0.998108\n    PSNR: 55.053169\nLevel 8:\n    SSIM R: +1.000000, G: +1.000000, B: +0.999592\n    PSNR: 100.000000\nLevel 9:\n    SSIM R: +1.000000, G: +1.000000, B: +1.000000\n    PSNR: 100.000000\nLevel 10:\n    SSIM R: +1.000000, G: +1.000000, B: +1.000000\n    PSNR: 100.000000\n\nOverall:\n    SSIM Avg R: +0.994680, G: +0.985715, B: +0.992806\n    PSNR Max: 100.000000\n",
+     "rawOnly": false,
+     "rawOnlyVerified": false
+    },
+    "orm": {
+     "raw": "maps/covers/chapter-a2-trial06/selected/orm.png",
+     "ktx": "maps/covers/chapter-a2-trial06/selected/orm.ktx2",
+     "role": "orm",
+     "tier": "selected-cover",
+     "sourceSHA256": "04fd856d612a920fc0df894c2275164ab4544b37517d8ec04d052b21d8eb3d74",
+     "rawSHA256": "04fd856d612a920fc0df894c2275164ab4544b37517d8ec04d052b21d8eb3d74",
+     "rawBytes": 1820877,
+     "ktxSHA256": "c3ec5df69f2ad87c358f1b7c4c68ac9a865500f4e939e8850e1c5a8a94dd3f33",
+     "ktxBytes": 1107931,
+     "actualDimensions": [
+      1024,
+      1024
+     ],
+     "exactUnresampledSource": true,
+     "KTX2Validated": true,
+     "actualMipCount": 11,
+     "actualTransferFunction": "linear",
+     "quality": 2,
+     "seconds": 22.433063983917236,
+     "codecComparison": "Level 0:\n    SSIM R: +0.967459, G: +0.996728, B: +0.954454\n    PSNR: 47.309570\nLevel 1:\n    SSIM R: +0.984409, G: +0.997907, B: +0.968165\n    PSNR: 49.393688\nLevel 2:\n    SSIM R: +0.993548, G: +0.995268, B: +0.988569\n    PSNR: 48.916046\nLevel 3:\n    SSIM R: +0.994939, G: +0.993301, B: +0.992969\n    PSNR: 49.111916\nLevel 4:\n    SSIM R: +0.995520, G: +0.994445, B: +0.995631\n    PSNR: 52.467510\nLevel 5:\n    SSIM R: +0.995982, G: +0.993925, B: +0.994255\n    PSNR: 52.367931\nLevel 6:\n    SSIM R: +0.996844, G: +0.987233, B: +0.994045\n    PSNR: 49.986038\nLevel 7:\n    SSIM R: +0.997966, G: +0.993892, B: +0.996951\n    PSNR: 52.042870\nLevel 8:\n    SSIM R: +0.999592, G: +0.996486, B: +0.979980\n    PSNR: 55.400791\nLevel 9:\n    SSIM R: +1.000000, G: +0.995802, B: +1.000000\n    PSNR: 51.141102\nLevel 10:\n    SSIM R: +1.000000, G: +1.000000, B: +1.000000\n    PSNR: 100.000000\n\nOverall:\n    SSIM Avg R: +0.993296, G: +0.994999, B: +0.987729\n    PSNR Max: 100.000000\n",
+     "rawOnly": false,
+     "rawOnlyVerified": false
+    }
+   },
+   "actualUVTransformGLTF": [
+    0.9765625,
+    0.9765625,
+    0.01171875,
+    0.01171875
+   ],
+   "sourceSHA256": {
+    "color": "627c0cac054107d8ace9e5d9b9abbe73d4fef13f3ecb3f9573cddad582cb0889",
+    "normal": "22974292d17e48146807659172758c5bb324eb78ce29a9a129bbe431b32edb01",
+    "orm": "04fd856d612a920fc0df894c2275164ab4544b37517d8ec04d052b21d8eb3d74"
+   }
+  },
+  "chapter-a2-ex": {
+   "roomMaterialName": "Placed cover physical • chapter-a2-ex",
+   "donorRoomMaterialName": "V16 • special collection | Chapter cover • 12",
+   "maps": {
+    "color": {
+     "raw": "maps/covers/chapter-a2-ex/selected/color.png",
+     "ktx": null,
+     "role": "color",
+     "tier": "selected-cover",
+     "sourceSHA256": "589158646555627b61a6fc5dc8f9909b740946bb688d910228ef34bf6b8484f1",
+     "rawSHA256": "589158646555627b61a6fc5dc8f9909b740946bb688d910228ef34bf6b8484f1",
+     "rawBytes": 1417144,
+     "ktxSHA256": null,
+     "ktxBytes": 0,
+     "actualDimensions": [
+      1024,
+      1024
+     ],
+     "exactUnresampledSource": true,
+     "KTX2Validated": false,
+     "rawOnly": true,
+     "rawOnlyVerified": true,
+     "rawOnlyReason": "Exact source lossless PNG loaded on demand; fully supported and not a missing/failed encoded source."
+    },
+    "normal": {
+     "raw": "maps/covers/chapter-a2-ex/selected/normal.png",
+     "ktx": null,
+     "role": "normal",
+     "tier": "selected-cover",
+     "sourceSHA256": "36cbdc8bf39fc4cefe9b7d5e3aeb3ed1dcea7da5047fe88133886a3907b3d37f",
+     "rawSHA256": "36cbdc8bf39fc4cefe9b7d5e3aeb3ed1dcea7da5047fe88133886a3907b3d37f",
+     "rawBytes": 1849070,
+     "ktxSHA256": null,
+     "ktxBytes": 0,
+     "actualDimensions": [
+      1024,
+      1024
+     ],
+     "exactUnresampledSource": true,
+     "KTX2Validated": false,
+     "rawOnly": true,
+     "rawOnlyVerified": true,
+     "rawOnlyReason": "Exact source lossless PNG loaded on demand; fully supported and not a missing/failed encoded source."
+    },
+    "orm": {
+     "raw": "maps/covers/chapter-a2-ex/selected/orm.png",
+     "ktx": null,
+     "role": "orm",
+     "tier": "selected-cover",
+     "sourceSHA256": "171cd017bb1c5b0f4e1dfa2813878c31894aa8b1dda488d14a73eeef70793a9e",
+     "rawSHA256": "171cd017bb1c5b0f4e1dfa2813878c31894aa8b1dda488d14a73eeef70793a9e",
+     "rawBytes": 1821375,
+     "ktxSHA256": null,
+     "ktxBytes": 0,
+     "actualDimensions": [
+      1024,
+      1024
+     ],
+     "exactUnresampledSource": true,
+     "KTX2Validated": false,
+     "rawOnly": true,
+     "rawOnlyVerified": true,
+     "rawOnlyReason": "Exact source lossless PNG loaded on demand; fully supported and not a missing/failed encoded source."
+    }
+   },
+   "actualUVTransformGLTF": [
+    0.9765625,
+    0.9765625,
+    0.01171875,
+    0.01171875
+   ],
+   "sourceSHA256": {
+    "color": "589158646555627b61a6fc5dc8f9909b740946bb688d910228ef34bf6b8484f1",
+    "normal": "36cbdc8bf39fc4cefe9b7d5e3aeb3ed1dcea7da5047fe88133886a3907b3d37f",
+    "orm": "171cd017bb1c5b0f4e1dfa2813878c31894aa8b1dda488d14a73eeef70793a9e"
+   }
+  }
+ },
+ "geometrySourceRows": "22-fitted-routes-runtime.json",
+ "spineUVSource": "22-static-spine-uv-runtime.json",
+ "rowPlan": "row-visibility-plan-runtime.json",
+ "spineMaterialManifest": "placed-source-spine-manifest.json",
+ "movingCoverSourceManifest": "placed-source-cover-manifest.json",
+ "rigManifest": "Manosaba-Opening-V2-Row23-Final-Manifest.json",
+ "sourceHeroUnaltered": true,
+ "activeSpineCells": {
+  "chapter-a1-trial01": {
+   "actualSourceAtlasFamily": "trialB",
+   "sourceCropBoxPx": [
+    0,
+    0,
+    512,
+    1024
+   ],
+   "textureTransformGLTFTopOrigin": {
+    "repeat": [
+     8.0,
+     2.0
+    ],
+    "offset": [
+     0.0,
+     0.0
+    ]
+   },
+   "originalFullAtlasUVTransformGLTF": [
+    0.12109375,
+    0.4921875,
+    0.001953125,
+    0.00390625
+   ],
+   "sameSourceTexelsAcrossStaticAndRig": true,
+   "rawOriginalFullSourceSHA256": {
+    "color": "5c98ef1103e8235fd980a5f956d5ac78937dbc8a6b4567e8f3d7d0cd9d32458e",
+    "normal": "dd07724ff26f697ff2572f086a05edee226c4035dbc6f9d8f8b8d46d65e82430",
+    "orm": "48bc7297eb4f5ad3c3bff3e398ee386f9d0028a9b94782bf3b3efcb4422f7dba"
+   },
+   "actualStaticUVVertexChecks": 48,
+   "movingRigUVSampleChecks": 195,
+   "maps": {
+    "color": {
+     "raw": "maps/spine-cells/chapter-a1-trial01/selected/color.png",
+     "ktx": "maps/spine-cells/chapter-a1-trial01/selected/color.ktx2",
+     "role": "color",
+     "tier": "selected-cell",
+     "sourceSHA256": "f12a1ed3838a9d19fa03f5a8ac4ac332c0a1bba47988843e00c0d7395d15e189",
+     "sourceAtlasSHA256": "5c98ef1103e8235fd980a5f956d5ac78937dbc8a6b4567e8f3d7d0cd9d32458e",
+     "exactDecodedCropPixelSHA256": "91b43e1e24e1d0d0883ac86f5ec1b4d8aa3e7c2a9791c5f26b20e64d82b5aa98",
+     "rawSHA256": "f12a1ed3838a9d19fa03f5a8ac4ac332c0a1bba47988843e00c0d7395d15e189",
+     "rawBytes": 621947,
+     "ktxSHA256": "bcbceb8cafc964f87419a7b721550381249bda85744bf1f4cf853dba8577028f",
+     "ktxBytes": 513385,
+     "actualDimensions": [
+      512,
+      1024
+     ],
+     "exactUnresampledSource": true,
+     "exactSourceCropNoResampling": true,
+     "KTX2Validated": true,
+     "actualMipCount": 11,
+     "actualTransferFunction": "srgb",
+     "quality": 2,
+     "seconds": 4.441592693328857,
+     "codecComparison": "Level 0:\n    SSIM R: +0.997190, G: +0.994718, B: +0.997273\n    PSNR: 51.219574\nLevel 1:\n    SSIM R: +0.995000, G: +0.991746, B: +0.993149\n    PSNR: 50.192356\nLevel 2:\n    SSIM R: +0.996545, G: +0.994943, B: +0.994265\n    PSNR: 51.094437\nLevel 3:\n    SSIM R: +0.996183, G: +0.995513, B: +0.994430\n    PSNR: 52.032444\nLevel 4:\n    SSIM R: +0.996149, G: +0.994523, B: +0.994642\n    PSNR: 51.007465\nLevel 5:\n    SSIM R: +0.995298, G: +0.995459, B: +0.995729\n    PSNR: 51.040489\nLevel 6:\n    SSIM R: +0.996627, G: +0.996832, B: +0.996243\n    PSNR: 52.127201\nLevel 7:\n    SSIM R: +0.996084, G: +0.997739, B: +0.996401\n    PSNR: 55.400791\nLevel 8:\n    SSIM R: +1.000000, G: +0.996492, B: +1.000000\n    PSNR: 52.390491\nLevel 9:\n    SSIM R: +1.000000, G: +1.000000, B: +1.000000\n    PSNR: 100.000000\nLevel 10:\n    SSIM R: +1.000000, G: +1.000000, B: +1.000000\n    PSNR: 100.000000\n\nOverall:\n    SSIM Avg R: +0.997189, G: +0.996179, B: +0.996557\n    PSNR Max: 100.000000\n",
+     "rawOnly": false,
+     "rawOnlyVerified": false
+    },
+    "normal": {
+     "raw": "maps/spine-cells/chapter-a1-trial01/selected/normal.png",
+     "ktx": "maps/spine-cells/chapter-a1-trial01/selected/normal.ktx2",
+     "role": "normal",
+     "tier": "selected-cell",
+     "sourceSHA256": "d060a7aedd61337d9b4b941d67ddbc81533553d0f9d9cc602b2d83ba588b9adc",
+     "sourceAtlasSHA256": "dd07724ff26f697ff2572f086a05edee226c4035dbc6f9d8f8b8d46d65e82430",
+     "exactDecodedCropPixelSHA256": "4ba0975e29ebcce7de7e65d9c03a24521f055caf26327fe4f54cdebe543f396f",
+     "rawSHA256": "d060a7aedd61337d9b4b941d67ddbc81533553d0f9d9cc602b2d83ba588b9adc",
+     "rawBytes": 771983,
+     "ktxSHA256": "7fdf9bb548ca44b2735f0844342635c594bd289ee80479054635d2d05ebc7351",
+     "ktxBytes": 585569,
+     "actualDimensions": [
+      512,
+      1024
+     ],
+     "exactUnresampledSource": true,
+     "exactSourceCropNoResampling": true,
+     "KTX2Validated": true,
+     "actualMipCount": 11,
+     "actualTransferFunction": "linear",
+     "quality": 2,
+     "seconds": 5.166720390319824,
+     "codecComparison": "Level 0:\n    SSIM R: +0.990886, G: +0.979817, B: +0.978051\n    PSNR: 46.670998\nLevel 1:\n    SSIM R: +0.985630, G: +0.968237, B: +0.986360\n    PSNR: 44.867672\nLevel 2:\n    SSIM R: +0.985274, G: +0.959367, B: +0.991808\n    PSNR: 44.322411\nLevel 3:\n    SSIM R: +0.987954, G: +0.955013, B: +0.992669\n    PSNR: 44.750267\nLevel 4:\n    SSIM R: +0.995354, G: +0.970240, B: +0.993775\n    PSNR: 47.187225\nLevel 5:\n    SSIM R: +0.998066, G: +0.994357, B: +0.996334\n    PSNR: 53.609821\nLevel 6:\n    SSIM R: +0.995824, G: +0.996582, B: +0.998947\n    PSNR: 54.889267\nLevel 7:\n    SSIM R: +0.998209, G: +0.998244, B: +0.997115\n    PSNR: 56.192604\nLevel 8:\n    SSIM R: +1.000000, G: +0.997286, B: +0.998110\n    PSNR: 52.390491\nLevel 9:\n    SSIM R: +1.000000, G: +1.000000, B: +0.999592\n    PSNR: 100.000000\nLevel 10:\n    SSIM R: +1.000000, G: +1.000000, B: +1.000000\n    PSNR: 100.000000\n\nOverall:\n    SSIM Avg R: +0.994291, G: +0.983558, B: +0.993887\n    PSNR Max: 100.000000\n",
+     "rawOnly": false,
+     "rawOnlyVerified": false
+    },
+    "orm": {
+     "raw": "maps/spine-cells/chapter-a1-trial01/selected/orm.png",
+     "ktx": "maps/spine-cells/chapter-a1-trial01/selected/orm.ktx2",
+     "role": "orm",
+     "tier": "selected-cell",
+     "sourceSHA256": "72d37d5bc3605c34e21c0212f281810d0bd64f610c12129f275f388c9bcdc872",
+     "sourceAtlasSHA256": "48bc7297eb4f5ad3c3bff3e398ee386f9d0028a9b94782bf3b3efcb4422f7dba",
+     "exactDecodedCropPixelSHA256": "ea588bbacfac98bee20ebd42f6fb21cc26d8209edfd672d1dfd72fe431b12b93",
+     "rawSHA256": "72d37d5bc3605c34e21c0212f281810d0bd64f610c12129f275f388c9bcdc872",
+     "rawBytes": 788345,
+     "ktxSHA256": "0ba778d5271064a31fc2945e7e0a4d13cc3a09a4ca9ab247208386c4b9b47a9c",
+     "ktxBytes": 537713,
+     "actualDimensions": [
+      512,
+      1024
+     ],
+     "exactUnresampledSource": true,
+     "exactSourceCropNoResampling": true,
+     "KTX2Validated": true,
+     "actualMipCount": 11,
+     "actualTransferFunction": "linear",
+     "quality": 2,
+     "seconds": 12.873683214187622,
+     "codecComparison": "Level 0:\n    SSIM R: +0.974802, G: +0.995957, B: +0.961177\n    PSNR: 48.567665\nLevel 1:\n    SSIM R: +0.987011, G: +0.997136, B: +0.969340\n    PSNR: 50.024864\nLevel 2:\n    SSIM R: +0.994840, G: +0.995089, B: +0.983939\n    PSNR: 49.933933\nLevel 3:\n    SSIM R: +0.996163, G: +0.994538, B: +0.984952\n    PSNR: 50.261993\nLevel 4:\n    SSIM R: +0.997315, G: +0.990268, B: +0.986413\n    PSNR: 49.518074\nLevel 5:\n    SSIM R: +0.999422, G: +0.988744, B: +0.986378\n    PSNR: 50.510586\nLevel 6:\n    SSIM R: +1.000000, G: +0.981094, B: +0.992385\n    PSNR: 48.788979\nLevel 7:\n    SSIM R: +1.000000, G: +0.986222, B: +0.978749\n    PSNR: 48.710724\nLevel 8:\n    SSIM R: +1.000000, G: +1.000000, B: +0.998057\n    PSNR: 100.000000\nLevel 9:\n    SSIM R: +1.000000, G: +1.000000, B: +1.000000\n    PSNR: 100.000000\nLevel 10:\n    SSIM R: +1.000000, G: +1.000000, B: +1.000000\n    PSNR: 100.000000\n\nOverall:\n    SSIM Avg R: +0.995414, G: +0.993550, B: +0.985581\n    PSNR Max: 100.000000\n",
+     "rawOnly": false,
+     "rawOnlyVerified": false
+    }
+   }
+  },
+  "chapter-a1-02": {
+   "actualSourceAtlasFamily": "dailyV30b",
+   "sourceCropBoxPx": [
+    512,
+    0,
+    1024,
+    1024
+   ],
+   "textureTransformGLTFTopOrigin": {
+    "repeat": [
+     8.0,
+     2.0
+    ],
+    "offset": [
+     -1.0,
+     0.0
+    ]
+   },
+   "originalFullAtlasUVTransformGLTF": [
+    0.12109375,
+    0.4921875,
+    0.126953125,
+    0.00390625
+   ],
+   "sameSourceTexelsAcrossStaticAndRig": true,
+   "rawOriginalFullSourceSHA256": {
+    "color": "2b9fbc0f160ff3bcaca9d39ee18999afd9d7cbcfdbe49a1424a327285b9d4e35",
+    "normal": "b6798b6c8a4212357fd1840f35003aa1c1a6b61ec790ec8eb68a6e51dbd14578",
+    "orm": "69b99fe5652df45bf98f47ab752eb383b2dad6b2ea5af1b91ac56316a1e349c1"
+   },
+   "actualStaticUVVertexChecks": 48,
+   "movingRigUVSampleChecks": 195,
+   "maps": {
+    "color": {
+     "raw": "maps/spine-cells/chapter-a1-02/selected/color.png",
+     "ktx": null,
+     "role": "color",
+     "tier": "selected-cell",
+     "sourceSHA256": "a502e6d34c3102b1b64a54e197e5a9270661f5e26bef3b95ca3cb9e1c8bdbb76",
+     "sourceAtlasSHA256": "2b9fbc0f160ff3bcaca9d39ee18999afd9d7cbcfdbe49a1424a327285b9d4e35",
+     "exactDecodedCropPixelSHA256": "5bb3265a7dcb04c1c6834ed0559d7a6e15639fc77debb4351daa7394bb4d70f2",
+     "rawSHA256": "a502e6d34c3102b1b64a54e197e5a9270661f5e26bef3b95ca3cb9e1c8bdbb76",
+     "rawBytes": 598768,
+     "ktxSHA256": null,
+     "ktxBytes": 0,
+     "actualDimensions": [
+      512,
+      1024
+     ],
+     "exactUnresampledSource": true,
+     "exactSourceCropNoResampling": true,
+     "KTX2Validated": false,
+     "rawOnly": true,
+     "rawOnlyVerified": true,
+     "rawOnlyReason": "Exact source lossless PNG loaded on demand; fully supported and not a missing/failed encoded source."
+    },
+    "normal": {
+     "raw": "maps/spine-cells/chapter-a1-02/selected/normal.png",
+     "ktx": null,
+     "role": "normal",
+     "tier": "selected-cell",
+     "sourceSHA256": "c9bd7d8d4d8257a50dd825faaea474717ff2110bbe5a326caf1bdc401811f6a6",
+     "sourceAtlasSHA256": "b6798b6c8a4212357fd1840f35003aa1c1a6b61ec790ec8eb68a6e51dbd14578",
+     "exactDecodedCropPixelSHA256": "15f1c18a1c8c032d593592e8970b9a00d88ae407231a8518f755b24ab3023f06",
+     "rawSHA256": "c9bd7d8d4d8257a50dd825faaea474717ff2110bbe5a326caf1bdc401811f6a6",
+     "rawBytes": 798362,
+     "ktxSHA256": null,
+     "ktxBytes": 0,
+     "actualDimensions": [
+      512,
+      1024
+     ],
+     "exactUnresampledSource": true,
+     "exactSourceCropNoResampling": true,
+     "KTX2Validated": false,
+     "rawOnly": true,
+     "rawOnlyVerified": true,
+     "rawOnlyReason": "Exact source lossless PNG loaded on demand; fully supported and not a missing/failed encoded source."
+    },
+    "orm": {
+     "raw": "maps/spine-cells/chapter-a1-02/selected/orm.png",
+     "ktx": null,
+     "role": "orm",
+     "tier": "selected-cell",
+     "sourceSHA256": "2a4656fb642f363b8ee47d738aa66a5cb11f27096fae8aea3d64253adb974d54",
+     "sourceAtlasSHA256": "69b99fe5652df45bf98f47ab752eb383b2dad6b2ea5af1b91ac56316a1e349c1",
+     "exactDecodedCropPixelSHA256": "9739c44804301e230e1d336af88908bb6e4ca9bafe0e5981c74aaf8f8e76cf79",
+     "rawSHA256": "2a4656fb642f363b8ee47d738aa66a5cb11f27096fae8aea3d64253adb974d54",
+     "rawBytes": 829810,
+     "ktxSHA256": null,
+     "ktxBytes": 0,
+     "actualDimensions": [
+      512,
+      1024
+     ],
+     "exactUnresampledSource": true,
+     "exactSourceCropNoResampling": true,
+     "KTX2Validated": false,
+     "rawOnly": true,
+     "rawOnlyVerified": true,
+     "rawOnlyReason": "Exact source lossless PNG loaded on demand; fully supported and not a missing/failed encoded source."
+    }
+   }
+  },
+  "chapter-a1-trial02": {
+   "actualSourceAtlasFamily": "trialB",
+   "sourceCropBoxPx": [
+    512,
+    0,
+    1024,
+    1024
+   ],
+   "textureTransformGLTFTopOrigin": {
+    "repeat": [
+     8.0,
+     2.0
+    ],
+    "offset": [
+     -1.0,
+     0.0
+    ]
+   },
+   "originalFullAtlasUVTransformGLTF": [
+    0.12109375,
+    0.4921875,
+    0.126953125,
+    0.00390625
+   ],
+   "sameSourceTexelsAcrossStaticAndRig": true,
+   "rawOriginalFullSourceSHA256": {
+    "color": "5c98ef1103e8235fd980a5f956d5ac78937dbc8a6b4567e8f3d7d0cd9d32458e",
+    "normal": "dd07724ff26f697ff2572f086a05edee226c4035dbc6f9d8f8b8d46d65e82430",
+    "orm": "48bc7297eb4f5ad3c3bff3e398ee386f9d0028a9b94782bf3b3efcb4422f7dba"
+   },
+   "actualStaticUVVertexChecks": 48,
+   "movingRigUVSampleChecks": 195,
+   "maps": {
+    "color": {
+     "raw": "maps/spine-cells/chapter-a1-trial02/selected/color.png",
+     "ktx": null,
+     "role": "color",
+     "tier": "selected-cell",
+     "sourceSHA256": "8eaf5ee537676b72a2512cbeea4f693e236d357189b51a0b5e5477a873fb51fe",
+     "sourceAtlasSHA256": "5c98ef1103e8235fd980a5f956d5ac78937dbc8a6b4567e8f3d7d0cd9d32458e",
+     "exactDecodedCropPixelSHA256": "33903ca6c391b8b69bbeacaccc734f93801a5a982d25ea4ada4fd778ab3d8457",
+     "rawSHA256": "8eaf5ee537676b72a2512cbeea4f693e236d357189b51a0b5e5477a873fb51fe",
+     "rawBytes": 593682,
+     "ktxSHA256": null,
+     "ktxBytes": 0,
+     "actualDimensions": [
+      512,
+      1024
+     ],
+     "exactUnresampledSource": true,
+     "exactSourceCropNoResampling": true,
+     "KTX2Validated": false,
+     "rawOnly": true,
+     "rawOnlyVerified": true,
+     "rawOnlyReason": "Exact source lossless PNG loaded on demand; fully supported and not a missing/failed encoded source."
+    },
+    "normal": {
+     "raw": "maps/spine-cells/chapter-a1-trial02/selected/normal.png",
+     "ktx": null,
+     "role": "normal",
+     "tier": "selected-cell",
+     "sourceSHA256": "5eebf35d2b7f87e3f21a8affe20b5fd636da1e2ffafe92e5dc2be3d047990a3f",
+     "sourceAtlasSHA256": "dd07724ff26f697ff2572f086a05edee226c4035dbc6f9d8f8b8d46d65e82430",
+     "exactDecodedCropPixelSHA256": "3935cfc7e530c4bff16b9bbeea294edcc5d4fc34acfa273626bd7ebc1fb5306d",
+     "rawSHA256": "5eebf35d2b7f87e3f21a8affe20b5fd636da1e2ffafe92e5dc2be3d047990a3f",
+     "rawBytes": 793618,
+     "ktxSHA256": null,
+     "ktxBytes": 0,
+     "actualDimensions": [
+      512,
+      1024
+     ],
+     "exactUnresampledSource": true,
+     "exactSourceCropNoResampling": true,
+     "KTX2Validated": false,
+     "rawOnly": true,
+     "rawOnlyVerified": true,
+     "rawOnlyReason": "Exact source lossless PNG loaded on demand; fully supported and not a missing/failed encoded source."
+    },
+    "orm": {
+     "raw": "maps/spine-cells/chapter-a1-trial02/selected/orm.png",
+     "ktx": null,
+     "role": "orm",
+     "tier": "selected-cell",
+     "sourceSHA256": "adb608ddc005f0a2096f329c360e1608e0b7b6e5728e75144aeba607203eb1a2",
+     "sourceAtlasSHA256": "48bc7297eb4f5ad3c3bff3e398ee386f9d0028a9b94782bf3b3efcb4422f7dba",
+     "exactDecodedCropPixelSHA256": "6d1cb2157123a0f98c976f439255f1df92bc4a440671faccc205dee8ad3d57cd",
+     "rawSHA256": "adb608ddc005f0a2096f329c360e1608e0b7b6e5728e75144aeba607203eb1a2",
+     "rawBytes": 823647,
+     "ktxSHA256": null,
+     "ktxBytes": 0,
+     "actualDimensions": [
+      512,
+      1024
+     ],
+     "exactUnresampledSource": true,
+     "exactSourceCropNoResampling": true,
+     "KTX2Validated": false,
+     "rawOnly": true,
+     "rawOnlyVerified": true,
+     "rawOnlyReason": "Exact source lossless PNG loaded on demand; fully supported and not a missing/failed encoded source."
+    }
+   }
+  },
+  "chapter-a2-01": {
+   "actualSourceAtlasFamily": "dailyV30b",
+   "sourceCropBoxPx": [
+    3072,
+    0,
+    3584,
+    1024
+   ],
+   "textureTransformGLTFTopOrigin": {
+    "repeat": [
+     8.0,
+     2.0
+    ],
+    "offset": [
+     -6.0,
+     0.0
+    ]
+   },
+   "originalFullAtlasUVTransformGLTF": [
+    0.12109375,
+    0.4921875,
+    0.751953125,
+    0.00390625
+   ],
+   "sameSourceTexelsAcrossStaticAndRig": true,
+   "rawOriginalFullSourceSHA256": {
+    "color": "2b9fbc0f160ff3bcaca9d39ee18999afd9d7cbcfdbe49a1424a327285b9d4e35",
+    "normal": "b6798b6c8a4212357fd1840f35003aa1c1a6b61ec790ec8eb68a6e51dbd14578",
+    "orm": "69b99fe5652df45bf98f47ab752eb383b2dad6b2ea5af1b91ac56316a1e349c1"
+   },
+   "actualStaticUVVertexChecks": 48,
+   "movingRigUVSampleChecks": 195,
+   "maps": {
+    "color": {
+     "raw": "maps/spine-cells/chapter-a2-01/selected/color.png",
+     "ktx": null,
+     "role": "color",
+     "tier": "selected-cell",
+     "sourceSHA256": "a6f11db53b18a593e28f04e0c257f22557f6ae0c7f7c9210275bfa5cf957bdc7",
+     "sourceAtlasSHA256": "2b9fbc0f160ff3bcaca9d39ee18999afd9d7cbcfdbe49a1424a327285b9d4e35",
+     "exactDecodedCropPixelSHA256": "506241488d9023f24b7d0580e2c249f37a4ed5567ed7bc28f1f4dae0fef10f52",
+     "rawSHA256": "a6f11db53b18a593e28f04e0c257f22557f6ae0c7f7c9210275bfa5cf957bdc7",
+     "rawBytes": 631328,
+     "ktxSHA256": null,
+     "ktxBytes": 0,
+     "actualDimensions": [
+      512,
+      1024
+     ],
+     "exactUnresampledSource": true,
+     "exactSourceCropNoResampling": true,
+     "KTX2Validated": false,
+     "rawOnly": true,
+     "rawOnlyVerified": true,
+     "rawOnlyReason": "Exact source lossless PNG loaded on demand; fully supported and not a missing/failed encoded source."
+    },
+    "normal": {
+     "raw": "maps/spine-cells/chapter-a2-01/selected/normal.png",
+     "ktx": null,
+     "role": "normal",
+     "tier": "selected-cell",
+     "sourceSHA256": "62a5ec8263a7dce62b95622928a1e0cef887ef107945fc97d13a983933f46d38",
+     "sourceAtlasSHA256": "b6798b6c8a4212357fd1840f35003aa1c1a6b61ec790ec8eb68a6e51dbd14578",
+     "exactDecodedCropPixelSHA256": "75f248e89b87f64de3073f5b25c771b3f9ce05ccc4c45dc567394884e776f76e",
+     "rawSHA256": "62a5ec8263a7dce62b95622928a1e0cef887ef107945fc97d13a983933f46d38",
+     "rawBytes": 779367,
+     "ktxSHA256": null,
+     "ktxBytes": 0,
+     "actualDimensions": [
+      512,
+      1024
+     ],
+     "exactUnresampledSource": true,
+     "exactSourceCropNoResampling": true,
+     "KTX2Validated": false,
+     "rawOnly": true,
+     "rawOnlyVerified": true,
+     "rawOnlyReason": "Exact source lossless PNG loaded on demand; fully supported and not a missing/failed encoded source."
+    },
+    "orm": {
+     "raw": "maps/spine-cells/chapter-a2-01/selected/orm.png",
+     "ktx": null,
+     "role": "orm",
+     "tier": "selected-cell",
+     "sourceSHA256": "75583fc47727c2667f1dc77d7830ca5f4cf44cf31df3acfef35785a40de32895",
+     "sourceAtlasSHA256": "69b99fe5652df45bf98f47ab752eb383b2dad6b2ea5af1b91ac56316a1e349c1",
+     "exactDecodedCropPixelSHA256": "5c15fe59bdf14e42e18b0b4ace438bec616a33fc0ab7406fb6a7661e7ef4e392",
+     "rawSHA256": "75583fc47727c2667f1dc77d7830ca5f4cf44cf31df3acfef35785a40de32895",
+     "rawBytes": 797831,
+     "ktxSHA256": null,
+     "ktxBytes": 0,
+     "actualDimensions": [
+      512,
+      1024
+     ],
+     "exactUnresampledSource": true,
+     "exactSourceCropNoResampling": true,
+     "KTX2Validated": false,
+     "rawOnly": true,
+     "rawOnlyVerified": true,
+     "rawOnlyReason": "Exact source lossless PNG loaded on demand; fully supported and not a missing/failed encoded source."
+    }
+   }
+  },
+  "chapter-a2-trial01": {
+   "actualSourceAtlasFamily": "trialB",
+   "sourceCropBoxPx": [
+    3072,
+    0,
+    3584,
+    1024
+   ],
+   "textureTransformGLTFTopOrigin": {
+    "repeat": [
+     8.0,
+     2.0
+    ],
+    "offset": [
+     -6.0,
+     0.0
+    ]
+   },
+   "originalFullAtlasUVTransformGLTF": [
+    0.12109375,
+    0.4921875,
+    0.751953125,
+    0.00390625
+   ],
+   "sameSourceTexelsAcrossStaticAndRig": true,
+   "rawOriginalFullSourceSHA256": {
+    "color": "5c98ef1103e8235fd980a5f956d5ac78937dbc8a6b4567e8f3d7d0cd9d32458e",
+    "normal": "dd07724ff26f697ff2572f086a05edee226c4035dbc6f9d8f8b8d46d65e82430",
+    "orm": "48bc7297eb4f5ad3c3bff3e398ee386f9d0028a9b94782bf3b3efcb4422f7dba"
+   },
+   "actualStaticUVVertexChecks": 48,
+   "movingRigUVSampleChecks": 195,
+   "maps": {
+    "color": {
+     "raw": "maps/spine-cells/chapter-a2-trial01/selected/color.png",
+     "ktx": null,
+     "role": "color",
+     "tier": "selected-cell",
+     "sourceSHA256": "4c853306f3fb7c3ac4dfe63f4775539f4955bfc5ea3b1c504e847d732e0fd6ba",
+     "sourceAtlasSHA256": "5c98ef1103e8235fd980a5f956d5ac78937dbc8a6b4567e8f3d7d0cd9d32458e",
+     "exactDecodedCropPixelSHA256": "73d5c7eb76f9b33636a3c63e7b0126dec64dcef3bc3c5770732c5ff0c9a02416",
+     "rawSHA256": "4c853306f3fb7c3ac4dfe63f4775539f4955bfc5ea3b1c504e847d732e0fd6ba",
+     "rawBytes": 628759,
+     "ktxSHA256": null,
+     "ktxBytes": 0,
+     "actualDimensions": [
+      512,
+      1024
+     ],
+     "exactUnresampledSource": true,
+     "exactSourceCropNoResampling": true,
+     "KTX2Validated": false,
+     "rawOnly": true,
+     "rawOnlyVerified": true,
+     "rawOnlyReason": "Exact source lossless PNG loaded on demand; fully supported and not a missing/failed encoded source."
+    },
+    "normal": {
+     "raw": "maps/spine-cells/chapter-a2-trial01/selected/normal.png",
+     "ktx": null,
+     "role": "normal",
+     "tier": "selected-cell",
+     "sourceSHA256": "69c77123796ce10808830251436872bb1526c4dff744d02fd9d6f201c6a8d661",
+     "sourceAtlasSHA256": "dd07724ff26f697ff2572f086a05edee226c4035dbc6f9d8f8b8d46d65e82430",
+     "exactDecodedCropPixelSHA256": "4ef97dd0b43e3fc0dcbc166076658b3f0e9c316ba837fae954dcd6965a29c637",
+     "rawSHA256": "69c77123796ce10808830251436872bb1526c4dff744d02fd9d6f201c6a8d661",
+     "rawBytes": 780524,
+     "ktxSHA256": null,
+     "ktxBytes": 0,
+     "actualDimensions": [
+      512,
+      1024
+     ],
+     "exactUnresampledSource": true,
+     "exactSourceCropNoResampling": true,
+     "KTX2Validated": false,
+     "rawOnly": true,
+     "rawOnlyVerified": true,
+     "rawOnlyReason": "Exact source lossless PNG loaded on demand; fully supported and not a missing/failed encoded source."
+    },
+    "orm": {
+     "raw": "maps/spine-cells/chapter-a2-trial01/selected/orm.png",
+     "ktx": null,
+     "role": "orm",
+     "tier": "selected-cell",
+     "sourceSHA256": "93cf5c4b847d305eb401a0140fc1104641e67d12f5877bc41616add8a832ecd7",
+     "sourceAtlasSHA256": "48bc7297eb4f5ad3c3bff3e398ee386f9d0028a9b94782bf3b3efcb4422f7dba",
+     "exactDecodedCropPixelSHA256": "7d31f4577e0a5afa84bf162a7d3faa8ec9992b26a92fe85be8bfb674bb79ea73",
+     "rawSHA256": "93cf5c4b847d305eb401a0140fc1104641e67d12f5877bc41616add8a832ecd7",
+     "rawBytes": 795367,
+     "ktxSHA256": null,
+     "ktxBytes": 0,
+     "actualDimensions": [
+      512,
+      1024
+     ],
+     "exactUnresampledSource": true,
+     "exactSourceCropNoResampling": true,
+     "KTX2Validated": false,
+     "rawOnly": true,
+     "rawOnlyVerified": true,
+     "rawOnlyReason": "Exact source lossless PNG loaded on demand; fully supported and not a missing/failed encoded source."
+    }
+   }
+  },
+  "chapter-a2-02": {
+   "actualSourceAtlasFamily": "dailyV30b",
+   "sourceCropBoxPx": [
+    3584,
+    0,
+    4096,
+    1024
+   ],
+   "textureTransformGLTFTopOrigin": {
+    "repeat": [
+     8.0,
+     2.0
+    ],
+    "offset": [
+     -7.0,
+     0.0
+    ]
+   },
+   "originalFullAtlasUVTransformGLTF": [
+    0.12109375,
+    0.4921875,
+    0.876953125,
+    0.00390625
+   ],
+   "sameSourceTexelsAcrossStaticAndRig": true,
+   "rawOriginalFullSourceSHA256": {
+    "color": "2b9fbc0f160ff3bcaca9d39ee18999afd9d7cbcfdbe49a1424a327285b9d4e35",
+    "normal": "b6798b6c8a4212357fd1840f35003aa1c1a6b61ec790ec8eb68a6e51dbd14578",
+    "orm": "69b99fe5652df45bf98f47ab752eb383b2dad6b2ea5af1b91ac56316a1e349c1"
+   },
+   "actualStaticUVVertexChecks": 48,
+   "movingRigUVSampleChecks": 195,
+   "maps": {
+    "color": {
+     "raw": "maps/spine-cells/chapter-a2-02/selected/color.png",
+     "ktx": null,
+     "role": "color",
+     "tier": "selected-cell",
+     "sourceSHA256": "4a047c9441fc34e308a798d8fac82903eed4969682fa77895bae2244596c30d2",
+     "sourceAtlasSHA256": "2b9fbc0f160ff3bcaca9d39ee18999afd9d7cbcfdbe49a1424a327285b9d4e35",
+     "exactDecodedCropPixelSHA256": "823957700f59b807317e87d39fc1d341fecfa26f73844b2e00f6214cf9acbcf2",
+     "rawSHA256": "4a047c9441fc34e308a798d8fac82903eed4969682fa77895bae2244596c30d2",
+     "rawBytes": 602685,
+     "ktxSHA256": null,
+     "ktxBytes": 0,
+     "actualDimensions": [
+      512,
+      1024
+     ],
+     "exactUnresampledSource": true,
+     "exactSourceCropNoResampling": true,
+     "KTX2Validated": false,
+     "rawOnly": true,
+     "rawOnlyVerified": true,
+     "rawOnlyReason": "Exact source lossless PNG loaded on demand; fully supported and not a missing/failed encoded source."
+    },
+    "normal": {
+     "raw": "maps/spine-cells/chapter-a2-02/selected/normal.png",
+     "ktx": null,
+     "role": "normal",
+     "tier": "selected-cell",
+     "sourceSHA256": "0cbb9c8ae5e5704f9c017607b17683a8978746f7789d95563393c91e62650278",
+     "sourceAtlasSHA256": "b6798b6c8a4212357fd1840f35003aa1c1a6b61ec790ec8eb68a6e51dbd14578",
+     "exactDecodedCropPixelSHA256": "6eef048a2d505878686805beb3857acac934bb3b4da79ee545c6df730bdbae39",
+     "rawSHA256": "0cbb9c8ae5e5704f9c017607b17683a8978746f7789d95563393c91e62650278",
+     "rawBytes": 818922,
+     "ktxSHA256": null,
+     "ktxBytes": 0,
+     "actualDimensions": [
+      512,
+      1024
+     ],
+     "exactUnresampledSource": true,
+     "exactSourceCropNoResampling": true,
+     "KTX2Validated": false,
+     "rawOnly": true,
+     "rawOnlyVerified": true,
+     "rawOnlyReason": "Exact source lossless PNG loaded on demand; fully supported and not a missing/failed encoded source."
+    },
+    "orm": {
+     "raw": "maps/spine-cells/chapter-a2-02/selected/orm.png",
+     "ktx": null,
+     "role": "orm",
+     "tier": "selected-cell",
+     "sourceSHA256": "d50f47cf8df6a5cb98c0040a76bab569eec5dd73d2934ddf3af1bd8ad622646d",
+     "sourceAtlasSHA256": "69b99fe5652df45bf98f47ab752eb383b2dad6b2ea5af1b91ac56316a1e349c1",
+     "exactDecodedCropPixelSHA256": "8ef86cbef6258ac64907449dac6e19207656dd6b53b4553cd90024c6ead2335a",
+     "rawSHA256": "d50f47cf8df6a5cb98c0040a76bab569eec5dd73d2934ddf3af1bd8ad622646d",
+     "rawBytes": 840261,
+     "ktxSHA256": null,
+     "ktxBytes": 0,
+     "actualDimensions": [
+      512,
+      1024
+     ],
+     "exactUnresampledSource": true,
+     "exactSourceCropNoResampling": true,
+     "KTX2Validated": false,
+     "rawOnly": true,
+     "rawOnlyVerified": true,
+     "rawOnlyReason": "Exact source lossless PNG loaded on demand; fully supported and not a missing/failed encoded source."
+    }
+   }
+  },
+  "chapter-a2-trial02": {
+   "actualSourceAtlasFamily": "trialB",
+   "sourceCropBoxPx": [
+    3584,
+    0,
+    4096,
+    1024
+   ],
+   "textureTransformGLTFTopOrigin": {
+    "repeat": [
+     8.0,
+     2.0
+    ],
+    "offset": [
+     -7.0,
+     0.0
+    ]
+   },
+   "originalFullAtlasUVTransformGLTF": [
+    0.12109375,
+    0.4921875,
+    0.876953125,
+    0.00390625
+   ],
+   "sameSourceTexelsAcrossStaticAndRig": true,
+   "rawOriginalFullSourceSHA256": {
+    "color": "5c98ef1103e8235fd980a5f956d5ac78937dbc8a6b4567e8f3d7d0cd9d32458e",
+    "normal": "dd07724ff26f697ff2572f086a05edee226c4035dbc6f9d8f8b8d46d65e82430",
+    "orm": "48bc7297eb4f5ad3c3bff3e398ee386f9d0028a9b94782bf3b3efcb4422f7dba"
+   },
+   "actualStaticUVVertexChecks": 48,
+   "movingRigUVSampleChecks": 195,
+   "maps": {
+    "color": {
+     "raw": "maps/spine-cells/chapter-a2-trial02/selected/color.png",
+     "ktx": null,
+     "role": "color",
+     "tier": "selected-cell",
+     "sourceSHA256": "8db687bdc3c5a1d1cb15a10d189160c3302f59a57730b0544f5939cf485d2d0a",
+     "sourceAtlasSHA256": "5c98ef1103e8235fd980a5f956d5ac78937dbc8a6b4567e8f3d7d0cd9d32458e",
+     "exactDecodedCropPixelSHA256": "c1d4dd60c8dd64b7b851879b9164e3068339c2fd08541e900f7bab21fffab610",
+     "rawSHA256": "8db687bdc3c5a1d1cb15a10d189160c3302f59a57730b0544f5939cf485d2d0a",
+     "rawBytes": 599936,
+     "ktxSHA256": null,
+     "ktxBytes": 0,
+     "actualDimensions": [
+      512,
+      1024
+     ],
+     "exactUnresampledSource": true,
+     "exactSourceCropNoResampling": true,
+     "KTX2Validated": false,
+     "rawOnly": true,
+     "rawOnlyVerified": true,
+     "rawOnlyReason": "Exact source lossless PNG loaded on demand; fully supported and not a missing/failed encoded source."
+    },
+    "normal": {
+     "raw": "maps/spine-cells/chapter-a2-trial02/selected/normal.png",
+     "ktx": null,
+     "role": "normal",
+     "tier": "selected-cell",
+     "sourceSHA256": "61ec946c5dd791c3c6df6e5035ae4a8a1177024efdf4fb8457086ead95fd1241",
+     "sourceAtlasSHA256": "dd07724ff26f697ff2572f086a05edee226c4035dbc6f9d8f8b8d46d65e82430",
+     "exactDecodedCropPixelSHA256": "75268a414a808400655fef86b3b575bc404c9ad8139edd66f5ef136759e6d264",
+     "rawSHA256": "61ec946c5dd791c3c6df6e5035ae4a8a1177024efdf4fb8457086ead95fd1241",
+     "rawBytes": 815211,
+     "ktxSHA256": null,
+     "ktxBytes": 0,
+     "actualDimensions": [
+      512,
+      1024
+     ],
+     "exactUnresampledSource": true,
+     "exactSourceCropNoResampling": true,
+     "KTX2Validated": false,
+     "rawOnly": true,
+     "rawOnlyVerified": true,
+     "rawOnlyReason": "Exact source lossless PNG loaded on demand; fully supported and not a missing/failed encoded source."
+    },
+    "orm": {
+     "raw": "maps/spine-cells/chapter-a2-trial02/selected/orm.png",
+     "ktx": null,
+     "role": "orm",
+     "tier": "selected-cell",
+     "sourceSHA256": "ecaef7427aa40ec96ea24e7cf87eef05d1ff29b7b3dc713980f37743420d6e0b",
+     "sourceAtlasSHA256": "48bc7297eb4f5ad3c3bff3e398ee386f9d0028a9b94782bf3b3efcb4422f7dba",
+     "exactDecodedCropPixelSHA256": "f75a860ec5264ac5129ff45f46762e708279dd197a103c07310dd7b0b8816983",
+     "rawSHA256": "ecaef7427aa40ec96ea24e7cf87eef05d1ff29b7b3dc713980f37743420d6e0b",
+     "rawBytes": 836473,
+     "ktxSHA256": null,
+     "ktxBytes": 0,
+     "actualDimensions": [
+      512,
+      1024
+     ],
+     "exactUnresampledSource": true,
+     "exactSourceCropNoResampling": true,
+     "KTX2Validated": false,
+     "rawOnly": true,
+     "rawOnlyVerified": true,
+     "rawOnlyReason": "Exact source lossless PNG loaded on demand; fully supported and not a missing/failed encoded source."
+    }
+   }
+  },
+  "chapter-a1-03": {
+   "actualSourceAtlasFamily": "dailyV30b",
+   "sourceCropBoxPx": [
+    1024,
+    0,
+    1536,
+    1024
+   ],
+   "textureTransformGLTFTopOrigin": {
+    "repeat": [
+     8.0,
+     2.0
+    ],
+    "offset": [
+     -2.0,
+     0.0
+    ]
+   },
+   "originalFullAtlasUVTransformGLTF": [
+    0.12109375,
+    0.4921875,
+    0.251953125,
+    0.00390625
+   ],
+   "sameSourceTexelsAcrossStaticAndRig": true,
+   "rawOriginalFullSourceSHA256": {
+    "color": "2b9fbc0f160ff3bcaca9d39ee18999afd9d7cbcfdbe49a1424a327285b9d4e35",
+    "normal": "b6798b6c8a4212357fd1840f35003aa1c1a6b61ec790ec8eb68a6e51dbd14578",
+    "orm": "69b99fe5652df45bf98f47ab752eb383b2dad6b2ea5af1b91ac56316a1e349c1"
+   },
+   "actualStaticUVVertexChecks": 48,
+   "movingRigUVSampleChecks": 195,
+   "maps": {
+    "color": {
+     "raw": "maps/spine-cells/chapter-a1-03/selected/color.png",
+     "ktx": null,
+     "role": "color",
+     "tier": "selected-cell",
+     "sourceSHA256": "6b3124b950f0df9e31dea25d6421108bd453ab780499a06a7a658d59b3b94445",
+     "sourceAtlasSHA256": "2b9fbc0f160ff3bcaca9d39ee18999afd9d7cbcfdbe49a1424a327285b9d4e35",
+     "exactDecodedCropPixelSHA256": "74466704de8a3a97eee517b4eddfd5a4c7e5847ee08e993db29badf64f913b4c",
+     "rawSHA256": "6b3124b950f0df9e31dea25d6421108bd453ab780499a06a7a658d59b3b94445",
+     "rawBytes": 533528,
+     "ktxSHA256": null,
+     "ktxBytes": 0,
+     "actualDimensions": [
+      512,
+      1024
+     ],
+     "exactUnresampledSource": true,
+     "exactSourceCropNoResampling": true,
+     "KTX2Validated": false,
+     "rawOnly": true,
+     "rawOnlyVerified": true,
+     "rawOnlyReason": "Exact source lossless PNG loaded on demand; fully supported and not a missing/failed encoded source."
+    },
+    "normal": {
+     "raw": "maps/spine-cells/chapter-a1-03/selected/normal.png",
+     "ktx": null,
+     "role": "normal",
+     "tier": "selected-cell",
+     "sourceSHA256": "313268c459600388103bc8e22fc59d055588a13e4a80f4467b5ddcc75ef7c118",
+     "sourceAtlasSHA256": "b6798b6c8a4212357fd1840f35003aa1c1a6b61ec790ec8eb68a6e51dbd14578",
+     "exactDecodedCropPixelSHA256": "36ea9959698cd8be8d1e2fb1bc8dceed2b4761a87215f78a27d6c7b3aaecb658",
+     "rawSHA256": "313268c459600388103bc8e22fc59d055588a13e4a80f4467b5ddcc75ef7c118",
+     "rawBytes": 771471,
+     "ktxSHA256": null,
+     "ktxBytes": 0,
+     "actualDimensions": [
+      512,
+      1024
+     ],
+     "exactUnresampledSource": true,
+     "exactSourceCropNoResampling": true,
+     "KTX2Validated": false,
+     "rawOnly": true,
+     "rawOnlyVerified": true,
+     "rawOnlyReason": "Exact source lossless PNG loaded on demand; fully supported and not a missing/failed encoded source."
+    },
+    "orm": {
+     "raw": "maps/spine-cells/chapter-a1-03/selected/orm.png",
+     "ktx": null,
+     "role": "orm",
+     "tier": "selected-cell",
+     "sourceSHA256": "6ecfa809c44270d4cfcb271b35cca5ca593149ac91ef53d744a7dda64e9131ed",
+     "sourceAtlasSHA256": "69b99fe5652df45bf98f47ab752eb383b2dad6b2ea5af1b91ac56316a1e349c1",
+     "exactDecodedCropPixelSHA256": "40ee410b1f2a2a1c2552c3f18de9a5c85b2e52def39b43d5dfae4dd3679692a5",
+     "rawSHA256": "6ecfa809c44270d4cfcb271b35cca5ca593149ac91ef53d744a7dda64e9131ed",
+     "rawBytes": 795742,
+     "ktxSHA256": null,
+     "ktxBytes": 0,
+     "actualDimensions": [
+      512,
+      1024
+     ],
+     "exactUnresampledSource": true,
+     "exactSourceCropNoResampling": true,
+     "KTX2Validated": false,
+     "rawOnly": true,
+     "rawOnlyVerified": true,
+     "rawOnlyReason": "Exact source lossless PNG loaded on demand; fully supported and not a missing/failed encoded source."
+    }
+   }
+  },
+  "chapter-a1-trial03": {
+   "actualSourceAtlasFamily": "trialB",
+   "sourceCropBoxPx": [
+    1024,
+    0,
+    1536,
+    1024
+   ],
+   "textureTransformGLTFTopOrigin": {
+    "repeat": [
+     8.0,
+     2.0
+    ],
+    "offset": [
+     -2.0,
+     0.0
+    ]
+   },
+   "originalFullAtlasUVTransformGLTF": [
+    0.12109375,
+    0.4921875,
+    0.251953125,
+    0.00390625
+   ],
+   "sameSourceTexelsAcrossStaticAndRig": true,
+   "rawOriginalFullSourceSHA256": {
+    "color": "5c98ef1103e8235fd980a5f956d5ac78937dbc8a6b4567e8f3d7d0cd9d32458e",
+    "normal": "dd07724ff26f697ff2572f086a05edee226c4035dbc6f9d8f8b8d46d65e82430",
+    "orm": "48bc7297eb4f5ad3c3bff3e398ee386f9d0028a9b94782bf3b3efcb4422f7dba"
+   },
+   "actualStaticUVVertexChecks": 48,
+   "movingRigUVSampleChecks": 195,
+   "maps": {
+    "color": {
+     "raw": "maps/spine-cells/chapter-a1-trial03/selected/color.png",
+     "ktx": null,
+     "role": "color",
+     "tier": "selected-cell",
+     "sourceSHA256": "784f4573e512b040698445500b4447e196a72ba16f09b379636c1cea19befc1f",
+     "sourceAtlasSHA256": "5c98ef1103e8235fd980a5f956d5ac78937dbc8a6b4567e8f3d7d0cd9d32458e",
+     "exactDecodedCropPixelSHA256": "50f55d3b46b4e6b438c8873ac4a0fd68b25ffae0a8e597b583294b1f7c293111",
+     "rawSHA256": "784f4573e512b040698445500b4447e196a72ba16f09b379636c1cea19befc1f",
+     "rawBytes": 535314,
+     "ktxSHA256": null,
+     "ktxBytes": 0,
+     "actualDimensions": [
+      512,
+      1024
+     ],
+     "exactUnresampledSource": true,
+     "exactSourceCropNoResampling": true,
+     "KTX2Validated": false,
+     "rawOnly": true,
+     "rawOnlyVerified": true,
+     "rawOnlyReason": "Exact source lossless PNG loaded on demand; fully supported and not a missing/failed encoded source."
+    },
+    "normal": {
+     "raw": "maps/spine-cells/chapter-a1-trial03/selected/normal.png",
+     "ktx": null,
+     "role": "normal",
+     "tier": "selected-cell",
+     "sourceSHA256": "6f975e00293139241555af3d20f6321c4fc3fdbf629ba911a46079ac0b6020f2",
+     "sourceAtlasSHA256": "dd07724ff26f697ff2572f086a05edee226c4035dbc6f9d8f8b8d46d65e82430",
+     "exactDecodedCropPixelSHA256": "7df077620dc3ce473916af615861e01b772f750a494087d9ecc81d30ea0fa005",
+     "rawSHA256": "6f975e00293139241555af3d20f6321c4fc3fdbf629ba911a46079ac0b6020f2",
+     "rawBytes": 771503,
+     "ktxSHA256": null,
+     "ktxBytes": 0,
+     "actualDimensions": [
+      512,
+      1024
+     ],
+     "exactUnresampledSource": true,
+     "exactSourceCropNoResampling": true,
+     "KTX2Validated": false,
+     "rawOnly": true,
+     "rawOnlyVerified": true,
+     "rawOnlyReason": "Exact source lossless PNG loaded on demand; fully supported and not a missing/failed encoded source."
+    },
+    "orm": {
+     "raw": "maps/spine-cells/chapter-a1-trial03/selected/orm.png",
+     "ktx": null,
+     "role": "orm",
+     "tier": "selected-cell",
+     "sourceSHA256": "a1b3eec26a9c3f36b7c37dff363c5ae6f2ef6f0c66759d7e9b9810faec760132",
+     "sourceAtlasSHA256": "48bc7297eb4f5ad3c3bff3e398ee386f9d0028a9b94782bf3b3efcb4422f7dba",
+     "exactDecodedCropPixelSHA256": "0cbac28578568384f694996e1a0dd5f805cff297df16769d843c74afbf37a2a4",
+     "rawSHA256": "a1b3eec26a9c3f36b7c37dff363c5ae6f2ef6f0c66759d7e9b9810faec760132",
+     "rawBytes": 796554,
+     "ktxSHA256": null,
+     "ktxBytes": 0,
+     "actualDimensions": [
+      512,
+      1024
+     ],
+     "exactUnresampledSource": true,
+     "exactSourceCropNoResampling": true,
+     "KTX2Validated": false,
+     "rawOnly": true,
+     "rawOnlyVerified": true,
+     "rawOnlyReason": "Exact source lossless PNG loaded on demand; fully supported and not a missing/failed encoded source."
+    }
+   }
+  },
+  "chapter-a1-04": {
+   "actualSourceAtlasFamily": "dailyV30b",
+   "sourceCropBoxPx": [
+    1536,
+    0,
+    2048,
+    1024
+   ],
+   "textureTransformGLTFTopOrigin": {
+    "repeat": [
+     8.0,
+     2.0
+    ],
+    "offset": [
+     -3.0,
+     0.0
+    ]
+   },
+   "originalFullAtlasUVTransformGLTF": [
+    0.12109375,
+    0.4921875,
+    0.376953125,
+    0.00390625
+   ],
+   "sameSourceTexelsAcrossStaticAndRig": true,
+   "rawOriginalFullSourceSHA256": {
+    "color": "2b9fbc0f160ff3bcaca9d39ee18999afd9d7cbcfdbe49a1424a327285b9d4e35",
+    "normal": "b6798b6c8a4212357fd1840f35003aa1c1a6b61ec790ec8eb68a6e51dbd14578",
+    "orm": "69b99fe5652df45bf98f47ab752eb383b2dad6b2ea5af1b91ac56316a1e349c1"
+   },
+   "actualStaticUVVertexChecks": 48,
+   "movingRigUVSampleChecks": 195,
+   "maps": {
+    "color": {
+     "raw": "maps/spine-cells/chapter-a1-04/selected/color.png",
+     "ktx": null,
+     "role": "color",
+     "tier": "selected-cell",
+     "sourceSHA256": "82afbe0cdb8aaf8a7b52347a8b92e4d062413033561d40df078f0341d140a40a",
+     "sourceAtlasSHA256": "2b9fbc0f160ff3bcaca9d39ee18999afd9d7cbcfdbe49a1424a327285b9d4e35",
+     "exactDecodedCropPixelSHA256": "03e6a14c2ad0e7b2469a5278eecf7549bc4d242cc8ccb60337d40214eac48513",
+     "rawSHA256": "82afbe0cdb8aaf8a7b52347a8b92e4d062413033561d40df078f0341d140a40a",
+     "rawBytes": 557594,
+     "ktxSHA256": null,
+     "ktxBytes": 0,
+     "actualDimensions": [
+      512,
+      1024
+     ],
+     "exactUnresampledSource": true,
+     "exactSourceCropNoResampling": true,
+     "KTX2Validated": false,
+     "rawOnly": true,
+     "rawOnlyVerified": true,
+     "rawOnlyReason": "Exact source lossless PNG loaded on demand; fully supported and not a missing/failed encoded source."
+    },
+    "normal": {
+     "raw": "maps/spine-cells/chapter-a1-04/selected/normal.png",
+     "ktx": null,
+     "role": "normal",
+     "tier": "selected-cell",
+     "sourceSHA256": "f648c206fd51bac3b3b830f4a6df62faf3b2e3b1f6b1c0a6ef27d9b146857f17",
+     "sourceAtlasSHA256": "b6798b6c8a4212357fd1840f35003aa1c1a6b61ec790ec8eb68a6e51dbd14578",
+     "exactDecodedCropPixelSHA256": "ae99c543bbce713b5710e207bddc01f71b5e97510f26b4d0d22d78eb93213bbd",
+     "rawSHA256": "f648c206fd51bac3b3b830f4a6df62faf3b2e3b1f6b1c0a6ef27d9b146857f17",
+     "rawBytes": 810486,
+     "ktxSHA256": null,
+     "ktxBytes": 0,
+     "actualDimensions": [
+      512,
+      1024
+     ],
+     "exactUnresampledSource": true,
+     "exactSourceCropNoResampling": true,
+     "KTX2Validated": false,
+     "rawOnly": true,
+     "rawOnlyVerified": true,
+     "rawOnlyReason": "Exact source lossless PNG loaded on demand; fully supported and not a missing/failed encoded source."
+    },
+    "orm": {
+     "raw": "maps/spine-cells/chapter-a1-04/selected/orm.png",
+     "ktx": null,
+     "role": "orm",
+     "tier": "selected-cell",
+     "sourceSHA256": "7a783894b32e95615adff3411e26b53d3d8a830bd0fb89882148d6b17b153623",
+     "sourceAtlasSHA256": "69b99fe5652df45bf98f47ab752eb383b2dad6b2ea5af1b91ac56316a1e349c1",
+     "exactDecodedCropPixelSHA256": "36a260312fe743fd87a030e426009993980f4f74244dbd4c60d7dc9b1de51731",
+     "rawSHA256": "7a783894b32e95615adff3411e26b53d3d8a830bd0fb89882148d6b17b153623",
+     "rawBytes": 820404,
+     "ktxSHA256": null,
+     "ktxBytes": 0,
+     "actualDimensions": [
+      512,
+      1024
+     ],
+     "exactUnresampledSource": true,
+     "exactSourceCropNoResampling": true,
+     "KTX2Validated": false,
+     "rawOnly": true,
+     "rawOnlyVerified": true,
+     "rawOnlyReason": "Exact source lossless PNG loaded on demand; fully supported and not a missing/failed encoded source."
+    }
+   }
+  },
+  "chapter-a1-trial04": {
+   "actualSourceAtlasFamily": "trialB",
+   "sourceCropBoxPx": [
+    1536,
+    0,
+    2048,
+    1024
+   ],
+   "textureTransformGLTFTopOrigin": {
+    "repeat": [
+     8.0,
+     2.0
+    ],
+    "offset": [
+     -3.0,
+     0.0
+    ]
+   },
+   "originalFullAtlasUVTransformGLTF": [
+    0.12109375,
+    0.4921875,
+    0.376953125,
+    0.00390625
+   ],
+   "sameSourceTexelsAcrossStaticAndRig": true,
+   "rawOriginalFullSourceSHA256": {
+    "color": "5c98ef1103e8235fd980a5f956d5ac78937dbc8a6b4567e8f3d7d0cd9d32458e",
+    "normal": "dd07724ff26f697ff2572f086a05edee226c4035dbc6f9d8f8b8d46d65e82430",
+    "orm": "48bc7297eb4f5ad3c3bff3e398ee386f9d0028a9b94782bf3b3efcb4422f7dba"
+   },
+   "actualStaticUVVertexChecks": 48,
+   "movingRigUVSampleChecks": 195,
+   "maps": {
+    "color": {
+     "raw": "maps/spine-cells/chapter-a1-trial04/selected/color.png",
+     "ktx": null,
+     "role": "color",
+     "tier": "selected-cell",
+     "sourceSHA256": "22d950c098bf5a06d615cf0ca8b8999a248a4119a6dc9334ff2ef54c5bef7e6e",
+     "sourceAtlasSHA256": "5c98ef1103e8235fd980a5f956d5ac78937dbc8a6b4567e8f3d7d0cd9d32458e",
+     "exactDecodedCropPixelSHA256": "7e8a335461f13bee6fdedd7fa81a25576395f174826cbaeb872d980854012161",
+     "rawSHA256": "22d950c098bf5a06d615cf0ca8b8999a248a4119a6dc9334ff2ef54c5bef7e6e",
+     "rawBytes": 564115,
+     "ktxSHA256": null,
+     "ktxBytes": 0,
+     "actualDimensions": [
+      512,
+      1024
+     ],
+     "exactUnresampledSource": true,
+     "exactSourceCropNoResampling": true,
+     "KTX2Validated": false,
+     "rawOnly": true,
+     "rawOnlyVerified": true,
+     "rawOnlyReason": "Exact source lossless PNG loaded on demand; fully supported and not a missing/failed encoded source."
+    },
+    "normal": {
+     "raw": "maps/spine-cells/chapter-a1-trial04/selected/normal.png",
+     "ktx": null,
+     "role": "normal",
+     "tier": "selected-cell",
+     "sourceSHA256": "cc22c6c29cfdc525fd2bb9ad3627f6ce8e1f8b9976f037d3b27d97f5ea2461fa",
+     "sourceAtlasSHA256": "dd07724ff26f697ff2572f086a05edee226c4035dbc6f9d8f8b8d46d65e82430",
+     "exactDecodedCropPixelSHA256": "606dc0c9ccecb6e0acb2240c1170fdb6b8541a7ecfc69a7c27c76131fd9b2202",
+     "rawSHA256": "cc22c6c29cfdc525fd2bb9ad3627f6ce8e1f8b9976f037d3b27d97f5ea2461fa",
+     "rawBytes": 813169,
+     "ktxSHA256": null,
+     "ktxBytes": 0,
+     "actualDimensions": [
+      512,
+      1024
+     ],
+     "exactUnresampledSource": true,
+     "exactSourceCropNoResampling": true,
+     "KTX2Validated": false,
+     "rawOnly": true,
+     "rawOnlyVerified": true,
+     "rawOnlyReason": "Exact source lossless PNG loaded on demand; fully supported and not a missing/failed encoded source."
+    },
+    "orm": {
+     "raw": "maps/spine-cells/chapter-a1-trial04/selected/orm.png",
+     "ktx": null,
+     "role": "orm",
+     "tier": "selected-cell",
+     "sourceSHA256": "36da697057dc689747f5d29739bdd50148a7bd2c6b0ab74df8e79a53b2078eae",
+     "sourceAtlasSHA256": "48bc7297eb4f5ad3c3bff3e398ee386f9d0028a9b94782bf3b3efcb4422f7dba",
+     "exactDecodedCropPixelSHA256": "7feb0bfded1f16c774c2b6a1b272535fd0d03350a52fece2ca87f7bbd8ab87ab",
+     "rawSHA256": "36da697057dc689747f5d29739bdd50148a7bd2c6b0ab74df8e79a53b2078eae",
+     "rawBytes": 824955,
+     "ktxSHA256": null,
+     "ktxBytes": 0,
+     "actualDimensions": [
+      512,
+      1024
+     ],
+     "exactUnresampledSource": true,
+     "exactSourceCropNoResampling": true,
+     "KTX2Validated": false,
+     "rawOnly": true,
+     "rawOnlyVerified": true,
+     "rawOnlyReason": "Exact source lossless PNG loaded on demand; fully supported and not a missing/failed encoded source."
+    }
+   }
+  },
+  "chapter-a2-03": {
+   "actualSourceAtlasFamily": "dailyV30b",
+   "sourceCropBoxPx": [
+    0,
+    1024,
+    512,
+    2048
+   ],
+   "textureTransformGLTFTopOrigin": {
+    "repeat": [
+     8.0,
+     2.0
+    ],
+    "offset": [
+     0.0,
+     -1.0
+    ]
+   },
+   "originalFullAtlasUVTransformGLTF": [
+    0.12109375,
+    0.4921875,
+    0.001953125,
+    0.50390625
+   ],
+   "sameSourceTexelsAcrossStaticAndRig": true,
+   "rawOriginalFullSourceSHA256": {
+    "color": "2b9fbc0f160ff3bcaca9d39ee18999afd9d7cbcfdbe49a1424a327285b9d4e35",
+    "normal": "b6798b6c8a4212357fd1840f35003aa1c1a6b61ec790ec8eb68a6e51dbd14578",
+    "orm": "69b99fe5652df45bf98f47ab752eb383b2dad6b2ea5af1b91ac56316a1e349c1"
+   },
+   "actualStaticUVVertexChecks": 48,
+   "movingRigUVSampleChecks": 195,
+   "maps": {
+    "color": {
+     "raw": "maps/spine-cells/chapter-a2-03/selected/color.png",
+     "ktx": null,
+     "role": "color",
+     "tier": "selected-cell",
+     "sourceSHA256": "71fbbb28847fb1c1bdd4bc5fd04c4be2d7f61f24a78c7bb9c922eafb11c3a6a6",
+     "sourceAtlasSHA256": "2b9fbc0f160ff3bcaca9d39ee18999afd9d7cbcfdbe49a1424a327285b9d4e35",
+     "exactDecodedCropPixelSHA256": "4066eadddb27ab10c22582275eee79cadb257943b90a28a5f176d9a78e9ea64e",
+     "rawSHA256": "71fbbb28847fb1c1bdd4bc5fd04c4be2d7f61f24a78c7bb9c922eafb11c3a6a6",
+     "rawBytes": 675995,
+     "ktxSHA256": null,
+     "ktxBytes": 0,
+     "actualDimensions": [
+      512,
+      1024
+     ],
+     "exactUnresampledSource": true,
+     "exactSourceCropNoResampling": true,
+     "KTX2Validated": false,
+     "rawOnly": true,
+     "rawOnlyVerified": true,
+     "rawOnlyReason": "Exact source lossless PNG loaded on demand; fully supported and not a missing/failed encoded source."
+    },
+    "normal": {
+     "raw": "maps/spine-cells/chapter-a2-03/selected/normal.png",
+     "ktx": null,
+     "role": "normal",
+     "tier": "selected-cell",
+     "sourceSHA256": "947b2e0917982d9777f92ffeba8671fbb51c832ea4f7bf14c8f163a24d71fa27",
+     "sourceAtlasSHA256": "b6798b6c8a4212357fd1840f35003aa1c1a6b61ec790ec8eb68a6e51dbd14578",
+     "exactDecodedCropPixelSHA256": "b853042cced45513eff1497470a0aabb9eabaacc68558ed03977570f4ffa24e2",
+     "rawSHA256": "947b2e0917982d9777f92ffeba8671fbb51c832ea4f7bf14c8f163a24d71fa27",
+     "rawBytes": 802431,
+     "ktxSHA256": null,
+     "ktxBytes": 0,
+     "actualDimensions": [
+      512,
+      1024
+     ],
+     "exactUnresampledSource": true,
+     "exactSourceCropNoResampling": true,
+     "KTX2Validated": false,
+     "rawOnly": true,
+     "rawOnlyVerified": true,
+     "rawOnlyReason": "Exact source lossless PNG loaded on demand; fully supported and not a missing/failed encoded source."
+    },
+    "orm": {
+     "raw": "maps/spine-cells/chapter-a2-03/selected/orm.png",
+     "ktx": null,
+     "role": "orm",
+     "tier": "selected-cell",
+     "sourceSHA256": "3cb146e74edb480bed29f8faed87e488141d4c73534702b63f38ca75ff0b6064",
+     "sourceAtlasSHA256": "69b99fe5652df45bf98f47ab752eb383b2dad6b2ea5af1b91ac56316a1e349c1",
+     "exactDecodedCropPixelSHA256": "4b479a8e1bd50e59cfbe08f42a2a37ae21fa6cc805c9f6519bcd344394460cbe",
+     "rawSHA256": "3cb146e74edb480bed29f8faed87e488141d4c73534702b63f38ca75ff0b6064",
+     "rawBytes": 833721,
+     "ktxSHA256": null,
+     "ktxBytes": 0,
+     "actualDimensions": [
+      512,
+      1024
+     ],
+     "exactUnresampledSource": true,
+     "exactSourceCropNoResampling": true,
+     "KTX2Validated": false,
+     "rawOnly": true,
+     "rawOnlyVerified": true,
+     "rawOnlyReason": "Exact source lossless PNG loaded on demand; fully supported and not a missing/failed encoded source."
+    }
+   }
+  },
+  "chapter-a2-trial03": {
+   "actualSourceAtlasFamily": "trialB",
+   "sourceCropBoxPx": [
+    0,
+    1024,
+    512,
+    2048
+   ],
+   "textureTransformGLTFTopOrigin": {
+    "repeat": [
+     8.0,
+     2.0
+    ],
+    "offset": [
+     0.0,
+     -1.0
+    ]
+   },
+   "originalFullAtlasUVTransformGLTF": [
+    0.12109375,
+    0.4921875,
+    0.001953125,
+    0.50390625
+   ],
+   "sameSourceTexelsAcrossStaticAndRig": true,
+   "rawOriginalFullSourceSHA256": {
+    "color": "5c98ef1103e8235fd980a5f956d5ac78937dbc8a6b4567e8f3d7d0cd9d32458e",
+    "normal": "dd07724ff26f697ff2572f086a05edee226c4035dbc6f9d8f8b8d46d65e82430",
+    "orm": "48bc7297eb4f5ad3c3bff3e398ee386f9d0028a9b94782bf3b3efcb4422f7dba"
+   },
+   "actualStaticUVVertexChecks": 48,
+   "movingRigUVSampleChecks": 195,
+   "maps": {
+    "color": {
+     "raw": "maps/spine-cells/chapter-a2-trial03/selected/color.png",
+     "ktx": null,
+     "role": "color",
+     "tier": "selected-cell",
+     "sourceSHA256": "dafadbd43f3c6fe426166c03140937df3671abbdaa83e1915663e91d9822a4e6",
+     "sourceAtlasSHA256": "5c98ef1103e8235fd980a5f956d5ac78937dbc8a6b4567e8f3d7d0cd9d32458e",
+     "exactDecodedCropPixelSHA256": "34bfabbf48f156515f60e383c576839ead8f14c8992e75a4e9c2361a517af577",
+     "rawSHA256": "dafadbd43f3c6fe426166c03140937df3671abbdaa83e1915663e91d9822a4e6",
+     "rawBytes": 678285,
+     "ktxSHA256": null,
+     "ktxBytes": 0,
+     "actualDimensions": [
+      512,
+      1024
+     ],
+     "exactUnresampledSource": true,
+     "exactSourceCropNoResampling": true,
+     "KTX2Validated": false,
+     "rawOnly": true,
+     "rawOnlyVerified": true,
+     "rawOnlyReason": "Exact source lossless PNG loaded on demand; fully supported and not a missing/failed encoded source."
+    },
+    "normal": {
+     "raw": "maps/spine-cells/chapter-a2-trial03/selected/normal.png",
+     "ktx": null,
+     "role": "normal",
+     "tier": "selected-cell",
+     "sourceSHA256": "177a5b7226ecbf174587b45a6e834d4074d7efaae36c5fd2b510af98b8a89672",
+     "sourceAtlasSHA256": "dd07724ff26f697ff2572f086a05edee226c4035dbc6f9d8f8b8d46d65e82430",
+     "exactDecodedCropPixelSHA256": "a8306f38bc20ea02d28df8f147e93c8fdb209024093896c8a002fcd616f8e457",
+     "rawSHA256": "177a5b7226ecbf174587b45a6e834d4074d7efaae36c5fd2b510af98b8a89672",
+     "rawBytes": 807474,
+     "ktxSHA256": null,
+     "ktxBytes": 0,
+     "actualDimensions": [
+      512,
+      1024
+     ],
+     "exactUnresampledSource": true,
+     "exactSourceCropNoResampling": true,
+     "KTX2Validated": false,
+     "rawOnly": true,
+     "rawOnlyVerified": true,
+     "rawOnlyReason": "Exact source lossless PNG loaded on demand; fully supported and not a missing/failed encoded source."
+    },
+    "orm": {
+     "raw": "maps/spine-cells/chapter-a2-trial03/selected/orm.png",
+     "ktx": null,
+     "role": "orm",
+     "tier": "selected-cell",
+     "sourceSHA256": "3fbbddb2fca41069d2af954c11018bd945ff5619a705dac325debebf2bc23ddc",
+     "sourceAtlasSHA256": "48bc7297eb4f5ad3c3bff3e398ee386f9d0028a9b94782bf3b3efcb4422f7dba",
+     "exactDecodedCropPixelSHA256": "9157c673c25c01b37b860f341736dc3a80185656d906022985e2cb41e3ec01e3",
+     "rawSHA256": "3fbbddb2fca41069d2af954c11018bd945ff5619a705dac325debebf2bc23ddc",
+     "rawBytes": 835512,
+     "ktxSHA256": null,
+     "ktxBytes": 0,
+     "actualDimensions": [
+      512,
+      1024
+     ],
+     "exactUnresampledSource": true,
+     "exactSourceCropNoResampling": true,
+     "KTX2Validated": false,
+     "rawOnly": true,
+     "rawOnlyVerified": true,
+     "rawOnlyReason": "Exact source lossless PNG loaded on demand; fully supported and not a missing/failed encoded source."
+    }
+   }
+  },
+  "chapter-a2-04": {
+   "actualSourceAtlasFamily": "dailyV30b",
+   "sourceCropBoxPx": [
+    512,
+    1024,
+    1024,
+    2048
+   ],
+   "textureTransformGLTFTopOrigin": {
+    "repeat": [
+     8.0,
+     2.0
+    ],
+    "offset": [
+     -1.0,
+     -1.0
+    ]
+   },
+   "originalFullAtlasUVTransformGLTF": [
+    0.12109375,
+    0.4921875,
+    0.126953125,
+    0.50390625
+   ],
+   "sameSourceTexelsAcrossStaticAndRig": true,
+   "rawOriginalFullSourceSHA256": {
+    "color": "2b9fbc0f160ff3bcaca9d39ee18999afd9d7cbcfdbe49a1424a327285b9d4e35",
+    "normal": "b6798b6c8a4212357fd1840f35003aa1c1a6b61ec790ec8eb68a6e51dbd14578",
+    "orm": "69b99fe5652df45bf98f47ab752eb383b2dad6b2ea5af1b91ac56316a1e349c1"
+   },
+   "actualStaticUVVertexChecks": 48,
+   "movingRigUVSampleChecks": 195,
+   "maps": {
+    "color": {
+     "raw": "maps/spine-cells/chapter-a2-04/selected/color.png",
+     "ktx": null,
+     "role": "color",
+     "tier": "selected-cell",
+     "sourceSHA256": "ac1c29ca3cbfd7e4ea5154369c5a484dbcc6305852eaaa80cb555b930802d392",
+     "sourceAtlasSHA256": "2b9fbc0f160ff3bcaca9d39ee18999afd9d7cbcfdbe49a1424a327285b9d4e35",
+     "exactDecodedCropPixelSHA256": "434b48abab6a7926a82f841ba29dbb3019c4617e363d6dc21a14ed06c6ecd8e0",
+     "rawSHA256": "ac1c29ca3cbfd7e4ea5154369c5a484dbcc6305852eaaa80cb555b930802d392",
+     "rawBytes": 513986,
+     "ktxSHA256": null,
+     "ktxBytes": 0,
+     "actualDimensions": [
+      512,
+      1024
+     ],
+     "exactUnresampledSource": true,
+     "exactSourceCropNoResampling": true,
+     "KTX2Validated": false,
+     "rawOnly": true,
+     "rawOnlyVerified": true,
+     "rawOnlyReason": "Exact source lossless PNG loaded on demand; fully supported and not a missing/failed encoded source."
+    },
+    "normal": {
+     "raw": "maps/spine-cells/chapter-a2-04/selected/normal.png",
+     "ktx": null,
+     "role": "normal",
+     "tier": "selected-cell",
+     "sourceSHA256": "5d77f5f97c3a90902651b4d6f8a5b31b8df6795ec6d123b14eec0b4607139997",
+     "sourceAtlasSHA256": "b6798b6c8a4212357fd1840f35003aa1c1a6b61ec790ec8eb68a6e51dbd14578",
+     "exactDecodedCropPixelSHA256": "5121c4ddbd08dae0a21a80833042bf7c63378df7912a81f68069ef63fa329e09",
+     "rawSHA256": "5d77f5f97c3a90902651b4d6f8a5b31b8df6795ec6d123b14eec0b4607139997",
+     "rawBytes": 775617,
+     "ktxSHA256": null,
+     "ktxBytes": 0,
+     "actualDimensions": [
+      512,
+      1024
+     ],
+     "exactUnresampledSource": true,
+     "exactSourceCropNoResampling": true,
+     "KTX2Validated": false,
+     "rawOnly": true,
+     "rawOnlyVerified": true,
+     "rawOnlyReason": "Exact source lossless PNG loaded on demand; fully supported and not a missing/failed encoded source."
+    },
+    "orm": {
+     "raw": "maps/spine-cells/chapter-a2-04/selected/orm.png",
+     "ktx": null,
+     "role": "orm",
+     "tier": "selected-cell",
+     "sourceSHA256": "ef8322f5f341e2375b7287e6c743b73e8d32040b0ae35f559bb3bed78c9b3b5c",
+     "sourceAtlasSHA256": "69b99fe5652df45bf98f47ab752eb383b2dad6b2ea5af1b91ac56316a1e349c1",
+     "exactDecodedCropPixelSHA256": "8852e771b4c33c114c3526b08318505f1c953846e07f4e86701d45ce8ecd214d",
+     "rawSHA256": "ef8322f5f341e2375b7287e6c743b73e8d32040b0ae35f559bb3bed78c9b3b5c",
+     "rawBytes": 802037,
+     "ktxSHA256": null,
+     "ktxBytes": 0,
+     "actualDimensions": [
+      512,
+      1024
+     ],
+     "exactUnresampledSource": true,
+     "exactSourceCropNoResampling": true,
+     "KTX2Validated": false,
+     "rawOnly": true,
+     "rawOnlyVerified": true,
+     "rawOnlyReason": "Exact source lossless PNG loaded on demand; fully supported and not a missing/failed encoded source."
+    }
+   }
+  },
+  "chapter-a2-trial04": {
+   "actualSourceAtlasFamily": "trialB",
+   "sourceCropBoxPx": [
+    512,
+    1024,
+    1024,
+    2048
+   ],
+   "textureTransformGLTFTopOrigin": {
+    "repeat": [
+     8.0,
+     2.0
+    ],
+    "offset": [
+     -1.0,
+     -1.0
+    ]
+   },
+   "originalFullAtlasUVTransformGLTF": [
+    0.12109375,
+    0.4921875,
+    0.126953125,
+    0.50390625
+   ],
+   "sameSourceTexelsAcrossStaticAndRig": true,
+   "rawOriginalFullSourceSHA256": {
+    "color": "5c98ef1103e8235fd980a5f956d5ac78937dbc8a6b4567e8f3d7d0cd9d32458e",
+    "normal": "dd07724ff26f697ff2572f086a05edee226c4035dbc6f9d8f8b8d46d65e82430",
+    "orm": "48bc7297eb4f5ad3c3bff3e398ee386f9d0028a9b94782bf3b3efcb4422f7dba"
+   },
+   "actualStaticUVVertexChecks": 48,
+   "movingRigUVSampleChecks": 195,
+   "maps": {
+    "color": {
+     "raw": "maps/spine-cells/chapter-a2-trial04/selected/color.png",
+     "ktx": null,
+     "role": "color",
+     "tier": "selected-cell",
+     "sourceSHA256": "a4230c8f79f569750508c84d9c8f3ffee8c20883c563aa3ff71a82ae9c2d66d8",
+     "sourceAtlasSHA256": "5c98ef1103e8235fd980a5f956d5ac78937dbc8a6b4567e8f3d7d0cd9d32458e",
+     "exactDecodedCropPixelSHA256": "6bc7bb66f70214d91c33179a80ab8110ee843e7fc41e697cee7d7b2ac7fac571",
+     "rawSHA256": "a4230c8f79f569750508c84d9c8f3ffee8c20883c563aa3ff71a82ae9c2d66d8",
+     "rawBytes": 514075,
+     "ktxSHA256": null,
+     "ktxBytes": 0,
+     "actualDimensions": [
+      512,
+      1024
+     ],
+     "exactUnresampledSource": true,
+     "exactSourceCropNoResampling": true,
+     "KTX2Validated": false,
+     "rawOnly": true,
+     "rawOnlyVerified": true,
+     "rawOnlyReason": "Exact source lossless PNG loaded on demand; fully supported and not a missing/failed encoded source."
+    },
+    "normal": {
+     "raw": "maps/spine-cells/chapter-a2-trial04/selected/normal.png",
+     "ktx": null,
+     "role": "normal",
+     "tier": "selected-cell",
+     "sourceSHA256": "ea2f1150d6fdbb9b53704be3681ac82f3fb0ce1806a887c44a4d7339c67c0d3d",
+     "sourceAtlasSHA256": "dd07724ff26f697ff2572f086a05edee226c4035dbc6f9d8f8b8d46d65e82430",
+     "exactDecodedCropPixelSHA256": "409f124037a82a879be2a6edc26673a450d38ed8f9bcdc75fd84059366529d2e",
+     "rawSHA256": "ea2f1150d6fdbb9b53704be3681ac82f3fb0ce1806a887c44a4d7339c67c0d3d",
+     "rawBytes": 771660,
+     "ktxSHA256": null,
+     "ktxBytes": 0,
+     "actualDimensions": [
+      512,
+      1024
+     ],
+     "exactUnresampledSource": true,
+     "exactSourceCropNoResampling": true,
+     "KTX2Validated": false,
+     "rawOnly": true,
+     "rawOnlyVerified": true,
+     "rawOnlyReason": "Exact source lossless PNG loaded on demand; fully supported and not a missing/failed encoded source."
+    },
+    "orm": {
+     "raw": "maps/spine-cells/chapter-a2-trial04/selected/orm.png",
+     "ktx": null,
+     "role": "orm",
+     "tier": "selected-cell",
+     "sourceSHA256": "04c4d68b099838e4e140067183fad8fcd77a88f7f7116f8594c82291448c25cb",
+     "sourceAtlasSHA256": "48bc7297eb4f5ad3c3bff3e398ee386f9d0028a9b94782bf3b3efcb4422f7dba",
+     "exactDecodedCropPixelSHA256": "efe3cfeaecd9031c7840b6be8a323e235d362b327d36d89fbd25e96ebac6d414",
+     "rawSHA256": "04c4d68b099838e4e140067183fad8fcd77a88f7f7116f8594c82291448c25cb",
+     "rawBytes": 799254,
+     "ktxSHA256": null,
+     "ktxBytes": 0,
+     "actualDimensions": [
+      512,
+      1024
+     ],
+     "exactUnresampledSource": true,
+     "exactSourceCropNoResampling": true,
+     "KTX2Validated": false,
+     "rawOnly": true,
+     "rawOnlyVerified": true,
+     "rawOnlyReason": "Exact source lossless PNG loaded on demand; fully supported and not a missing/failed encoded source."
+    }
+   }
+  },
+  "chapter-a1-05": {
+   "actualSourceAtlasFamily": "dailyV30b",
+   "sourceCropBoxPx": [
+    2048,
+    0,
+    2560,
+    1024
+   ],
+   "textureTransformGLTFTopOrigin": {
+    "repeat": [
+     8.0,
+     2.0
+    ],
+    "offset": [
+     -4.0,
+     0.0
+    ]
+   },
+   "originalFullAtlasUVTransformGLTF": [
+    0.12109375,
+    0.4921875,
+    0.501953125,
+    0.00390625
+   ],
+   "sameSourceTexelsAcrossStaticAndRig": true,
+   "rawOriginalFullSourceSHA256": {
+    "color": "2b9fbc0f160ff3bcaca9d39ee18999afd9d7cbcfdbe49a1424a327285b9d4e35",
+    "normal": "b6798b6c8a4212357fd1840f35003aa1c1a6b61ec790ec8eb68a6e51dbd14578",
+    "orm": "69b99fe5652df45bf98f47ab752eb383b2dad6b2ea5af1b91ac56316a1e349c1"
+   },
+   "actualStaticUVVertexChecks": 48,
+   "movingRigUVSampleChecks": 195,
+   "maps": {
+    "color": {
+     "raw": "maps/spine-cells/chapter-a1-05/selected/color.png",
+     "ktx": null,
+     "role": "color",
+     "tier": "selected-cell",
+     "sourceSHA256": "381cf1d2e00e8a361e333ad2b1a43cc4b04ecea53d597b6626e4390faea83992",
+     "sourceAtlasSHA256": "2b9fbc0f160ff3bcaca9d39ee18999afd9d7cbcfdbe49a1424a327285b9d4e35",
+     "exactDecodedCropPixelSHA256": "a8fd1863b75ee21956aa11e902a57f52759fd44a237711684ccba733ad9e4e04",
+     "rawSHA256": "381cf1d2e00e8a361e333ad2b1a43cc4b04ecea53d597b6626e4390faea83992",
+     "rawBytes": 638275,
+     "ktxSHA256": null,
+     "ktxBytes": 0,
+     "actualDimensions": [
+      512,
+      1024
+     ],
+     "exactUnresampledSource": true,
+     "exactSourceCropNoResampling": true,
+     "KTX2Validated": false,
+     "rawOnly": true,
+     "rawOnlyVerified": true,
+     "rawOnlyReason": "Exact source lossless PNG loaded on demand; fully supported and not a missing/failed encoded source."
+    },
+    "normal": {
+     "raw": "maps/spine-cells/chapter-a1-05/selected/normal.png",
+     "ktx": null,
+     "role": "normal",
+     "tier": "selected-cell",
+     "sourceSHA256": "dbd78e7d4a64930a809bf4f4167b32b6004b557820b05994963fcb6a7fa55ac9",
+     "sourceAtlasSHA256": "b6798b6c8a4212357fd1840f35003aa1c1a6b61ec790ec8eb68a6e51dbd14578",
+     "exactDecodedCropPixelSHA256": "846bf8baf2c4d78df387956e0d77a86e12959262f9c3fe0c076c64298c9ad3dc",
+     "rawSHA256": "dbd78e7d4a64930a809bf4f4167b32b6004b557820b05994963fcb6a7fa55ac9",
+     "rawBytes": 804960,
+     "ktxSHA256": null,
+     "ktxBytes": 0,
+     "actualDimensions": [
+      512,
+      1024
+     ],
+     "exactUnresampledSource": true,
+     "exactSourceCropNoResampling": true,
+     "KTX2Validated": false,
+     "rawOnly": true,
+     "rawOnlyVerified": true,
+     "rawOnlyReason": "Exact source lossless PNG loaded on demand; fully supported and not a missing/failed encoded source."
+    },
+    "orm": {
+     "raw": "maps/spine-cells/chapter-a1-05/selected/orm.png",
+     "ktx": null,
+     "role": "orm",
+     "tier": "selected-cell",
+     "sourceSHA256": "42d14934110a318dc0ecf1aa73089ac1b260fc2358eb400078884ed14186e12c",
+     "sourceAtlasSHA256": "69b99fe5652df45bf98f47ab752eb383b2dad6b2ea5af1b91ac56316a1e349c1",
+     "exactDecodedCropPixelSHA256": "cd80f2c6fa428ff7676022565f9c9410aa5d3f8572756a8426fd52bb4e6d9a5f",
+     "rawSHA256": "42d14934110a318dc0ecf1aa73089ac1b260fc2358eb400078884ed14186e12c",
+     "rawBytes": 785286,
+     "ktxSHA256": null,
+     "ktxBytes": 0,
+     "actualDimensions": [
+      512,
+      1024
+     ],
+     "exactUnresampledSource": true,
+     "exactSourceCropNoResampling": true,
+     "KTX2Validated": false,
+     "rawOnly": true,
+     "rawOnlyVerified": true,
+     "rawOnlyReason": "Exact source lossless PNG loaded on demand; fully supported and not a missing/failed encoded source."
+    }
+   }
+  },
+  "chapter-a1-trial05": {
+   "actualSourceAtlasFamily": "trialB",
+   "sourceCropBoxPx": [
+    2048,
+    0,
+    2560,
+    1024
+   ],
+   "textureTransformGLTFTopOrigin": {
+    "repeat": [
+     8.0,
+     2.0
+    ],
+    "offset": [
+     -4.0,
+     0.0
+    ]
+   },
+   "originalFullAtlasUVTransformGLTF": [
+    0.12109375,
+    0.4921875,
+    0.501953125,
+    0.00390625
+   ],
+   "sameSourceTexelsAcrossStaticAndRig": true,
+   "rawOriginalFullSourceSHA256": {
+    "color": "5c98ef1103e8235fd980a5f956d5ac78937dbc8a6b4567e8f3d7d0cd9d32458e",
+    "normal": "dd07724ff26f697ff2572f086a05edee226c4035dbc6f9d8f8b8d46d65e82430",
+    "orm": "48bc7297eb4f5ad3c3bff3e398ee386f9d0028a9b94782bf3b3efcb4422f7dba"
+   },
+   "actualStaticUVVertexChecks": 48,
+   "movingRigUVSampleChecks": 195,
+   "maps": {
+    "color": {
+     "raw": "maps/spine-cells/chapter-a1-trial05/selected/color.png",
+     "ktx": null,
+     "role": "color",
+     "tier": "selected-cell",
+     "sourceSHA256": "e5ce02d88f4090cc091aff88ff90d2c9c37cc449359209d19ecf8c3e55614c0a",
+     "sourceAtlasSHA256": "5c98ef1103e8235fd980a5f956d5ac78937dbc8a6b4567e8f3d7d0cd9d32458e",
+     "exactDecodedCropPixelSHA256": "d30896d4043840fd07c9b0a483bd63cffbf856558196cc34be8a93d9295ad8c2",
+     "rawSHA256": "e5ce02d88f4090cc091aff88ff90d2c9c37cc449359209d19ecf8c3e55614c0a",
+     "rawBytes": 638777,
+     "ktxSHA256": null,
+     "ktxBytes": 0,
+     "actualDimensions": [
+      512,
+      1024
+     ],
+     "exactUnresampledSource": true,
+     "exactSourceCropNoResampling": true,
+     "KTX2Validated": false,
+     "rawOnly": true,
+     "rawOnlyVerified": true,
+     "rawOnlyReason": "Exact source lossless PNG loaded on demand; fully supported and not a missing/failed encoded source."
+    },
+    "normal": {
+     "raw": "maps/spine-cells/chapter-a1-trial05/selected/normal.png",
+     "ktx": null,
+     "role": "normal",
+     "tier": "selected-cell",
+     "sourceSHA256": "f5728281c5463c6e4e8c3448df10cd86488864a869006d5311d162faad560ff4",
+     "sourceAtlasSHA256": "dd07724ff26f697ff2572f086a05edee226c4035dbc6f9d8f8b8d46d65e82430",
+     "exactDecodedCropPixelSHA256": "5032108e23314221812200b96fa4b222c8a5a78f66a2c14adfb1f37f7cf48c1d",
+     "rawSHA256": "f5728281c5463c6e4e8c3448df10cd86488864a869006d5311d162faad560ff4",
+     "rawBytes": 807427,
+     "ktxSHA256": null,
+     "ktxBytes": 0,
+     "actualDimensions": [
+      512,
+      1024
+     ],
+     "exactUnresampledSource": true,
+     "exactSourceCropNoResampling": true,
+     "KTX2Validated": false,
+     "rawOnly": true,
+     "rawOnlyVerified": true,
+     "rawOnlyReason": "Exact source lossless PNG loaded on demand; fully supported and not a missing/failed encoded source."
+    },
+    "orm": {
+     "raw": "maps/spine-cells/chapter-a1-trial05/selected/orm.png",
+     "ktx": null,
+     "role": "orm",
+     "tier": "selected-cell",
+     "sourceSHA256": "6340aa4358fdc5651e6ace55e1ca2eef5f52d5762e859f48a6175fe51c424c17",
+     "sourceAtlasSHA256": "48bc7297eb4f5ad3c3bff3e398ee386f9d0028a9b94782bf3b3efcb4422f7dba",
+     "exactDecodedCropPixelSHA256": "94e20f7b664af39fc16a25dfb046718086e59a984fa38bf7f40e6321cba0ecae",
+     "rawSHA256": "6340aa4358fdc5651e6ace55e1ca2eef5f52d5762e859f48a6175fe51c424c17",
+     "rawBytes": 785903,
+     "ktxSHA256": null,
+     "ktxBytes": 0,
+     "actualDimensions": [
+      512,
+      1024
+     ],
+     "exactUnresampledSource": true,
+     "exactSourceCropNoResampling": true,
+     "KTX2Validated": false,
+     "rawOnly": true,
+     "rawOnlyVerified": true,
+     "rawOnlyReason": "Exact source lossless PNG loaded on demand; fully supported and not a missing/failed encoded source."
+    }
+   }
+  },
+  "chapter-a1-ex": {
+   "actualSourceAtlasFamily": "dailyV30b",
+   "sourceCropBoxPx": [
+    2560,
+    0,
+    3072,
+    1024
+   ],
+   "textureTransformGLTFTopOrigin": {
+    "repeat": [
+     8.0,
+     2.0
+    ],
+    "offset": [
+     -5.0,
+     0.0
+    ]
+   },
+   "originalFullAtlasUVTransformGLTF": [
+    0.12109375,
+    0.4921875,
+    0.626953125,
+    0.00390625
+   ],
+   "sameSourceTexelsAcrossStaticAndRig": true,
+   "rawOriginalFullSourceSHA256": {
+    "color": "2b9fbc0f160ff3bcaca9d39ee18999afd9d7cbcfdbe49a1424a327285b9d4e35",
+    "normal": "b6798b6c8a4212357fd1840f35003aa1c1a6b61ec790ec8eb68a6e51dbd14578",
+    "orm": "69b99fe5652df45bf98f47ab752eb383b2dad6b2ea5af1b91ac56316a1e349c1"
+   },
+   "actualStaticUVVertexChecks": 48,
+   "movingRigUVSampleChecks": 195,
+   "maps": {
+    "color": {
+     "raw": "maps/spine-cells/chapter-a1-ex/selected/color.png",
+     "ktx": null,
+     "role": "color",
+     "tier": "selected-cell",
+     "sourceSHA256": "290f7526973aac5d25a59744e6f6a02319c029f310f8bf62da35511411b84725",
+     "sourceAtlasSHA256": "2b9fbc0f160ff3bcaca9d39ee18999afd9d7cbcfdbe49a1424a327285b9d4e35",
+     "exactDecodedCropPixelSHA256": "1680642a24555f241d6948e06213b179ef8c1f0fb0afd63b4af6a7fa73b75587",
+     "rawSHA256": "290f7526973aac5d25a59744e6f6a02319c029f310f8bf62da35511411b84725",
+     "rawBytes": 599504,
+     "ktxSHA256": null,
+     "ktxBytes": 0,
+     "actualDimensions": [
+      512,
+      1024
+     ],
+     "exactUnresampledSource": true,
+     "exactSourceCropNoResampling": true,
+     "KTX2Validated": false,
+     "rawOnly": true,
+     "rawOnlyVerified": true,
+     "rawOnlyReason": "Exact source lossless PNG loaded on demand; fully supported and not a missing/failed encoded source."
+    },
+    "normal": {
+     "raw": "maps/spine-cells/chapter-a1-ex/selected/normal.png",
+     "ktx": null,
+     "role": "normal",
+     "tier": "selected-cell",
+     "sourceSHA256": "7c0ebf45b2f3e99ae6847b33f0af50c78057eb870e504f162b7b8535218a01f9",
+     "sourceAtlasSHA256": "b6798b6c8a4212357fd1840f35003aa1c1a6b61ec790ec8eb68a6e51dbd14578",
+     "exactDecodedCropPixelSHA256": "22d596e097ea385aee88a1d351b844eb6be0ecd1fe151b320541a3116c9ae374",
+     "rawSHA256": "7c0ebf45b2f3e99ae6847b33f0af50c78057eb870e504f162b7b8535218a01f9",
+     "rawBytes": 810357,
+     "ktxSHA256": null,
+     "ktxBytes": 0,
+     "actualDimensions": [
+      512,
+      1024
+     ],
+     "exactUnresampledSource": true,
+     "exactSourceCropNoResampling": true,
+     "KTX2Validated": false,
+     "rawOnly": true,
+     "rawOnlyVerified": true,
+     "rawOnlyReason": "Exact source lossless PNG loaded on demand; fully supported and not a missing/failed encoded source."
+    },
+    "orm": {
+     "raw": "maps/spine-cells/chapter-a1-ex/selected/orm.png",
+     "ktx": null,
+     "role": "orm",
+     "tier": "selected-cell",
+     "sourceSHA256": "94303a2a1fa271058120463c74a1677e54079ffdc8df62a7bb1074bd50b60ee2",
+     "sourceAtlasSHA256": "69b99fe5652df45bf98f47ab752eb383b2dad6b2ea5af1b91ac56316a1e349c1",
+     "exactDecodedCropPixelSHA256": "82cc9c947b511ec558292fb0a0be99d29fbdffb678659001e425a808661ebd60",
+     "rawSHA256": "94303a2a1fa271058120463c74a1677e54079ffdc8df62a7bb1074bd50b60ee2",
+     "rawBytes": 809660,
+     "ktxSHA256": null,
+     "ktxBytes": 0,
+     "actualDimensions": [
+      512,
+      1024
+     ],
+     "exactUnresampledSource": true,
+     "exactSourceCropNoResampling": true,
+     "KTX2Validated": false,
+     "rawOnly": true,
+     "rawOnlyVerified": true,
+     "rawOnlyReason": "Exact source lossless PNG loaded on demand; fully supported and not a missing/failed encoded source."
+    }
+   }
+  },
+  "chapter-a2-05": {
+   "actualSourceAtlasFamily": "dailyV30b",
+   "sourceCropBoxPx": [
+    1024,
+    1024,
+    1536,
+    2048
+   ],
+   "textureTransformGLTFTopOrigin": {
+    "repeat": [
+     8.0,
+     2.0
+    ],
+    "offset": [
+     -2.0,
+     -1.0
+    ]
+   },
+   "originalFullAtlasUVTransformGLTF": [
+    0.12109375,
+    0.4921875,
+    0.251953125,
+    0.50390625
+   ],
+   "sameSourceTexelsAcrossStaticAndRig": true,
+   "rawOriginalFullSourceSHA256": {
+    "color": "2b9fbc0f160ff3bcaca9d39ee18999afd9d7cbcfdbe49a1424a327285b9d4e35",
+    "normal": "b6798b6c8a4212357fd1840f35003aa1c1a6b61ec790ec8eb68a6e51dbd14578",
+    "orm": "69b99fe5652df45bf98f47ab752eb383b2dad6b2ea5af1b91ac56316a1e349c1"
+   },
+   "actualStaticUVVertexChecks": 48,
+   "movingRigUVSampleChecks": 195,
+   "maps": {
+    "color": {
+     "raw": "maps/spine-cells/chapter-a2-05/selected/color.png",
+     "ktx": null,
+     "role": "color",
+     "tier": "selected-cell",
+     "sourceSHA256": "8ff918d0b69b1b38d0b46b8427333878255ef9acefa73a90244af22b431ef8da",
+     "sourceAtlasSHA256": "2b9fbc0f160ff3bcaca9d39ee18999afd9d7cbcfdbe49a1424a327285b9d4e35",
+     "exactDecodedCropPixelSHA256": "826144387c60e2e1db2430bb382d3ed940fe2764ea62bdcc3ff4b321c30d3c55",
+     "rawSHA256": "8ff918d0b69b1b38d0b46b8427333878255ef9acefa73a90244af22b431ef8da",
+     "rawBytes": 661874,
+     "ktxSHA256": null,
+     "ktxBytes": 0,
+     "actualDimensions": [
+      512,
+      1024
+     ],
+     "exactUnresampledSource": true,
+     "exactSourceCropNoResampling": true,
+     "KTX2Validated": false,
+     "rawOnly": true,
+     "rawOnlyVerified": true,
+     "rawOnlyReason": "Exact source lossless PNG loaded on demand; fully supported and not a missing/failed encoded source."
+    },
+    "normal": {
+     "raw": "maps/spine-cells/chapter-a2-05/selected/normal.png",
+     "ktx": null,
+     "role": "normal",
+     "tier": "selected-cell",
+     "sourceSHA256": "f89d1d411167297b2ad86a4cc7f7a98a3c59133781c805162b17e38129722911",
+     "sourceAtlasSHA256": "b6798b6c8a4212357fd1840f35003aa1c1a6b61ec790ec8eb68a6e51dbd14578",
+     "exactDecodedCropPixelSHA256": "56ce44b3f94310033366d8273c092a0b695bd0ad8c8813ca08e27bd1f3fe4735",
+     "rawSHA256": "f89d1d411167297b2ad86a4cc7f7a98a3c59133781c805162b17e38129722911",
+     "rawBytes": 807513,
+     "ktxSHA256": null,
+     "ktxBytes": 0,
+     "actualDimensions": [
+      512,
+      1024
+     ],
+     "exactUnresampledSource": true,
+     "exactSourceCropNoResampling": true,
+     "KTX2Validated": false,
+     "rawOnly": true,
+     "rawOnlyVerified": true,
+     "rawOnlyReason": "Exact source lossless PNG loaded on demand; fully supported and not a missing/failed encoded source."
+    },
+    "orm": {
+     "raw": "maps/spine-cells/chapter-a2-05/selected/orm.png",
+     "ktx": null,
+     "role": "orm",
+     "tier": "selected-cell",
+     "sourceSHA256": "e497d6fa1b3f43a501c23ac65190947d940e49b557e8bc47b2babe545d475eb8",
+     "sourceAtlasSHA256": "69b99fe5652df45bf98f47ab752eb383b2dad6b2ea5af1b91ac56316a1e349c1",
+     "exactDecodedCropPixelSHA256": "1d5b39b5f8953434c06129cd8e7c72b048f4024013c8972623ed4870de06f62a",
+     "rawSHA256": "e497d6fa1b3f43a501c23ac65190947d940e49b557e8bc47b2babe545d475eb8",
+     "rawBytes": 828760,
+     "ktxSHA256": null,
+     "ktxBytes": 0,
+     "actualDimensions": [
+      512,
+      1024
+     ],
+     "exactUnresampledSource": true,
+     "exactSourceCropNoResampling": true,
+     "KTX2Validated": false,
+     "rawOnly": true,
+     "rawOnlyVerified": true,
+     "rawOnlyReason": "Exact source lossless PNG loaded on demand; fully supported and not a missing/failed encoded source."
+    }
+   }
+  },
+  "chapter-a2-trial05": {
+   "actualSourceAtlasFamily": "trialB",
+   "sourceCropBoxPx": [
+    1024,
+    1024,
+    1536,
+    2048
+   ],
+   "textureTransformGLTFTopOrigin": {
+    "repeat": [
+     8.0,
+     2.0
+    ],
+    "offset": [
+     -2.0,
+     -1.0
+    ]
+   },
+   "originalFullAtlasUVTransformGLTF": [
+    0.12109375,
+    0.4921875,
+    0.251953125,
+    0.50390625
+   ],
+   "sameSourceTexelsAcrossStaticAndRig": true,
+   "rawOriginalFullSourceSHA256": {
+    "color": "5c98ef1103e8235fd980a5f956d5ac78937dbc8a6b4567e8f3d7d0cd9d32458e",
+    "normal": "dd07724ff26f697ff2572f086a05edee226c4035dbc6f9d8f8b8d46d65e82430",
+    "orm": "48bc7297eb4f5ad3c3bff3e398ee386f9d0028a9b94782bf3b3efcb4422f7dba"
+   },
+   "actualStaticUVVertexChecks": 48,
+   "movingRigUVSampleChecks": 195,
+   "maps": {
+    "color": {
+     "raw": "maps/spine-cells/chapter-a2-trial05/selected/color.png",
+     "ktx": null,
+     "role": "color",
+     "tier": "selected-cell",
+     "sourceSHA256": "b7319776b562f7f57da084b0604140a6ea895a17821810499596ca2a089011d0",
+     "sourceAtlasSHA256": "5c98ef1103e8235fd980a5f956d5ac78937dbc8a6b4567e8f3d7d0cd9d32458e",
+     "exactDecodedCropPixelSHA256": "5564b8840936b5e05e1bae2e7afcd9db469b68337448401db5fd384f9270f0d4",
+     "rawSHA256": "b7319776b562f7f57da084b0604140a6ea895a17821810499596ca2a089011d0",
+     "rawBytes": 666572,
+     "ktxSHA256": null,
+     "ktxBytes": 0,
+     "actualDimensions": [
+      512,
+      1024
+     ],
+     "exactUnresampledSource": true,
+     "exactSourceCropNoResampling": true,
+     "KTX2Validated": false,
+     "rawOnly": true,
+     "rawOnlyVerified": true,
+     "rawOnlyReason": "Exact source lossless PNG loaded on demand; fully supported and not a missing/failed encoded source."
+    },
+    "normal": {
+     "raw": "maps/spine-cells/chapter-a2-trial05/selected/normal.png",
+     "ktx": null,
+     "role": "normal",
+     "tier": "selected-cell",
+     "sourceSHA256": "c3b8285d02589729b78b60d7111599000b5f1ae0202d6a31db9e648f4194bf3c",
+     "sourceAtlasSHA256": "dd07724ff26f697ff2572f086a05edee226c4035dbc6f9d8f8b8d46d65e82430",
+     "exactDecodedCropPixelSHA256": "3f4811b1c7e7a8d7d6bb19dce3459ea9adea88cbb6fd0f5985bc69d90208c397",
+     "rawSHA256": "c3b8285d02589729b78b60d7111599000b5f1ae0202d6a31db9e648f4194bf3c",
+     "rawBytes": 813660,
+     "ktxSHA256": null,
+     "ktxBytes": 0,
+     "actualDimensions": [
+      512,
+      1024
+     ],
+     "exactUnresampledSource": true,
+     "exactSourceCropNoResampling": true,
+     "KTX2Validated": false,
+     "rawOnly": true,
+     "rawOnlyVerified": true,
+     "rawOnlyReason": "Exact source lossless PNG loaded on demand; fully supported and not a missing/failed encoded source."
+    },
+    "orm": {
+     "raw": "maps/spine-cells/chapter-a2-trial05/selected/orm.png",
+     "ktx": null,
+     "role": "orm",
+     "tier": "selected-cell",
+     "sourceSHA256": "02d10d0df5b102e3e8eb7930328edcbbf9429886571288e4a513d095d70629aa",
+     "sourceAtlasSHA256": "48bc7297eb4f5ad3c3bff3e398ee386f9d0028a9b94782bf3b3efcb4422f7dba",
+     "exactDecodedCropPixelSHA256": "cf2d9b598c586097ac21bad732d1124ef57283073cd72e6995bdd66ad2c5f713",
+     "rawSHA256": "02d10d0df5b102e3e8eb7930328edcbbf9429886571288e4a513d095d70629aa",
+     "rawBytes": 833450,
+     "ktxSHA256": null,
+     "ktxBytes": 0,
+     "actualDimensions": [
+      512,
+      1024
+     ],
+     "exactUnresampledSource": true,
+     "exactSourceCropNoResampling": true,
+     "KTX2Validated": false,
+     "rawOnly": true,
+     "rawOnlyVerified": true,
+     "rawOnlyReason": "Exact source lossless PNG loaded on demand; fully supported and not a missing/failed encoded source."
+    }
+   }
+  },
+  "chapter-a2-trial06": {
+   "actualSourceAtlasFamily": "trialB",
+   "sourceCropBoxPx": [
+    1536,
+    1024,
+    2048,
+    2048
+   ],
+   "textureTransformGLTFTopOrigin": {
+    "repeat": [
+     8.0,
+     2.0
+    ],
+    "offset": [
+     -3.0,
+     -1.0
+    ]
+   },
+   "originalFullAtlasUVTransformGLTF": [
+    0.12109375,
+    0.4921875,
+    0.376953125,
+    0.50390625
+   ],
+   "sameSourceTexelsAcrossStaticAndRig": true,
+   "rawOriginalFullSourceSHA256": {
+    "color": "5c98ef1103e8235fd980a5f956d5ac78937dbc8a6b4567e8f3d7d0cd9d32458e",
+    "normal": "dd07724ff26f697ff2572f086a05edee226c4035dbc6f9d8f8b8d46d65e82430",
+    "orm": "48bc7297eb4f5ad3c3bff3e398ee386f9d0028a9b94782bf3b3efcb4422f7dba"
+   },
+   "actualStaticUVVertexChecks": 48,
+   "movingRigUVSampleChecks": 195,
+   "maps": {
+    "color": {
+     "raw": "maps/spine-cells/chapter-a2-trial06/selected/color.png",
+     "ktx": "maps/spine-cells/chapter-a2-trial06/selected/color.ktx2",
+     "role": "color",
+     "tier": "selected-cell",
+     "sourceSHA256": "7835fb61eb413e09c035387e8042db0ee3be0d250bd5ddc08d688a920caec260",
+     "sourceAtlasSHA256": "5c98ef1103e8235fd980a5f956d5ac78937dbc8a6b4567e8f3d7d0cd9d32458e",
+     "exactDecodedCropPixelSHA256": "36c616169f57985fbab527c16d0b5ea9ca391d3c2a41df93dc0b3cc57cf08505",
+     "rawSHA256": "7835fb61eb413e09c035387e8042db0ee3be0d250bd5ddc08d688a920caec260",
+     "rawBytes": 533986,
+     "ktxSHA256": "5a6f31ef12caafa3855167e9ccf977c03551e13b280a879ae5b2e98a1ed9b307",
+     "ktxBytes": 483256,
+     "actualDimensions": [
+      512,
+      1024
+     ],
+     "exactUnresampledSource": true,
+     "exactSourceCropNoResampling": true,
+     "KTX2Validated": true,
+     "actualMipCount": 11,
+     "actualTransferFunction": "srgb",
+     "quality": 2,
+     "seconds": 10.6185781955719,
+     "codecComparison": "Level 0:\n    SSIM R: +0.999190, G: +0.998895, B: +0.998621\n    PSNR: 52.743988\nLevel 1:\n    SSIM R: +0.996853, G: +0.995452, B: +0.995544\n    PSNR: 51.288574\nLevel 2:\n    SSIM R: +0.996708, G: +0.996139, B: +0.992303\n    PSNR: 50.924973\nLevel 3:\n    SSIM R: +0.996940, G: +0.996233, B: +0.989464\n    PSNR: 50.973667\nLevel 4:\n    SSIM R: +0.996390, G: +0.995818, B: +0.988219\n    PSNR: 51.069595\nLevel 5:\n    SSIM R: +0.996857, G: +0.995953, B: +0.993409\n    PSNR: 50.437840\nLevel 6:\n    SSIM R: +0.995418, G: +0.994657, B: +0.993588\n    PSNR: 49.565025\nLevel 7:\n    SSIM R: +0.996902, G: +0.997277, B: +0.996121\n    PSNR: 53.639877\nLevel 8:\n    SSIM R: +1.000000, G: +0.996152, B: +0.997316\n    PSNR: 54.151405\nLevel 9:\n    SSIM R: +1.000000, G: +1.000000, B: +1.000000\n    PSNR: 100.000000\nLevel 10:\n    SSIM R: +1.000000, G: +1.000000, B: +1.000000\n    PSNR: 100.000000\n\nOverall:\n    SSIM Avg R: +0.997751, G: +0.996961, B: +0.994962\n    PSNR Max: 100.000000\n",
+     "rawOnly": false,
+     "rawOnlyVerified": false
+    },
+    "normal": {
+     "raw": "maps/spine-cells/chapter-a2-trial06/selected/normal.png",
+     "ktx": "maps/spine-cells/chapter-a2-trial06/selected/normal.ktx2",
+     "role": "normal",
+     "tier": "selected-cell",
+     "sourceSHA256": "a2365f62efd798d4961e9a1ee9a304037194dcccb0197d14c8ae0dca60d691d8",
+     "sourceAtlasSHA256": "dd07724ff26f697ff2572f086a05edee226c4035dbc6f9d8f8b8d46d65e82430",
+     "exactDecodedCropPixelSHA256": "7234ccfb71e60230a46b685970b47284f29514ff77d1f1b693a4dd7de4be79d3",
+     "rawSHA256": "a2365f62efd798d4961e9a1ee9a304037194dcccb0197d14c8ae0dca60d691d8",
+     "rawBytes": 792170,
+     "ktxSHA256": "96385244230ede07015f2ffb5f536d2f9213499aeb7e86a622d1dc7f76b3daab",
+     "ktxBytes": 589325,
+     "actualDimensions": [
+      512,
+      1024
+     ],
+     "exactUnresampledSource": true,
+     "exactSourceCropNoResampling": true,
+     "KTX2Validated": true,
+     "actualMipCount": 11,
+     "actualTransferFunction": "linear",
+     "quality": 2,
+     "seconds": 9.926206827163696,
+     "codecComparison": "Level 0:\n    SSIM R: +0.989570, G: +0.979355, B: +0.976276\n    PSNR: 46.430550\nLevel 1:\n    SSIM R: +0.984231, G: +0.969480, B: +0.985866\n    PSNR: 44.854797\nLevel 2:\n    SSIM R: +0.984334, G: +0.959807, B: +0.991505\n    PSNR: 44.266201\nLevel 3:\n    SSIM R: +0.986682, G: +0.956410, B: +0.992479\n    PSNR: 44.845257\nLevel 4:\n    SSIM R: +0.994667, G: +0.971377, B: +0.994668\n    PSNR: 47.318893\nLevel 5:\n    SSIM R: +0.997826, G: +0.992467, B: +0.995852\n    PSNR: 52.323158\nLevel 6:\n    SSIM R: +0.996989, G: +0.995012, B: +0.998124\n    PSNR: 53.292259\nLevel 7:\n    SSIM R: +0.995422, G: +0.995545, B: +0.998538\n    PSNR: 56.192604\nLevel 8:\n    SSIM R: +0.998165, G: +1.000000, B: +0.999592\n    PSNR: 100.000000\nLevel 9:\n    SSIM R: +1.000000, G: +1.000000, B: +1.000000\n    PSNR: 100.000000\nLevel 10:\n    SSIM R: +1.000000, G: +1.000000, B: +1.000000\n    PSNR: 100.000000\n\nOverall:\n    SSIM Avg R: +0.993444, G: +0.983587, B: +0.993900\n    PSNR Max: 100.000000\n",
+     "rawOnly": false,
+     "rawOnlyVerified": false
+    },
+    "orm": {
+     "raw": "maps/spine-cells/chapter-a2-trial06/selected/orm.png",
+     "ktx": "maps/spine-cells/chapter-a2-trial06/selected/orm.ktx2",
+     "role": "orm",
+     "tier": "selected-cell",
+     "sourceSHA256": "3a417e4ac7652280ba805ce1a61ed6260ef910fa7f9080eb4a2a669518da027e",
+     "sourceAtlasSHA256": "48bc7297eb4f5ad3c3bff3e398ee386f9d0028a9b94782bf3b3efcb4422f7dba",
+     "exactDecodedCropPixelSHA256": "1c545da7b8fde1f5b42cb4ab81f8bd7d35b6e1ed7367c8f9484fb4fc0e8e2109",
+     "rawSHA256": "3a417e4ac7652280ba805ce1a61ed6260ef910fa7f9080eb4a2a669518da027e",
+     "rawBytes": 795244,
+     "ktxSHA256": "05718c42310ceff8d8611176345f479c58a46dd805143228881e1f344f4dbd6a",
+     "ktxBytes": 542857,
+     "actualDimensions": [
+      512,
+      1024
+     ],
+     "exactUnresampledSource": true,
+     "exactSourceCropNoResampling": true,
+     "KTX2Validated": true,
+     "actualMipCount": 11,
+     "actualTransferFunction": "linear",
+     "quality": 2,
+     "seconds": 12.062444925308228,
+     "codecComparison": "Level 0:\n    SSIM R: +0.975551, G: +0.995842, B: +0.962415\n    PSNR: 48.476032\nLevel 1:\n    SSIM R: +0.987161, G: +0.996905, B: +0.970650\n    PSNR: 49.545109\nLevel 2:\n    SSIM R: +0.994996, G: +0.994395, B: +0.983433\n    PSNR: 48.878731\nLevel 3:\n    SSIM R: +0.996387, G: +0.992889, B: +0.984645\n    PSNR: 48.661324\nLevel 4:\n    SSIM R: +0.997761, G: +0.988396, B: +0.985482\n    PSNR: 48.442875\nLevel 5:\n    SSIM R: +0.999528, G: +0.986602, B: +0.987844\n    PSNR: 49.947205\nLevel 6:\n    SSIM R: +1.000000, G: +0.978875, B: +0.991267\n    PSNR: 48.303852\nLevel 7:\n    SSIM R: +1.000000, G: +0.973912, B: +0.987987\n    PSNR: 47.997162\nLevel 8:\n    SSIM R: +1.000000, G: +0.998561, B: +0.983286\n    PSNR: 52.390491\nLevel 9:\n    SSIM R: +1.000000, G: +1.000000, B: +1.000000\n    PSNR: 100.000000\nLevel 10:\n    SSIM R: +1.000000, G: +1.000000, B: +1.000000\n    PSNR: 100.000000\n\nOverall:\n    SSIM Avg R: +0.995580, G: +0.991489, B: +0.985183\n    PSNR Max: 100.000000\n",
+     "rawOnly": false,
+     "rawOnlyVerified": false
+    }
+   }
+  },
+  "chapter-a2-ex": {
+   "actualSourceAtlasFamily": "dailyV30b",
+   "sourceCropBoxPx": [
+    2048,
+    1024,
+    2560,
+    2048
+   ],
+   "textureTransformGLTFTopOrigin": {
+    "repeat": [
+     8.0,
+     2.0
+    ],
+    "offset": [
+     -4.0,
+     -1.0
+    ]
+   },
+   "originalFullAtlasUVTransformGLTF": [
+    0.12109375,
+    0.4921875,
+    0.501953125,
+    0.50390625
+   ],
+   "sameSourceTexelsAcrossStaticAndRig": true,
+   "rawOriginalFullSourceSHA256": {
+    "color": "2b9fbc0f160ff3bcaca9d39ee18999afd9d7cbcfdbe49a1424a327285b9d4e35",
+    "normal": "b6798b6c8a4212357fd1840f35003aa1c1a6b61ec790ec8eb68a6e51dbd14578",
+    "orm": "69b99fe5652df45bf98f47ab752eb383b2dad6b2ea5af1b91ac56316a1e349c1"
+   },
+   "actualStaticUVVertexChecks": 48,
+   "movingRigUVSampleChecks": 195,
+   "maps": {
+    "color": {
+     "raw": "maps/spine-cells/chapter-a2-ex/selected/color.png",
+     "ktx": null,
+     "role": "color",
+     "tier": "selected-cell",
+     "sourceSHA256": "67529b1d5ece5a8bafbfe5ce83c57c2107dd553dd82de15a575adff43689f666",
+     "sourceAtlasSHA256": "2b9fbc0f160ff3bcaca9d39ee18999afd9d7cbcfdbe49a1424a327285b9d4e35",
+     "exactDecodedCropPixelSHA256": "0cedc95b39e2322968c585aab27e2fdbf06272b784e101c82a631d5746a9be19",
+     "rawSHA256": "67529b1d5ece5a8bafbfe5ce83c57c2107dd553dd82de15a575adff43689f666",
+     "rawBytes": 625718,
+     "ktxSHA256": null,
+     "ktxBytes": 0,
+     "actualDimensions": [
+      512,
+      1024
+     ],
+     "exactUnresampledSource": true,
+     "exactSourceCropNoResampling": true,
+     "KTX2Validated": false,
+     "rawOnly": true,
+     "rawOnlyVerified": true,
+     "rawOnlyReason": "Exact source lossless PNG loaded on demand; fully supported and not a missing/failed encoded source."
+    },
+    "normal": {
+     "raw": "maps/spine-cells/chapter-a2-ex/selected/normal.png",
+     "ktx": null,
+     "role": "normal",
+     "tier": "selected-cell",
+     "sourceSHA256": "57c3a9a9d4915dda893c911a6756d1c87ca249613669f80374313f3cd1d18346",
+     "sourceAtlasSHA256": "b6798b6c8a4212357fd1840f35003aa1c1a6b61ec790ec8eb68a6e51dbd14578",
+     "exactDecodedCropPixelSHA256": "54f174bf1f542071cf94c41c0f048f2d9adb0c85193064f777c1c92c8a03f38c",
+     "rawSHA256": "57c3a9a9d4915dda893c911a6756d1c87ca249613669f80374313f3cd1d18346",
+     "rawBytes": 821162,
+     "ktxSHA256": null,
+     "ktxBytes": 0,
+     "actualDimensions": [
+      512,
+      1024
+     ],
+     "exactUnresampledSource": true,
+     "exactSourceCropNoResampling": true,
+     "KTX2Validated": false,
+     "rawOnly": true,
+     "rawOnlyVerified": true,
+     "rawOnlyReason": "Exact source lossless PNG loaded on demand; fully supported and not a missing/failed encoded source."
+    },
+    "orm": {
+     "raw": "maps/spine-cells/chapter-a2-ex/selected/orm.png",
+     "ktx": null,
+     "role": "orm",
+     "tier": "selected-cell",
+     "sourceSHA256": "d146fac08a1bbbf937aebdf8d030652ba11960f98063efe8d5991b344f8b5122",
+     "sourceAtlasSHA256": "69b99fe5652df45bf98f47ab752eb383b2dad6b2ea5af1b91ac56316a1e349c1",
+     "exactDecodedCropPixelSHA256": "765d5fa9c477c3325f0909606d68ccbe9da7750f4a853aaeb3150927eb34bf4d",
+     "rawSHA256": "d146fac08a1bbbf937aebdf8d030652ba11960f98063efe8d5991b344f8b5122",
+     "rawBytes": 794349,
+     "ktxSHA256": null,
+     "ktxBytes": 0,
+     "actualDimensions": [
+      512,
+      1024
+     ],
+     "exactUnresampledSource": true,
+     "exactSourceCropNoResampling": true,
+     "KTX2Validated": false,
+     "rawOnly": true,
+     "rawOnlyVerified": true,
+     "rawOnlyReason": "Exact source lossless PNG loaded on demand; fully supported and not a missing/failed encoded source."
+    }
+   }
+  }
+ },
+ "sourceCellPixelCrop": true,
+ "sourceFullFamilyHighRetainedPrivateNotShipped": true,
+ "diagnosticIncompleteEncodes": false,
+ "verifiedKTXSelectedMapCount": 12,
+ "encodingAudit": {
+  "overviewValidatedKTXMaps": 12,
+  "selectedValidatedKTXMaps": 12,
+  "totalValidatedKTXMaps": 24,
+  "selectedMapTotal": 132,
+  "allActualEncodedMapsVerified": true,
+  "sourcePixelCropExact": true,
+  "actualInitialTransferBytesKTX2": 7486492,
+  "selectedSpineTransferBytesKTX2": {
+   "chapter-a1-trial01": 1636667,
+   "chapter-a1-02": 0,
+   "chapter-a1-trial02": 0,
+   "chapter-a2-01": 0,
+   "chapter-a2-trial01": 0,
+   "chapter-a2-02": 0,
+   "chapter-a2-trial02": 0,
+   "chapter-a1-03": 0,
+   "chapter-a1-trial03": 0,
+   "chapter-a1-04": 0,
+   "chapter-a1-trial04": 0,
+   "chapter-a2-03": 0,
+   "chapter-a2-trial03": 0,
+   "chapter-a2-04": 0,
+   "chapter-a2-trial04": 0,
+   "chapter-a1-05": 0,
+   "chapter-a1-trial05": 0,
+   "chapter-a1-ex": 0,
+   "chapter-a2-05": 0,
+   "chapter-a2-trial05": 0,
+   "chapter-a2-trial06": 1615438,
+   "chapter-a2-ex": 0
+  },
+  "selectedCoverTransferBytesKTX2": {
+   "chapter-a1-trial01": 3347625,
+   "chapter-a1-02": 0,
+   "chapter-a1-trial02": 0,
+   "chapter-a2-01": 0,
+   "chapter-a2-trial01": 0,
+   "chapter-a2-02": 0,
+   "chapter-a2-trial02": 0,
+   "chapter-a1-03": 0,
+   "chapter-a1-trial03": 0,
+   "chapter-a1-04": 0,
+   "chapter-a1-trial04": 0,
+   "chapter-a2-03": 0,
+   "chapter-a2-trial03": 0,
+   "chapter-a2-04": 0,
+   "chapter-a2-trial04": 0,
+   "chapter-a1-05": 0,
+   "chapter-a1-trial05": 0,
+   "chapter-a1-ex": 0,
+   "chapter-a2-05": 0,
+   "chapter-a2-trial05": 0,
+   "chapter-a2-trial06": 3308825,
+   "chapter-a2-ex": 0
+  },
+  "actualRuntimeFilesBytes": 189207299,
+  "allRawDemandMapsSourceSHA256Verified": true,
+  "allSelectedSourcesComplete": true,
+  "selectedIntentionalExactRawMaps": 120,
+  "selectedSpineActualDemandTransferBytes": {
+   "chapter-a1-trial01": 1636667,
+   "chapter-a1-02": 2226940,
+   "chapter-a1-trial02": 2210947,
+   "chapter-a2-01": 2208526,
+   "chapter-a2-trial01": 2204650,
+   "chapter-a2-02": 2261868,
+   "chapter-a2-trial02": 2251620,
+   "chapter-a1-03": 2100741,
+   "chapter-a1-trial03": 2103371,
+   "chapter-a1-04": 2188484,
+   "chapter-a1-trial04": 2202239,
+   "chapter-a2-03": 2312147,
+   "chapter-a2-trial03": 2321271,
+   "chapter-a2-04": 2091640,
+   "chapter-a2-trial04": 2084989,
+   "chapter-a1-05": 2228521,
+   "chapter-a1-trial05": 2232107,
+   "chapter-a1-ex": 2219521,
+   "chapter-a2-05": 2298147,
+   "chapter-a2-trial05": 2313682,
+   "chapter-a2-trial06": 1615438,
+   "chapter-a2-ex": 2241229
+  },
+  "selectedCoverActualDemandTransferBytes": {
+   "chapter-a1-trial01": 3347625,
+   "chapter-a1-02": 4980146,
+   "chapter-a1-trial02": 4955732,
+   "chapter-a2-01": 5117754,
+   "chapter-a2-trial01": 5090953,
+   "chapter-a2-02": 5013570,
+   "chapter-a2-trial02": 4975932,
+   "chapter-a1-03": 4877805,
+   "chapter-a1-trial03": 4852057,
+   "chapter-a1-04": 4988983,
+   "chapter-a1-trial04": 4951359,
+   "chapter-a2-03": 5134704,
+   "chapter-a2-trial03": 5116925,
+   "chapter-a2-04": 4816024,
+   "chapter-a2-trial04": 4783391,
+   "chapter-a1-05": 5120127,
+   "chapter-a1-trial05": 5102108,
+   "chapter-a1-ex": 5046935,
+   "chapter-a2-05": 5158009,
+   "chapter-a2-trial05": 5136318,
+   "chapter-a2-trial06": 3308825,
+   "chapter-a2-ex": 5087589
+  }
+ },
+ "exactRawDemandMode": true,
+ "productionCodecMode": "Validated initial KTX2 overviews and actual representative selected KTX2. Other selected cell/cover triplets use intentional exact source PNG on-demand, with fixed physical pixel crops and explicit memory metrics; no whole family high assets.",
+ "intentionalExactRawSelectedMapCount": 120
+}

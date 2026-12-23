@@ -1,0 +1,3238 @@
+{
+ "sourceRigSHA256": "4dabd60f1a143391db2825e3b6e3f6b4cb46861a983fb82ffef3d9554a3d5173",
+ "scope": "22 exact individually cropped moving cover PBR tiles, only old accepted title/foil physical XY resampled for new actual fitted Z/Y ratios. Existing source wording, genuine donor grain, original design/ornaments, approved hero and all geometry/route/UV1 untouched. All selected cover maps are on-demand.",
+ "sourceActualUVWorldDerivativeMeters": [
+  0.195499999,
+  0.309999993
+ ],
+ "sourceOriginalDailyCoverSHA256": {
+  "color": "110569e28022f29176febeaa15a7bec4ecbcb154496e17ec8aab0b829403b6fe",
+  "normal": "51b0780227605488a98a0408285013f3bdac38beeae5b952ed5a8244478685e7",
+  "orm": "bb2e5df143e014db6194af2db42291dd790db1440ee1a10e87cf1c70f1d6c484"
+ },
+ "routes": {
+  "chapter-a1-trial01": {
+   "node": "chapter-a1-trial01",
+   "sourceDonorMaterial": "V16 • special collection | Chapter cover • 06",
+   "newMaterialName": "Placed cover physical • chapter-a1-trial01",
+   "sourceCoverMaterialName": "Trial Cover physical • chapter-a1-trial01",
+   "sourceCropBox": null,
+   "sourceTrialTitleTilePreserved": true,
+   "newUVTransformGLTF": [
+    0.9765625,
+    0.9765625,
+    0.01171875,
+    0.01171875
+   ],
+   "actualScaleBefore": [
+    1.9400704604985692,
+    1.109133711212075,
+    1.1222291341433748
+   ],
+   "actualScaleAfter": [
+    1.6003367537600484,
+    1.35146026689205,
+    1.4451785647928317
+   ],
+   "sourceUniformPhysicalTitleScale": 1.0,
+   "sourceMmPerPixel": [
+    0.21939579460280065,
+    0.3438314427118072
+   ],
+   "fittedMmPerPixel": [
+    0.28253240797182005,
+    0.4189526732763136
+   ],
+   "fields": {
+    "act": {
+     "originalPhysicalSizeMm": [
+      36.85849349327051,
+      11.690269052201446
+     ],
+     "targetPhysicalSizeMm": [
+      36.85849349327051,
+      11.690269052201446
+     ],
+     "actualNewPhysicalSizeMm": [
+      36.72921303633661,
+      11.73067485173678
+     ],
+     "actualPhysicalAspect": 3.131040072336391,
+     "actualUVResampleXY": [
+      0.776533199068205,
+      0.8206928005088504
+     ],
+     "oldFoilDesignPreserved": true
+    },
+    "title": {
+     "originalPhysicalSizeMm": [
+      65.16055099703179,
+      37.47762725558699
+     ],
+     "targetPhysicalSizeMm": [
+      65.16055099703179,
+      37.47762725558699
+     ],
+     "actualNewPhysicalSizeMm": [
+      65.26498624149043,
+      38.12469326814453
+     ],
+     "actualPhysicalAspect": 1.7118822644016718,
+     "actualUVResampleXY": [
+      0.776533199068205,
+      0.8206928005088504
+     ],
+     "oldFoilDesignPreserved": true
+    },
+    "emblem": {
+     "originalPhysicalSizeMm": [
+      17.11287197901845,
+      17.19157213559036
+     ],
+     "targetPhysicalSizeMm": [
+      17.1521769194006,
+      17.1521769194006
+     ],
+     "actualNewPhysicalSizeMm": [
+      17.234476886281023,
+      16.758106931052545
+     ],
+     "actualPhysicalAspect": 1.0284262391443375,
+     "actualUVResampleXY": [
+      0.7783167448769714,
+      0.818812148172553
+     ],
+     "oldFoilDesignPreserved": true
+    },
+    "imprint": {
+     "originalPhysicalSizeMm": [
+      96.97294121443788,
+      24.068200989826504
+     ],
+     "targetPhysicalSizeMm": [
+      96.97294121443788,
+      24.068200989826504
+     ],
+     "actualNewPhysicalSizeMm": [
+      96.90861593433428,
+      26.394018416407757
+     ],
+     "actualPhysicalAspect": 3.6716128027739554,
+     "actualUVResampleXY": [
+      0.776533199068205,
+      0.8206928005088504
+     ],
+     "oldFoilDesignPreserved": true
+    }
+   },
+   "textures": {
+    "color": {
+     "path": "Placed-Moving-Covers/chapter-a1-trial01-color.png",
+     "sha256": "1276be7e85d2a183084b36b7fd6fb94c0145021571734cb528b7e47cedce61ed",
+     "bytes": 1403232,
+     "dimensions": [
+      1024,
+      1024
+     ]
+    },
+    "normal": {
+     "path": "Placed-Moving-Covers/chapter-a1-trial01-normal.png",
+     "sha256": "0192bf7a90cdb4a328fcd672d1dbd2c68a94e59b5937cefdcb6d038481ce6c40",
+     "bytes": 1882004,
+     "dimensions": [
+      1024,
+      1024
+     ]
+    },
+    "orm": {
+     "path": "Placed-Moving-Covers/chapter-a1-trial01-orm.png",
+     "sha256": "bc0a1124c896a6fcbb23eca0e26a5120d0cc2df7cb533b8b54f2e850f3fb81db",
+     "bytes": 1808010,
+     "dimensions": [
+      1024,
+      1024
+     ]
+    }
+   }
+  },
+  "chapter-a1-02": {
+   "node": "chapter-a1-02",
+   "sourceDonorMaterial": "V16 • special collection | Chapter cover • 01",
+   "newMaterialName": "Placed cover physical • chapter-a1-02",
+   "sourceCoverMaterialName": "V16 • special collection | Chapter cover • 01",
+   "sourceCropBox": [
+    1024,
+    0,
+    2048,
+    1024
+   ],
+   "sourceTrialTitleTilePreserved": false,
+   "newUVTransformGLTF": [
+    0.9765625,
+    0.9765625,
+    0.01171875,
+    0.01171875
+   ],
+   "actualScaleBefore": [
+    1.954545497894287,
+    1.3935483694076538,
+    1.3935483694076538
+   ],
+   "actualScaleAfter": [
+    1.5258460725572909,
+    1.4254140485971865,
+    1.266496406220429
+   ],
+   "sourceUniformPhysicalTitleScale": 0.9088284511852072,
+   "sourceMmPerPixel": [
+    0.27243870482564797,
+    0.43199998476153406
+   ],
+   "fittedMmPerPixel": [
+    0.24760004614959746,
+    0.4418783450872294
+   ],
+   "fields": {
+    "act": {
+     "originalPhysicalSizeMm": [
+      51.218476507221816,
+      18.14399935998443
+     ],
+     "targetPhysicalSizeMm": [
+      46.548808676124324,
+      16.48978283664004
+     ],
+     "actualNewPhysicalSizeMm": [
+      46.548808676124324,
+      16.791377113314716
+     ],
+     "actualPhysicalAspect": 2.77218529260554,
+     "actualUVResampleXY": [
+      1.0,
+      0.8885112416752484
+     ],
+     "oldFoilDesignPreserved": true
+    },
+    "title": {
+     "originalPhysicalSizeMm": [
+      102.98183042409494,
+      57.88799795804557
+     ],
+     "targetPhysicalSizeMm": [
+      93.59281744454785,
+      52.610259526422986
+     ],
+     "actualNewPhysicalSizeMm": [
+      93.59281744454785,
+      53.02540141046753
+     ],
+     "actualPhysicalAspect": 1.7650562740685272,
+     "actualUVResampleXY": [
+      1.0,
+      0.8885112416752484
+     ],
+     "oldFoilDesignPreserved": true
+    },
+    "emblem": {
+     "originalPhysicalSizeMm": [
+      20.432902861923598,
+      20.735999268553634
+     ],
+     "targetPhysicalSizeMm": [
+      18.70722776594784,
+      18.70722776594784
+     ],
+     "actualNewPhysicalSizeMm": [
+      18.81760350736941,
+      18.558890493663636
+     ],
+     "actualPhysicalAspect": 1.0139401120877405,
+     "actualUVResampleXY": [
+      1.0073895680749119,
+      0.8819936892667692
+     ],
+     "oldFoilDesignPreserved": true
+    },
+    "imprint": {
+     "originalPhysicalSizeMm": [
+      120.4179075329364,
+      30.239998933307383
+     ],
+     "targetPhysicalSizeMm": [
+      109.43922039812207,
+      27.482971394400067
+     ],
+     "actualNewPhysicalSizeMm": [
+      109.43922039812207,
+      29.16397077575714
+     ],
+     "actualPhysicalAspect": 3.7525486923438627,
+     "actualUVResampleXY": [
+      1.0,
+      0.8885112416752484
+     ],
+     "oldFoilDesignPreserved": true
+    }
+   },
+   "textures": {
+    "color": {
+     "path": "Placed-Moving-Covers/chapter-a1-02-color.png",
+     "sha256": "6c7b4592c5aba41a14bbbf295f1c692c77f6ccf188d077b7f1ba3a5c6c7a4aa8",
+     "bytes": 1274083,
+     "dimensions": [
+      1024,
+      1024
+     ]
+    },
+    "normal": {
+     "path": "Placed-Moving-Covers/chapter-a1-02-normal.png",
+     "sha256": "80f3186a077ed333f0a3d001576ebfd233dd3df02f06dbf858be01913b4bc27c",
+     "bytes": 1889329,
+     "dimensions": [
+      1024,
+      1024
+     ]
+    },
+    "orm": {
+     "path": "Placed-Moving-Covers/chapter-a1-02-orm.png",
+     "sha256": "6cc5e9e481c9687288cd81efc504452d353ae3381be36cb12e4ec7f996dc1f40",
+     "bytes": 1816734,
+     "dimensions": [
+      1024,
+      1024
+     ]
+    }
+   }
+  },
+  "chapter-a1-trial02": {
+   "node": "chapter-a1-trial02",
+   "sourceDonorMaterial": "V16 • special collection | Chapter cover • 01",
+   "newMaterialName": "Placed cover physical • chapter-a1-trial02",
+   "sourceCoverMaterialName": "Trial Cover physical • chapter-a1-trial02",
+   "sourceCropBox": null,
+   "sourceTrialTitleTilePreserved": true,
+   "newUVTransformGLTF": [
+    0.9765625,
+    0.9765625,
+    0.01171875,
+    0.01171875
+   ],
+   "actualScaleBefore": [
+    1.6610122483479683,
+    1.0006312814149865,
+    1.3718783213248138
+   ],
+   "actualScaleAfter": [
+    1.1430102144903502,
+    1.2177572408214814,
+    1.3567806682733103
+   ],
+   "sourceUniformPhysicalTitleScale": 0.9889949036902022,
+   "sourceMmPerPixel": [
+    0.2682022104471228,
+    0.31019569023422683
+   ],
+   "fittedMmPerPixel": [
+    0.2652506192906515,
+    0.3775047361303585
+   ],
+   "fields": {
+    "act": {
+     "originalPhysicalSizeMm": [
+      36.743702831255824,
+      11.787436228900619
+     ],
+     "targetPhysicalSizeMm": [
+      36.33933484281926,
+      11.657714357955967
+     ],
+     "actualNewPhysicalSizeMm": [
+      36.339334842819255,
+      12.080151556171472
+     ],
+     "actualPhysicalAspect": 3.0081853421991482,
+     "actualUVResampleXY": [
+      1.0,
+      0.8126572395700439
+     ],
+     "oldFoilDesignPreserved": true
+    },
+    "title": {
+     "originalPhysicalSizeMm": [
+      65.17313713865083,
+      35.052112996467635
+     ],
+     "targetPhysicalSizeMm": [
+      64.45590048762831,
+      34.66636111707959
+     ],
+     "actualNewPhysicalSizeMm": [
+      64.45590048762833,
+      35.107940460123345
+     ],
+     "actualPhysicalAspect": 1.8359351087780065,
+     "actualUVResampleXY": [
+      1.0,
+      0.8126572395700439
+     ],
+     "oldFoilDesignPreserved": true
+    },
+    "emblem": {
+     "originalPhysicalSizeMm": [
+      20.11516578353421,
+      14.889393131242887
+     ],
+     "targetPhysicalSizeMm": [
+      17.11568796429388,
+      17.11568796429388
+     ],
+     "actualNewPhysicalSizeMm": [
+      17.24129025389235,
+      16.987713125866133
+     ],
+     "actualPhysicalAspect": 1.0149270903121215,
+     "actualUVResampleXY": [
+      0.8603530256311629,
+      0.9445625404453842
+     ],
+     "oldFoilDesignPreserved": true
+    },
+    "imprint": {
+     "originalPhysicalSizeMm": [
+      118.54537701762827,
+      21.713698316395877
+     ],
+     "targetPhysicalSizeMm": [
+      117.24077372646798,
+      21.474736975182047
+     ],
+     "actualNewPhysicalSizeMm": [
+      117.24077372646798,
+      23.405293640082228
+     ],
+     "actualPhysicalAspect": 5.009156284443697,
+     "actualUVResampleXY": [
+      1.0,
+      0.8126572395700439
+     ],
+     "oldFoilDesignPreserved": true
+    }
+   },
+   "textures": {
+    "color": {
+     "path": "Placed-Moving-Covers/chapter-a1-trial02-color.png",
+     "sha256": "590d247aa7a8e4e4ed6f706d801f6959e553799500d0cb87193ddfbdd48733db",
+     "bytes": 1254075,
+     "dimensions": [
+      1024,
+      1024
+     ]
+    },
+    "normal": {
+     "path": "Placed-Moving-Covers/chapter-a1-trial02-normal.png",
+     "sha256": "73910391a9053e74efd740f690ea81bc10490deb9d1b5c188a6175b483d0c7e5",
+     "bytes": 1890638,
+     "dimensions": [
+      1024,
+      1024
+     ]
+    },
+    "orm": {
+     "path": "Placed-Moving-Covers/chapter-a1-trial02-orm.png",
+     "sha256": "88cf57d7162e5b737859010641e1f927fe4ed6a312db310df419682a6f342343",
+     "bytes": 1811019,
+     "dimensions": [
+      1024,
+      1024
+     ]
+    }
+   }
+  },
+  "chapter-a2-01": {
+   "node": "chapter-a2-01",
+   "sourceDonorMaterial": "V16 • special collection | Chapter cover • 06",
+   "newMaterialName": "Placed cover physical • chapter-a2-01",
+   "sourceCoverMaterialName": "V16 • special collection | Chapter cover • 06",
+   "sourceCropBox": [
+    2048,
+    1024,
+    3072,
+    2048
+   ],
+   "sourceTrialTitleTilePreserved": false,
+   "newUVTransformGLTF": [
+    0.9765625,
+    0.9765625,
+    0.01171875,
+    0.01171875
+   ],
+   "actualScaleBefore": [
+    1.5227272510528564,
+    1.3354839086532593,
+    1.3354839086532593
+   ],
+   "actualScaleAfter": [
+    1.5297155567472103,
+    1.341682771015191,
+    1.2690589228028526
+   ],
+   "sourceUniformPhysicalTitleScale": 0.9502614854286103,
+   "sourceMmPerPixel": [
+    0.26108710280622827,
+    0.414000002334123
+   ],
+   "fittedMmPerPixel": [
+    0.24810101813889876,
+    0.4159216496229298
+   ],
+   "fields": {
+    "act": {
+     "originalPhysicalSizeMm": [
+      49.34546243037714,
+      17.388000098033164
+     ],
+     "targetPhysicalSizeMm": [
+      46.891092428251866,
+      16.523146801789817
+     ],
+     "actualNewPhysicalSizeMm": [
+      46.891092428251866,
+      16.636865984917193
+     ],
+     "actualPhysicalAspect": 2.8185051481909413,
+     "actualUVResampleXY": [
+      1.0,
+      0.9458710734152252
+     ],
+     "oldFoilDesignPreserved": true
+    },
+    "title": {
+     "originalPhysicalSizeMm": [
+      98.69092486075428,
+      55.47600031277248
+     ],
+     "targetPhysicalSizeMm": [
+      93.78218485650373,
+      52.716706462853224
+     ],
+     "actualNewPhysicalSizeMm": [
+      93.78218485650373,
+      53.23797115173502
+     ],
+     "actualPhysicalAspect": 1.7615657176193384,
+     "actualUVResampleXY": [
+      1.0,
+      0.9458710734152252
+     ],
+     "oldFoilDesignPreserved": true
+    },
+    "emblem": {
+     "originalPhysicalSizeMm": [
+      20.364794018885803,
+      20.70000011670615
+     ],
+     "targetPhysicalSizeMm": [
+      19.51049609037824,
+      19.51049609037824
+     ],
+     "actualNewPhysicalSizeMm": [
+      19.599980432973002,
+      19.132395882654773
+     ],
+     "actualPhysicalAspect": 1.024439414341313,
+     "actualUVResampleXY": [
+      1.0081964481146235,
+      0.9381813189126484
+     ],
+     "oldFoilDesignPreserved": true
+    },
+    "imprint": {
+     "originalPhysicalSizeMm": [
+      115.40049944035289,
+      28.98000016338861
+     ],
+     "targetPhysicalSizeMm": [
+      109.66065001739325,
+      27.53857800298303
+     ],
+     "actualNewPhysicalSizeMm": [
+      109.41254899925435,
+      28.282672174359227
+     ],
+     "actualPhysicalAspect": 3.8685364779091356,
+     "actualUVResampleXY": [
+      1.0,
+      0.9458710734152252
+     ],
+     "oldFoilDesignPreserved": true
+    }
+   },
+   "textures": {
+    "color": {
+     "path": "Placed-Moving-Covers/chapter-a2-01-color.png",
+     "sha256": "cdf17d735b9b4349c08c3e7a313f9bb12c641bddf58a76156c90abe70e7b3846",
+     "bytes": 1423505,
+     "dimensions": [
+      1024,
+      1024
+     ]
+    },
+    "normal": {
+     "path": "Placed-Moving-Covers/chapter-a2-01-normal.png",
+     "sha256": "18117086922e24cf58f7ac56a647d4204d3121a24616a0171a4531509af22c24",
+     "bytes": 1879384,
+     "dimensions": [
+      1024,
+      1024
+     ]
+    },
+    "orm": {
+     "path": "Placed-Moving-Covers/chapter-a2-01-orm.png",
+     "sha256": "11f2ffb0d17838a70dbcc14797c46e7de3cdfeac1532465fc9a84a7bf6bf3cac",
+     "bytes": 1814865,
+     "dimensions": [
+      1024,
+      1024
+     ]
+    }
+   }
+  },
+  "chapter-a2-trial01": {
+   "node": "chapter-a2-trial01",
+   "sourceDonorMaterial": "V16 • special collection | Chapter cover • 06",
+   "newMaterialName": "Placed cover physical • chapter-a2-trial01",
+   "sourceCoverMaterialName": "Trial Cover physical • chapter-a2-trial01",
+   "sourceCropBox": null,
+   "sourceTrialTitleTilePreserved": true,
+   "newUVTransformGLTF": [
+    0.9765625,
+    0.9765625,
+    0.01171875,
+    0.01171875
+   ],
+   "actualScaleBefore": [
+    0.8188848407366321,
+    1.019360056437048,
+    0.9653940472330019
+   ],
+   "actualScaleAfter": [
+    1.175316327150564,
+    1.435293791521462,
+    1.3250532954510192
+   ],
+   "sourceUniformPhysicalTitleScale": 1.0,
+   "sourceMmPerPixel": [
+    0.18873453526865783,
+    0.31600161035996444
+   ],
+   "fittedMmPerPixel": [
+    0.259047917935621,
+    0.44494106532459665
+   ],
+   "fields": {
+    "act": {
+     "originalPhysicalSizeMm": [
+      36.80323437738828,
+      11.692059583318684
+     ],
+     "targetPhysicalSizeMm": [
+      36.80323437738828,
+      11.692059583318684
+     ],
+     "actualNewPhysicalSizeMm": [
+      37.0438522647938,
+      12.01340876376411
+     ],
+     "actualPhysicalAspect": 3.083542148047829,
+     "actualUVResampleXY": [
+      0.728569975673622,
+      0.7102100367594361
+     ],
+     "oldFoilDesignPreserved": true
+    },
+    "title": {
+     "originalPhysicalSizeMm": [
+      65.11341466768695,
+      35.70818197067598
+     ],
+     "targetPhysicalSizeMm": [
+      65.11341466768695,
+      35.70818197067598
+     ],
+     "actualNewPhysicalSizeMm": [
+      65.02102740184087,
+      36.04022629129233
+     ],
+     "actualPhysicalAspect": 1.8041237276456998,
+     "actualUVResampleXY": [
+      0.728569975673622,
+      0.7102100367594361
+     ],
+     "oldFoilDesignPreserved": true
+    },
+    "emblem": {
+     "originalPhysicalSizeMm": [
+      14.72129375095531,
+      15.800080517998222
+     ],
+     "targetPhysicalSizeMm": [
+      15.251151648128017,
+      15.251151648128017
+     ],
+     "actualNewPhysicalSizeMm": [
+      15.283827158201639,
+      15.127996221036286
+     ],
+     "actualPhysicalAspect": 1.0103008313122568,
+     "actualUVResampleXY": [
+      0.7547931162334349,
+      0.6855358085234001
+     ],
+     "oldFoilDesignPreserved": true
+    },
+    "imprint": {
+     "originalPhysicalSizeMm": [
+      83.42066458874676,
+      22.12011272519751
+     ],
+     "targetPhysicalSizeMm": [
+      83.42066458874676,
+      22.12011272519751
+     ],
+     "actualNewPhysicalSizeMm": [
+      83.15438165733434,
+      24.02681752752822
+     ],
+     "actualPhysicalAspect": 3.4608987046271094,
+     "actualUVResampleXY": [
+      0.728569975673622,
+      0.7102100367594361
+     ],
+     "oldFoilDesignPreserved": true
+    }
+   },
+   "textures": {
+    "color": {
+     "path": "Placed-Moving-Covers/chapter-a2-trial01-color.png",
+     "sha256": "10c7a531c027aa431b7d9dac82457df4704aa62998f005be4596343afd75963b",
+     "bytes": 1401021,
+     "dimensions": [
+      1024,
+      1024
+     ]
+    },
+    "normal": {
+     "path": "Placed-Moving-Covers/chapter-a2-trial01-normal.png",
+     "sha256": "3ab80a4df719b18e6e962e5f74d41da93f6f7c7dfb033b65d552bed0717e963f",
+     "bytes": 1883130,
+     "dimensions": [
+      1024,
+      1024
+     ]
+    },
+    "orm": {
+     "path": "Placed-Moving-Covers/chapter-a2-trial01-orm.png",
+     "sha256": "5ddf9d98e7185ad1a5ed47f80ba1c48065adc0681182b7407a263603295571e4",
+     "bytes": 1806802,
+     "dimensions": [
+      1024,
+      1024
+     ]
+    }
+   }
+  },
+  "chapter-a2-02": {
+   "node": "chapter-a2-02",
+   "sourceDonorMaterial": "V16 • special collection | Chapter cover • 07",
+   "newMaterialName": "Placed cover physical • chapter-a2-02",
+   "sourceCoverMaterialName": "V16 • special collection | Chapter cover • 07",
+   "sourceCropBox": [
+    3072,
+    1024,
+    4096,
+    2048
+   ],
+   "sourceTrialTitleTilePreserved": false,
+   "newUVTransformGLTF": [
+    0.9765625,
+    0.9765625,
+    0.01171875,
+    0.01171875
+   ],
+   "actualScaleBefore": [
+    1.954545497894287,
+    1.3935483694076538,
+    1.3935483694076538
+   ],
+   "actualScaleAfter": [
+    1.5281263225337576,
+    1.3816084351829259,
+    1.4250432466084597
+   ],
+   "sourceUniformPhysicalTitleScale": 0.9914319915355337,
+   "sourceMmPerPixel": [
+    0.27243870482564797,
+    0.43199998476153406
+   ],
+   "fittedMmPerPixel": [
+    0.2785959532869106,
+    0.42829860523544794
+   ],
+   "fields": {
+    "act": {
+     "originalPhysicalSizeMm": [
+      51.218476507221816,
+      18.14399935998443
+     ],
+     "targetPhysicalSizeMm": [
+      50.779636166970874,
+      17.988541419888815
+     ],
+     "actualNewPhysicalSizeMm": [
+      50.983059451504644,
+      17.988541419888815
+     ],
+     "actualPhysicalAspect": 2.8341964065600025,
+     "actualUVResampleXY": [
+      0.9695203555899748,
+      1.0
+     ],
+     "oldFoilDesignPreserved": true
+    },
+    "title": {
+     "originalPhysicalSizeMm": [
+      102.98183042409494,
+      57.88799795804557
+     ],
+     "targetPhysicalSizeMm": [
+      102.09948122933507,
+      57.39201310155003
+     ],
+     "actualNewPhysicalSizeMm": [
+      102.2447148562962,
+      57.39201310155002
+     ],
+     "actualPhysicalAspect": 1.7815146974437601,
+     "actualUVResampleXY": [
+      0.9695203555899748,
+      1.0
+     ],
+     "oldFoilDesignPreserved": true
+    },
+    "emblem": {
+     "originalPhysicalSizeMm": [
+      20.432902861923598,
+      20.735999268553634
+     ],
+     "targetPhysicalSizeMm": [
+      20.40753021751833,
+      20.40753021751833
+     ],
+     "actualNewPhysicalSizeMm": [
+      20.337504589944476,
+      20.130034446066052
+     ],
+     "actualPhysicalAspect": 1.0103064972111346,
+     "actualUVResampleXY": [
+      0.9766846922576196,
+      0.9926646370886758
+     ],
+     "oldFoilDesignPreserved": true
+    },
+    "imprint": {
+     "originalPhysicalSizeMm": [
+      120.4179075329364,
+      30.239998933307383
+     ],
+     "targetPhysicalSizeMm": [
+      119.38616588192089,
+      29.980902366481356
+     ],
+     "actualNewPhysicalSizeMm": [
+      119.23906800679774,
+      29.980902366481356
+     ],
+     "actualPhysicalAspect": 3.9771674164186264,
+     "actualUVResampleXY": [
+      0.9695203555899748,
+      1.0
+     ],
+     "oldFoilDesignPreserved": true
+    }
+   },
+   "textures": {
+    "color": {
+     "path": "Placed-Moving-Covers/chapter-a2-02-color.png",
+     "sha256": "d9016f76f5751995cd7728a9bfc839b94a4c3c29a86bc2bfb24dcc282fe059b0",
+     "bytes": 1345565,
+     "dimensions": [
+      1024,
+      1024
+     ]
+    },
+    "normal": {
+     "path": "Placed-Moving-Covers/chapter-a2-02-normal.png",
+     "sha256": "f7d59d6ad63f5f334abf5b92c5a9da80af7cc66e7f0ff912e62d9bc68d886b5f",
+     "bytes": 1841617,
+     "dimensions": [
+      1024,
+      1024
+     ]
+    },
+    "orm": {
+     "path": "Placed-Moving-Covers/chapter-a2-02-orm.png",
+     "sha256": "de1ab4de3e0ba261ccfe27950a49a69212c1254e4166992361059adbb698c506",
+     "bytes": 1826388,
+     "dimensions": [
+      1024,
+      1024
+     ]
+    }
+   }
+  },
+  "chapter-a2-trial02": {
+   "node": "chapter-a2-trial02",
+   "sourceDonorMaterial": "V16 • special collection | Chapter cover • 07",
+   "newMaterialName": "Placed cover physical • chapter-a2-trial02",
+   "sourceCoverMaterialName": "Trial Cover physical • chapter-a2-trial02",
+   "sourceCropBox": null,
+   "sourceTrialTitleTilePreserved": true,
+   "newUVTransformGLTF": [
+    0.9765625,
+    0.9765625,
+    0.01171875,
+    0.01171875
+   ],
+   "actualScaleBefore": [
+    1.6765097341483248,
+    1.1656410826888377,
+    1.0965914325647224
+   ],
+   "actualScaleAfter": [
+    1.5424294304547002,
+    1.398300520767176,
+    1.445041236839948
+   ],
+   "sourceUniformPhysicalTitleScale": 1.0,
+   "sourceMmPerPixel": [
+    0.2143836239698118,
+    0.36134872747405206
+   ],
+   "fittedMmPerPixel": [
+    0.28250556035716856,
+    0.43347315164972083
+   ],
+   "fields": {
+    "act": {
+     "originalPhysicalSizeMm": [
+      36.659599698837816,
+      11.924508006643718
+     ],
+     "targetPhysicalSizeMm": [
+      36.659599698837816,
+      11.924508006643718
+     ],
+     "actualNewPhysicalSizeMm": [
+      37.00822840678908,
+      12.570721397841904
+     ],
+     "actualPhysicalAspect": 2.94400195784647,
+     "actualUVResampleXY": [
+      0.7588651483488291,
+      0.8336127072664681
+     ],
+     "oldFoilDesignPreserved": true
+    },
+    "title": {
+     "originalPhysicalSizeMm": [
+      64.95823806285298,
+      38.66431383972357
+     ],
+     "targetPhysicalSizeMm": [
+      64.95823806285298,
+      38.66431383972357
+     ],
+     "actualNewPhysicalSizeMm": [
+      65.25878444250594,
+      38.57911049682515
+     ],
+     "actualPhysicalAspect": 1.6915575191365904,
+     "actualUVResampleXY": [
+      0.7588651483488291,
+      0.8336127072664681
+     ],
+     "oldFoilDesignPreserved": true
+    },
+    "emblem": {
+     "originalPhysicalSizeMm": [
+      16.078771797735886,
+      17.344738918754498
+     ],
+     "targetPhysicalSizeMm": [
+      16.699763440419204,
+      16.699763440419204
+     ],
+     "actualNewPhysicalSizeMm": [
+      16.667828061072946,
+      16.47197976268939
+     ],
+     "actualPhysicalAspect": 1.0118897850291906,
+     "actualUVResampleXY": [
+      0.7881739115414641,
+      0.8026142726901938
+     ],
+     "oldFoilDesignPreserved": true
+    },
+    "imprint": {
+     "originalPhysicalSizeMm": [
+      94.75756179465682,
+      25.294410923183644
+     ],
+     "targetPhysicalSizeMm": [
+      94.75756179465682,
+      25.294410923183644
+     ],
+     "actualNewPhysicalSizeMm": [
+      94.63936271965147,
+      27.742281705582133
+     ],
+     "actualPhysicalAspect": 3.411376314465465,
+     "actualUVResampleXY": [
+      0.7588651483488291,
+      0.8336127072664681
+     ],
+     "oldFoilDesignPreserved": true
+    }
+   },
+   "textures": {
+    "color": {
+     "path": "Placed-Moving-Covers/chapter-a2-trial02-color.png",
+     "sha256": "fd158a090eb2695676f75e37c920b106a6f2378af3c7e4b04d561b2c0e0976ea",
+     "bytes": 1317454,
+     "dimensions": [
+      1024,
+      1024
+     ]
+    },
+    "normal": {
+     "path": "Placed-Moving-Covers/chapter-a2-trial02-normal.png",
+     "sha256": "4e2082c4650b3592aea40c7f4ebbd7592881449226b21d1a92c04e0c9473f287",
+     "bytes": 1841618,
+     "dimensions": [
+      1024,
+      1024
+     ]
+    },
+    "orm": {
+     "path": "Placed-Moving-Covers/chapter-a2-trial02-orm.png",
+     "sha256": "e43aa8b2d3c9d77f689253711d3991ea53c2b61e17b60b88f070bf3ef94cdf5f",
+     "bytes": 1816860,
+     "dimensions": [
+      1024,
+      1024
+     ]
+    }
+   }
+  },
+  "chapter-a1-03": {
+   "node": "chapter-a1-03",
+   "sourceDonorMaterial": "V16 • special collection | Chapter cover • 02",
+   "newMaterialName": "Placed cover physical • chapter-a1-03",
+   "sourceCoverMaterialName": "V16 • special collection | Chapter cover • 02",
+   "sourceCropBox": [
+    2048,
+    0,
+    3072,
+    1024
+   ],
+   "sourceTrialTitleTilePreserved": false,
+   "newUVTransformGLTF": [
+    0.9765625,
+    0.9765625,
+    0.01171875,
+    0.01171875
+   ],
+   "actualScaleBefore": [
+    1.6818181276321411,
+    1.3645161390304565,
+    1.3645161390304565
+   ],
+   "actualScaleAfter": [
+    1.6554999122505307,
+    1.1937639695507734,
+    1.3911381159257936
+   ],
+   "sourceUniformPhysicalTitleScale": 0.8748624771847627,
+   "sourceMmPerPixel": [
+    0.26676290381593815,
+    0.4229999935478285
+   ],
+   "fittedMmPerPixel": [
+    0.27196750027235456,
+    0.3700668222043919
+   ],
+   "fields": {
+    "act": {
+     "originalPhysicalSizeMm": [
+      50.151425917396374,
+      17.765999729008797
+     ],
+     "targetPhysicalSizeMm": [
+      43.8756007124415,
+      15.542806532584459
+     ],
+     "actualNewPhysicalSizeMm": [
+      44.05873504412144,
+      15.54280653258446
+     ],
+     "actualPhysicalAspect": 2.834670492214854,
+     "actualUVResampleXY": [
+      0.8581203806326095,
+      1.0
+     ],
+     "oldFoilDesignPreserved": true
+    },
+    "title": {
+     "originalPhysicalSizeMm": [
+      100.83637764242462,
+      56.68199913540902
+     ],
+     "targetPhysicalSizeMm": [
+      88.21796313458984,
+      49.588954175388515
+     ],
+     "actualNewPhysicalSizeMm": [
+      88.11747008824288,
+      49.588954175388515
+     ],
+     "actualPhysicalAspect": 1.7769576219854308,
+     "actualUVResampleXY": [
+      0.8581203806326095,
+      1.0
+     ],
+     "oldFoilDesignPreserved": true
+    },
+    "emblem": {
+     "originalPhysicalSizeMm": [
+      20.2739806900113,
+      20.30399969029577
+     ],
+     "targetPhysicalSizeMm": [
+      17.750071360180993,
+      17.750071360180993
+     ],
+     "actualNewPhysicalSizeMm": [
+      17.949855017975402,
+      17.76320746581081
+     ],
+     "actualPhysicalAspect": 1.0105075365765914,
+     "actualUVResampleXY": [
+      0.8587554406126148,
+      0.9992604879690168
+     ],
+     "oldFoilDesignPreserved": true
+    },
+    "imprint": {
+     "originalPhysicalSizeMm": [
+      117.90920348664466,
+      30.032999541895826
+     ],
+     "targetPhysicalSizeMm": [
+      103.1543378452082,
+      26.274744376511826
+     ],
+     "actualNewPhysicalSizeMm": [
+      103.07568260322238,
+      25.904677554307433
+     ],
+     "actualPhysicalAspect": 3.9790374687015913,
+     "actualUVResampleXY": [
+      0.8581203806326095,
+      1.0
+     ],
+     "oldFoilDesignPreserved": true
+    }
+   },
+   "textures": {
+    "color": {
+     "path": "Placed-Moving-Covers/chapter-a1-03-color.png",
+     "sha256": "48b3e83396919513e30728c87966af98b0deffcf3032cf4bf3da719b0ee3440d",
+     "bytes": 1215213,
+     "dimensions": [
+      1024,
+      1024
+     ]
+    },
+    "normal": {
+     "path": "Placed-Moving-Covers/chapter-a1-03-normal.png",
+     "sha256": "f2b5ddcd62266fe4298f714498738b26dd747bcd5f6317d34e48e7f25e38c1b5",
+     "bytes": 1831934,
+     "dimensions": [
+      1024,
+      1024
+     ]
+    },
+    "orm": {
+     "path": "Placed-Moving-Covers/chapter-a1-03-orm.png",
+     "sha256": "2f78dda47f71af04b04f0697754ede36f0007dee2d63772dcccd5ab5beef0e4b",
+     "bytes": 1830658,
+     "dimensions": [
+      1024,
+      1024
+     ]
+    }
+   }
+  },
+  "chapter-a1-trial03": {
+   "node": "chapter-a1-trial03",
+   "sourceDonorMaterial": "V16 • special collection | Chapter cover • 02",
+   "newMaterialName": "Placed cover physical • chapter-a1-trial03",
+   "sourceCoverMaterialName": "Trial Cover physical • chapter-a1-trial03",
+   "sourceCropBox": null,
+   "sourceTrialTitleTilePreserved": true,
+   "newUVTransformGLTF": [
+    0.9765625,
+    0.9765625,
+    0.01171875,
+    0.01171875
+   ],
+   "actualScaleBefore": [
+    1.2087550478821134,
+    1.04549191816663,
+    1.3982334787743107
+   ],
+   "actualScaleAfter": [
+    1.1318923887998007,
+    1.0982997381543556,
+    1.32284563125686
+   ],
+   "sourceUniformPhysicalTitleScale": 0.9460835056077075,
+   "sourceMmPerPixel": [
+    0.2733546437021443,
+    0.32410248731321184
+   ],
+   "fittedMmPerPixel": [
+    0.2586163195878705,
+    0.34047291113975203
+   ],
+   "fields": {
+    "act": {
+     "originalPhysicalSizeMm": [
+      36.629522256087334,
+      11.991792030588838
+     ],
+     "targetPhysicalSizeMm": [
+      34.65458682477465,
+      11.345236642818056
+     ],
+     "actualNewPhysicalSizeMm": [
+      34.65458682477465,
+      11.57607897875157
+     ],
+     "actualPhysicalAspect": 2.9936377324640535,
+     "actualUVResampleXY": [
+      1.0,
+      0.9005944594740494
+     ],
+     "oldFoilDesignPreserved": true
+    },
+    "title": {
+     "originalPhysicalSizeMm": [
+      65.05840520111035,
+      36.299478579079725
+     ],
+     "targetPhysicalSizeMm": [
+      61.55068406191319,
+      34.34233794582763
+     ],
+     "actualNewPhysicalSizeMm": [
+      61.55068406191318,
+      34.72823693625471
+     ],
+     "actualPhysicalAspect": 1.772352687379216,
+     "actualUVResampleXY": [
+      1.0,
+      0.9005944594740494
+     ],
+     "oldFoilDesignPreserved": true
+    },
+    "emblem": {
+     "originalPhysicalSizeMm": [
+      20.774952921362967,
+      15.556919391034167
+     ],
+     "targetPhysicalSizeMm": [
+      17.008315203348378,
+      17.008315203348378
+     ],
+     "actualNewPhysicalSizeMm": [
+      17.068677092799454,
+      17.023645556987603
+     ],
+     "actualPhysicalAspect": 1.0026452345745278,
+     "actualUVResampleXY": [
+      0.8653499572390692,
+      1.04072861151739
+     ],
+     "oldFoilDesignPreserved": true
+    },
+    "imprint": {
+     "originalPhysicalSizeMm": [
+      120.82275251634778,
+      23.01127659923804
+     ],
+     "targetPhysicalSizeMm": [
+      114.30841325783877,
+      21.770589233515732
+     ],
+     "actualNewPhysicalSizeMm": [
+      114.30841325783877,
+      22.811685046363387
+     ],
+     "actualPhysicalAspect": 5.010958770713946,
+     "actualUVResampleXY": [
+      1.0,
+      0.9005944594740494
+     ],
+     "oldFoilDesignPreserved": true
+    }
+   },
+   "textures": {
+    "color": {
+     "path": "Placed-Moving-Covers/chapter-a1-trial03-color.png",
+     "sha256": "52cabf1daa86123bbdef279999d5982d51ee48dd3070348682340cc394982308",
+     "bytes": 1195012,
+     "dimensions": [
+      1024,
+      1024
+     ]
+    },
+    "normal": {
+     "path": "Placed-Moving-Covers/chapter-a1-trial03-normal.png",
+     "sha256": "6ebca66658ba768af90bd41fb01d6cdeab5b51ab51ec490553ccc546fb35bb00",
+     "bytes": 1830984,
+     "dimensions": [
+      1024,
+      1024
+     ]
+    },
+    "orm": {
+     "path": "Placed-Moving-Covers/chapter-a1-trial03-orm.png",
+     "sha256": "4294afbded309d5e22c72ccbf79033470814c460d66510bff8a882fc16969b30",
+     "bytes": 1826061,
+     "dimensions": [
+      1024,
+      1024
+     ]
+    }
+   }
+  },
+  "chapter-a1-04": {
+   "node": "chapter-a1-04",
+   "sourceDonorMaterial": "V16 • special collection | Chapter cover • 03",
+   "newMaterialName": "Placed cover physical • chapter-a1-04",
+   "sourceCoverMaterialName": "V16 • special collection | Chapter cover • 03",
+   "sourceCropBox": [
+    3072,
+    0,
+    4096,
+    1024
+   ],
+   "sourceTrialTitleTilePreserved": false,
+   "newUVTransformGLTF": [
+    0.9765625,
+    0.9765625,
+    0.01171875,
+    0.01171875
+   ],
+   "actualScaleBefore": [
+    2.159090995788574,
+    1.4290322065353394,
+    1.4290322065353394
+   ],
+   "actualScaleAfter": [
+    1.878953925981498,
+    1.0485535663646706,
+    1.1835971242519725
+   ],
+   "sourceUniformPhysicalTitleScale": 0.733750829106132,
+   "sourceMmPerPixel": [
+    0.27937579494862663,
+    0.4429999740227297
+   ],
+   "fittedMmPerPixel": [
+    0.2313932366076635,
+    0.32505159823317287
+   ],
+   "fields": {
+    "act": {
+     "originalPhysicalSizeMm": [
+      52.80202524529043,
+      18.60599890895465
+     ],
+     "targetPhysicalSizeMm": [
+      38.743529802214766,
+      13.65216712579326
+     ],
+     "actualNewPhysicalSizeMm": [
+      38.64267051347981,
+      13.65216712579326
+     ],
+     "actualPhysicalAspect": 2.83051548940326,
+     "actualUVResampleXY": [
+      0.8859041179466798,
+      1.0
+     ],
+     "oldFoilDesignPreserved": true
+    },
+    "title": {
+     "originalPhysicalSizeMm": [
+      105.60405049058086,
+      59.36199651904578
+     ],
+     "targetPhysicalSizeMm": [
+      77.48705960442953,
+      43.55691416324516
+     ],
+     "actualNewPhysicalSizeMm": [
+      77.74812750017493,
+      43.55691416324517
+     ],
+     "actualPhysicalAspect": 1.7849778615809633,
+     "actualUVResampleXY": [
+      0.8859041179466798,
+      1.0
+     ],
+     "oldFoilDesignPreserved": true
+    },
+    "emblem": {
+     "originalPhysicalSizeMm": [
+      20.394433031249743,
+      20.377998805045568
+     ],
+     "targetPhysicalSizeMm": [
+      14.958401617153642,
+      14.958401617153644
+     ],
+     "actualNewPhysicalSizeMm": [
+      15.040560379498128,
+      14.952373518725953
+     ],
+     "actualPhysicalAspect": 1.0058978503086304,
+     "actualUVResampleXY": [
+      0.8855471067260189,
+      1.0004031532799886
+     ],
+     "oldFoilDesignPreserved": true
+    },
+    "imprint": {
+     "originalPhysicalSizeMm": [
+      123.48410136729296,
+      31.00999818159108
+     ],
+     "targetPhysicalSizeMm": [
+      90.60656175967686,
+      22.7536118763221
+     ],
+     "actualNewPhysicalSizeMm": [
+      90.7061487502041,
+      22.7536118763221
+     ],
+     "actualPhysicalAspect": 3.9864505575308185,
+     "actualUVResampleXY": [
+      0.8859041179466798,
+      1.0
+     ],
+     "oldFoilDesignPreserved": true
+    }
+   },
+   "textures": {
+    "color": {
+     "path": "Placed-Moving-Covers/chapter-a1-04-color.png",
+     "sha256": "124addf5d6631010ee0e1390ee3339d2798b07b31a8d0f10082b31d6bc51fc11",
+     "bytes": 1313987,
+     "dimensions": [
+      1024,
+      1024
+     ]
+    },
+    "normal": {
+     "path": "Placed-Moving-Covers/chapter-a1-04-normal.png",
+     "sha256": "ab37718b223bc646af8812e8430c27e46041d66b5527e89067f40b5fc1768d0f",
+     "bytes": 1850506,
+     "dimensions": [
+      1024,
+      1024
+     ]
+    },
+    "orm": {
+     "path": "Placed-Moving-Covers/chapter-a1-04-orm.png",
+     "sha256": "cdb6bf5be9147f5100199d1bf99e5d11eef8fe7f06e93f83434afd8d85e7a2d8",
+     "bytes": 1824490,
+     "dimensions": [
+      1024,
+      1024
+     ]
+    }
+   }
+  },
+  "chapter-a1-trial04": {
+   "node": "chapter-a1-trial04",
+   "sourceDonorMaterial": "V16 • special collection | Chapter cover • 03",
+   "newMaterialName": "Placed cover physical • chapter-a1-trial04",
+   "sourceCoverMaterialName": "Trial Cover physical • chapter-a1-trial04",
+   "sourceCropBox": null,
+   "sourceTrialTitleTilePreserved": true,
+   "newUVTransformGLTF": [
+    0.9765625,
+    0.9765625,
+    0.01171875,
+    0.01171875
+   ],
+   "actualScaleBefore": [
+    1.2963730557867166,
+    0.9250470794306679,
+    1.3553659076063167
+   ],
+   "actualScaleAfter": [
+    1.2248943394233167,
+    0.9049768868322727,
+    1.1401154843977341
+   ],
+   "sourceUniformPhysicalTitleScale": 0.8411864855087495,
+   "sourceMmPerPixel": [
+    0.26497403358166904,
+    0.28676458814817746
+   ],
+   "fittedMmPerPixel": [
+    0.22289257605964155,
+    0.2805428285831663
+   ],
+   "fields": {
+    "act": {
+     "originalPhysicalSizeMm": [
+      36.831390667852,
+      11.757348114075276
+     ],
+     "targetPhysicalSizeMm": [
+      30.98206807229018,
+      9.890122338981906
+     ],
+     "actualNewPhysicalSizeMm": [
+      30.982068072290176,
+      9.818999000410821
+     ],
+     "actualPhysicalAspect": 3.155318385407097,
+     "actualUVResampleXY": [
+      1.0,
+      0.859841961710383
+     ],
+     "oldFoilDesignPreserved": true
+    },
+    "title": {
+     "originalPhysicalSizeMm": [
+      65.18361226109059,
+      34.12498598963312
+     ],
+     "targetPhysicalSizeMm": [
+      54.831573710671826,
+      28.705477032654798
+     ],
+     "actualNewPhysicalSizeMm": [
+      54.83157371067182,
+      28.895911344066132
+     ],
+     "actualPhysicalAspect": 1.8975547459911368,
+     "actualUVResampleXY": [
+      1.0,
+      0.859841961710383
+     ],
+     "oldFoilDesignPreserved": true
+    },
+    "emblem": {
+     "originalPhysicalSizeMm": [
+      19.34310445146184,
+      13.191171054816163
+     ],
+     "targetPhysicalSizeMm": [
+      13.436837073195589,
+      13.436837073195589
+     ],
+     "actualNewPhysicalSizeMm": [
+      13.596447139638135,
+      13.466055771991982
+     ],
+     "actualPhysicalAspect": 1.0096829665533804,
+     "actualUVResampleXY": [
+      0.8258070525749563,
+      1.0412141177885343
+     ],
+     "oldFoilDesignPreserved": true
+    },
+    "imprint": {
+     "originalPhysicalSizeMm": [
+      117.11852284309772,
+      20.073521170372423
+     ],
+     "targetPhysicalSizeMm": [
+      98.51851861836157,
+      16.885574725091058
+     ],
+     "actualNewPhysicalSizeMm": [
+      98.51851861836157,
+      18.23528385790581
+     ],
+     "actualPhysicalAspect": 5.402631480049563,
+     "actualUVResampleXY": [
+      1.0,
+      0.859841961710383
+     ],
+     "oldFoilDesignPreserved": true
+    }
+   },
+   "textures": {
+    "color": {
+     "path": "Placed-Moving-Covers/chapter-a1-trial04-color.png",
+     "sha256": "be5d3eb24fbb0893e7a079c88004d2517ed02797665eeb1be04b761e3340bf84",
+     "bytes": 1288269,
+     "dimensions": [
+      1024,
+      1024
+     ]
+    },
+    "normal": {
+     "path": "Placed-Moving-Covers/chapter-a1-trial04-normal.png",
+     "sha256": "26acb69773302dd640c5aca781693349721c9f11f752a761323006854d14bd97",
+     "bytes": 1847566,
+     "dimensions": [
+      1024,
+      1024
+     ]
+    },
+    "orm": {
+     "path": "Placed-Moving-Covers/chapter-a1-trial04-orm.png",
+     "sha256": "f153ad4c14b1caf45617574da597066257dba0148fa4fe203fe57589a94fe054",
+     "bytes": 1815524,
+     "dimensions": [
+      1024,
+      1024
+     ]
+    }
+   }
+  },
+  "chapter-a2-03": {
+   "node": "chapter-a2-03",
+   "sourceDonorMaterial": "V16 • special collection | Chapter cover • 08",
+   "newMaterialName": "Placed cover physical • chapter-a2-03",
+   "sourceCoverMaterialName": "V16 • special collection | Chapter cover • 08",
+   "sourceCropBox": [
+    0,
+    2048,
+    1024,
+    3072
+   ],
+   "sourceTrialTitleTilePreserved": false,
+   "newUVTransformGLTF": [
+    0.9765625,
+    0.9765625,
+    0.01171875,
+    0.01171875
+   ],
+   "actualScaleBefore": [
+    1.8409091234207153,
+    1.3645161390304565,
+    1.3645161390304565
+   ],
+   "actualScaleAfter": [
+    1.6765097341483248,
+    1.165641082800446,
+    1.0965914325647224
+   ],
+   "sourceUniformPhysicalTitleScale": 0.8036485617120619,
+   "sourceMmPerPixel": [
+    0.26676290381593815,
+    0.4229999935478285
+   ],
+   "fittedMmPerPixel": [
+    0.2143836239698118,
+    0.36134872750865066
+   ],
+   "fields": {
+    "act": {
+     "originalPhysicalSizeMm": [
+      50.151425917396374,
+      17.765999729008797
+     ],
+     "targetPhysicalSizeMm": [
+      40.30412130632462,
+      14.277620129594801
+     ],
+     "actualNewPhysicalSizeMm": [
+      40.30412130632462,
+      14.453949100346026
+     ],
+     "actualPhysicalAspect": 2.788450479970193,
+     "actualUVResampleXY": [
+      1.0,
+      0.9407625115015402
+     ],
+     "oldFoilDesignPreserved": true
+    },
+    "title": {
+     "originalPhysicalSizeMm": [
+      100.83637764242462,
+      56.68199913540902
+     ],
+     "targetPhysicalSizeMm": [
+      81.03700986058887,
+      45.552407080135794
+     ],
+     "actualNewPhysicalSizeMm": [
+      81.03700986058887,
+      45.52993966608998
+     ],
+     "actualPhysicalAspect": 1.7798620084916128,
+     "actualUVResampleXY": [
+      1.0,
+      0.9407625115015402
+     ],
+     "oldFoilDesignPreserved": true
+    },
+    "emblem": {
+     "originalPhysicalSizeMm": [
+      20.2739806900113,
+      20.30399969029577
+     ],
+     "targetPhysicalSizeMm": [
+      16.305213323125894,
+      16.305213323125894
+     ],
+     "actualNewPhysicalSizeMm": [
+      16.2931554217057,
+      16.62204146539793
+     ],
+     "actualPhysicalAspect": 0.9802138597490041,
+     "actualUVResampleXY": [
+      1.0007400593137492,
+      0.9400668063059868
+     ],
+     "oldFoilDesignPreserved": true
+    },
+    "imprint": {
+     "originalPhysicalSizeMm": [
+      117.90920348664466,
+      29.609999548347997
+     ],
+     "targetPhysicalSizeMm": [
+      94.75756179465681,
+      23.79603354932467
+     ],
+     "actualNewPhysicalSizeMm": [
+      94.75756179465682,
+      24.571713470588243
+     ],
+     "actualPhysicalAspect": 3.856367685065161,
+     "actualUVResampleXY": [
+      1.0,
+      0.9407625115015402
+     ],
+     "oldFoilDesignPreserved": true
+    }
+   },
+   "textures": {
+    "color": {
+     "path": "Placed-Moving-Covers/chapter-a2-03-color.png",
+     "sha256": "ea3b665f1d835420d99b3c0b2bb3da32aee72213de31eb4da3011111f63041f0",
+     "bytes": 1457627,
+     "dimensions": [
+      1024,
+      1024
+     ]
+    },
+    "normal": {
+     "path": "Placed-Moving-Covers/chapter-a2-03-normal.png",
+     "sha256": "c9d5c975740873ddbdd4b6ba31ed88a0c1336db12e5f256f369d5759fabd5ea8",
+     "bytes": 1860583,
+     "dimensions": [
+      1024,
+      1024
+     ]
+    },
+    "orm": {
+     "path": "Placed-Moving-Covers/chapter-a2-03-orm.png",
+     "sha256": "f4693a9e71e1fa586af72f3f6b84c1078c4eb461aa7cac9d8244d3a2b21f43a1",
+     "bytes": 1816494,
+     "dimensions": [
+      1024,
+      1024
+     ]
+    }
+   }
+  },
+  "chapter-a2-trial03": {
+   "node": "chapter-a2-trial03",
+   "sourceDonorMaterial": "V16 • special collection | Chapter cover • 08",
+   "newMaterialName": "Placed cover physical • chapter-a2-trial03",
+   "sourceCoverMaterialName": "Trial Cover physical • chapter-a2-trial03",
+   "sourceCropBox": null,
+   "sourceTrialTitleTilePreserved": true,
+   "newUVTransformGLTF": [
+    0.9765625,
+    0.9765625,
+    0.01171875,
+    0.01171875
+   ],
+   "actualScaleBefore": [
+    0.678836817205005,
+    1.0822868957632423,
+    1.1696751446332727
+   ],
+   "actualScaleAfter": [
+    1.1904581725225973,
+    1.1658010645675316,
+    1.0067156397105832
+   ],
+   "sourceUniformPhysicalTitleScale": 0.860679688997083,
+   "sourceMmPerPixel": [
+    0.22867148960612968,
+    0.33550893011059685
+   ],
+   "fittedMmPerPixel": [
+    0.1968129065567034,
+    0.36139832185532733
+   ],
+   "fields": {
+    "act": {
+     "originalPhysicalSizeMm": [
+      36.81610982658688,
+      11.74281255387089
+     ],
+     "targetPhysicalSizeMm": [
+      31.68687795562925,
+      10.106800256816639
+     ],
+     "actualNewPhysicalSizeMm": [
+      31.686877955629246,
+      10.480551333804492
+     ],
+     "actualPhysicalAspect": 3.0233980013460564,
+     "actualUVResampleXY": [
+      1.0,
+      0.7990234158832907
+     ],
+     "oldFoilDesignPreserved": true
+    },
+    "title": {
+     "originalPhysicalSizeMm": [
+      64.94270304814083,
+      37.24149124227625
+     ],
+     "targetPhysicalSizeMm": [
+      55.894865462103766,
+      32.05299510018991
+     ],
+     "actualNewPhysicalSizeMm": [
+      55.89486546210376,
+      32.164450645124134
+     ],
+     "actualPhysicalAspect": 1.7377839304268348,
+     "actualUVResampleXY": [
+      1.0,
+      0.7990234158832907
+     ],
+     "oldFoilDesignPreserved": true
+    },
+    "emblem": {
+     "originalPhysicalSizeMm": [
+      17.379033210065856,
+      16.104428645308648
+     ],
+     "targetPhysicalSizeMm": [
+      14.398823943615447,
+      14.398823943615445
+     ],
+     "actualNewPhysicalSizeMm": [
+      14.56415508519605,
+      14.455932874213094
+     ],
+     "actualPhysicalAspect": 1.0074863526224591,
+     "actualUVResampleXY": [
+      0.9626310240473448,
+      0.8300412057403136
+     ],
+     "oldFoilDesignPreserved": true
+    },
+    "imprint": {
+     "originalPhysicalSizeMm": [
+      101.07279840590932,
+      23.48562510774178
+     ],
+     "targetPhysicalSizeMm": [
+      86.9913046980629,
+      20.213600513633278
+     ],
+     "actualNewPhysicalSizeMm": [
+      86.99130469806289,
+      22.045297633174968
+     ],
+     "actualPhysicalAspect": 3.9460254130184036,
+     "actualUVResampleXY": [
+      1.0,
+      0.7990234158832907
+     ],
+     "oldFoilDesignPreserved": true
+    }
+   },
+   "textures": {
+    "color": {
+     "path": "Placed-Moving-Covers/chapter-a2-trial03-color.png",
+     "sha256": "89cb9fb3e78b292bfbca1b7f48b318fa0d9940e4880da372aba130a6fd503cd3",
+     "bytes": 1441143,
+     "dimensions": [
+      1024,
+      1024
+     ]
+    },
+    "normal": {
+     "path": "Placed-Moving-Covers/chapter-a2-trial03-normal.png",
+     "sha256": "2ee2b20c10074ca9a6a92b066e7bd1d0c761f65d160cd646cf3f2e054c3d95f8",
+     "bytes": 1865431,
+     "dimensions": [
+      1024,
+      1024
+     ]
+    },
+    "orm": {
+     "path": "Placed-Moving-Covers/chapter-a2-trial03-orm.png",
+     "sha256": "e2fa69d6c6410bab170e7d10af51f996dff9d422cb88471e3663941c97371095",
+     "bytes": 1810351,
+     "dimensions": [
+      1024,
+      1024
+     ]
+    }
+   }
+  },
+  "chapter-a2-04": {
+   "node": "chapter-a2-04",
+   "sourceDonorMaterial": "V16 • special collection | Chapter cover • 09",
+   "newMaterialName": "Placed cover physical • chapter-a2-04",
+   "sourceCoverMaterialName": "V16 • special collection | Chapter cover • 09",
+   "sourceCropBox": [
+    1024,
+    2048,
+    2048,
+    3072
+   ],
+   "sourceTrialTitleTilePreserved": false,
+   "newUVTransformGLTF": [
+    0.9765625,
+    0.9765625,
+    0.01171875,
+    0.01171875
+   ],
+   "actualScaleBefore": [
+    1.6363636255264282,
+    1.4290322065353394,
+    1.4290322065353394
+   ],
+   "actualScaleAfter": [
+    1.76599201015387,
+    1.1623290404689997,
+    1.0629790924150508
+   ],
+   "sourceUniformPhysicalTitleScale": 0.7438454413789756,
+   "sourceMmPerPixel": [
+    0.27937579494862663,
+    0.4429999740227297
+   ],
+   "fittedMmPerPixel": [
+    0.20781241150416335,
+    0.3603219944090866
+   ],
+   "fields": {
+    "act": {
+     "originalPhysicalSizeMm": [
+      52.52264945034181,
+      18.60599890895465
+     ],
+     "targetPhysicalSizeMm": [
+      39.06873336278271,
+      13.83998747072811
+     ],
+     "actualNewPhysicalSizeMm": [
+      38.860920951278544,
+      14.412879776363463
+     ],
+     "actualPhysicalAspect": 2.6962634500711564,
+     "actualUVResampleXY": [
+      1.0,
+      0.9145251089881906
+     ],
+     "oldFoilDesignPreserved": true
+    },
+    "title": {
+     "originalPhysicalSizeMm": [
+      105.60405049058086,
+      59.36199651904578
+     ],
+     "targetPhysicalSizeMm": [
+      78.55309154857375,
+      44.156150501846824
+     ],
+     "actualNewPhysicalSizeMm": [
+      78.55309154857375,
+      44.67992730672673
+     ],
+     "actualPhysicalAspect": 1.7581293498825206,
+     "actualUVResampleXY": [
+      1.0,
+      0.9145251089881906
+     ],
+     "oldFoilDesignPreserved": true
+    },
+    "emblem": {
+     "originalPhysicalSizeMm": [
+      20.394433031249743,
+      20.377998805045568
+     ],
+     "targetPhysicalSizeMm": [
+      15.16419254584069,
+      15.16419254584069
+     ],
+     "actualNewPhysicalSizeMm": [
+      15.170306039803926,
+      15.133523765181636
+     ],
+     "actualPhysicalAspect": 1.0024305161965594,
+     "actualUVResampleXY": [
+      0.9995970091870794,
+      0.9148938027855112
+     ],
+     "oldFoilDesignPreserved": true
+    },
+    "imprint": {
+     "originalPhysicalSizeMm": [
+      123.48410136729296,
+      31.00999818159108
+     ],
+     "targetPhysicalSizeMm": [
+      91.8530858848402,
+      23.066645784546846
+     ],
+     "actualNewPhysicalSizeMm": [
+      91.8530858848402,
+      24.1415736254088
+     ],
+     "actualPhysicalAspect": 3.8047679621085515,
+     "actualUVResampleXY": [
+      1.0,
+      0.9145251089881906
+     ],
+     "oldFoilDesignPreserved": true
+    }
+   },
+   "textures": {
+    "color": {
+     "path": "Placed-Moving-Covers/chapter-a2-04-color.png",
+     "sha256": "272d81591a8d55c579bb05f8a7fa2fcfd5917bec575435a5e5c5b8264b0713f3",
+     "bytes": 1141654,
+     "dimensions": [
+      1024,
+      1024
+     ]
+    },
+    "normal": {
+     "path": "Placed-Moving-Covers/chapter-a2-04-normal.png",
+     "sha256": "30f993f129ba1855bdeb98d4f3208b503a8f923037a1d3082103fab838b9fc07",
+     "bytes": 1865369,
+     "dimensions": [
+      1024,
+      1024
+     ]
+    },
+    "orm": {
+     "path": "Placed-Moving-Covers/chapter-a2-04-orm.png",
+     "sha256": "a9373b417a59534c87869ed74945fe177bffb91be977ff5cafd935d9d9017531",
+     "bytes": 1809001,
+     "dimensions": [
+      1024,
+      1024
+     ]
+    }
+   }
+  },
+  "chapter-a2-trial04": {
+   "node": "chapter-a2-trial04",
+   "sourceDonorMaterial": "V16 • special collection | Chapter cover • 09",
+   "newMaterialName": "Placed cover physical • chapter-a2-trial04",
+   "sourceCoverMaterialName": "Trial Cover physical • chapter-a2-trial04",
+   "sourceCropBox": null,
+   "sourceTrialTitleTilePreserved": true,
+   "newUVTransformGLTF": [
+    0.9765625,
+    0.9765625,
+    0.01171875,
+    0.01171875
+   ],
+   "actualScaleBefore": [
+    1.6559159614697272,
+    0.9730282689166848,
+    1.2820901328633882
+   ],
+   "actualScaleAfter": [
+    1.759378388017048,
+    0.9568003083369824,
+    1.0561949503664922
+   ],
+   "sourceUniformPhysicalTitleScale": 0.8238070969375706,
+   "sourceMmPerPixel": [
+    0.2506486196927023,
+    0.3016387565529744
+   ],
+   "fittedMmPerPixel": [
+    0.20648611174045428,
+    0.29660808888686235
+   ],
+   "fields": {
+    "act": {
+     "originalPhysicalSizeMm": [
+      36.84534709482724,
+      11.763911505566002
+     ],
+     "targetPhysicalSizeMm": [
+      30.353458425846778,
+      9.691193786030814
+     ],
+     "actualNewPhysicalSizeMm": [
+      30.353458425846778,
+      9.788066933266458
+     ],
+     "actualPhysicalAspect": 3.101067721828223,
+     "actualUVResampleXY": [
+      1.0,
+      0.8377794054515784
+     ],
+     "oldFoilDesignPreserved": true
+    },
+    "title": {
+     "originalPhysicalSizeMm": [
+      65.16864112010259,
+      34.99009576014503
+     ],
+     "targetPhysicalSizeMm": [
+      53.6863890525181,
+      28.825089209732674
+     ],
+     "actualNewPhysicalSizeMm": [
+      53.686389052518116,
+      29.06759271091251
+     ],
+     "actualPhysicalAspect": 1.8469499551080215,
+     "actualUVResampleXY": [
+      1.0,
+      0.8377794054515784
+     ],
+     "oldFoilDesignPreserved": true
+    },
+    "emblem": {
+     "originalPhysicalSizeMm": [
+      18.297349237567268,
+      13.875382801436823
+     ],
+     "targetPhysicalSizeMm": [
+      13.126293311065247,
+      13.126293311065247
+     ],
+     "actualNewPhysicalSizeMm": [
+      13.421597263129529,
+      13.050755911021943
+     ],
+     "actualPhysicalAspect": 1.0284153159124212,
+     "actualUVResampleXY": [
+      0.8708200063542177,
+      0.9620580594594197
+     ],
+     "oldFoilDesignPreserved": true
+    },
+    "imprint": {
+     "originalPhysicalSizeMm": [
+      110.78668990417442,
+      21.114712958708207
+     ],
+     "targetPhysicalSizeMm": [
+      91.26686138928079,
+      17.39445038518351
+     ],
+     "actualNewPhysicalSizeMm": [
+      91.26686138928079,
+      18.98291768875919
+     ],
+     "actualPhysicalAspect": 4.807841601890568,
+     "actualUVResampleXY": [
+      1.0,
+      0.8377794054515784
+     ],
+     "oldFoilDesignPreserved": true
+    }
+   },
+   "textures": {
+    "color": {
+     "path": "Placed-Moving-Covers/chapter-a2-trial04-color.png",
+     "sha256": "b4da8f5e271a109b1e66b279830dedc2d2ee79cfb9f1e30176a83ef4ca7c78b3",
+     "bytes": 1116867,
+     "dimensions": [
+      1024,
+      1024
+     ]
+    },
+    "normal": {
+     "path": "Placed-Moving-Covers/chapter-a2-trial04-normal.png",
+     "sha256": "f7f89eb15b9946f4793179965de4905f9216bad39e7786fa5facc7643ba882ae",
+     "bytes": 1863683,
+     "dimensions": [
+      1024,
+      1024
+     ]
+    },
+    "orm": {
+     "path": "Placed-Moving-Covers/chapter-a2-trial04-orm.png",
+     "sha256": "50198894f362d1fbfa4a89456f422fd4539d9d3fb98df6c5957e61b058688e55",
+     "bytes": 1802841,
+     "dimensions": [
+      1024,
+      1024
+     ]
+    }
+   }
+  },
+  "chapter-a1-05": {
+   "node": "chapter-a1-05",
+   "sourceDonorMaterial": "V16 • special collection | Chapter cover • 04",
+   "newMaterialName": "Placed cover physical • chapter-a1-05",
+   "sourceCoverMaterialName": "V16 • special collection | Chapter cover • 04",
+   "sourceCropBox": [
+    0,
+    1024,
+    1024,
+    2048
+   ],
+   "sourceTrialTitleTilePreserved": false,
+   "newUVTransformGLTF": [
+    0.9765625,
+    0.9765625,
+    0.01171875,
+    0.01171875
+   ],
+   "actualScaleBefore": [
+    1.4772727489471436,
+    1.3419355154037476,
+    1.3419355154037476
+   ],
+   "actualScaleAfter": [
+    1.555689828079407,
+    1.2706535671753334,
+    0.839419717969101
+   ],
+   "sourceUniformPhysicalTitleScale": 0.625529102057147,
+   "sourceMmPerPixel": [
+    0.26234839191949716,
+    0.4160000003816131
+   ],
+   "fittedMmPerPixel": [
+    0.16410655402353952,
+    0.39390259692977836
+   ],
+   "fields": {
+    "act": {
+     "originalPhysicalSizeMm": [
+      49.32149768086546,
+      17.47200001602775
+     ],
+     "targetPhysicalSizeMm": [
+      30.85203215642543,
+      10.929244481168295
+     ],
+     "actualNewPhysicalSizeMm": [
+      30.85203215642543,
+      11.029272714033795
+     ],
+     "actualPhysicalAspect": 2.79728618163271,
+     "actualUVResampleXY": [
+      1.0,
+      0.6606204394759883
+     ],
+     "oldFoilDesignPreserved": true
+    },
+    "title": {
+     "originalPhysicalSizeMm": [
+      99.16769214556993,
+      55.744000051136155
+     ],
+     "targetPhysicalSizeMm": [
+      62.03227742089794,
+      34.869494297060754
+     ],
+     "actualNewPhysicalSizeMm": [
+      62.03227742089794,
+      35.05733112675028
+     ],
+     "actualPhysicalAspect": 1.7694523635190416,
+     "actualUVResampleXY": [
+      1.0,
+      0.6606204394759883
+     ],
+     "oldFoilDesignPreserved": true
+    },
+    "emblem": {
+     "originalPhysicalSizeMm": [
+      20.200826177801282,
+      20.800000019080656
+     ],
+     "targetPhysicalSizeMm": [
+      12.822235617843221,
+      12.822235617843221
+     ],
+     "actualNewPhysicalSizeMm": [
+      12.964417767859622,
+      12.604883101752907
+     ],
+     "actualPhysicalAspect": 1.0285234431136228,
+     "actualUVResampleXY": [
+      1.0147220595929662,
+      0.6510358508821439
+     ],
+     "oldFoilDesignPreserved": true
+    },
+    "imprint": {
+     "originalPhysicalSizeMm": [
+      115.95798922841774,
+      29.12000002671292
+     ],
+     "targetPhysicalSizeMm": [
+      72.53509687840447,
+      18.21540746861383
+     ],
+     "actualNewPhysicalSizeMm": [
+      72.53509687840447,
+      19.695129846488918
+     ],
+     "actualPhysicalAspect": 3.682895083392173,
+     "actualUVResampleXY": [
+      1.0,
+      0.6606204394759883
+     ],
+     "oldFoilDesignPreserved": true
+    }
+   },
+   "textures": {
+    "color": {
+     "path": "Placed-Moving-Covers/chapter-a1-05-color.png",
+     "sha256": "cc63bc333c6d9500c10182a24099e52bdffd96ff2210262729e1fb9d2b552148",
+     "bytes": 1437702,
+     "dimensions": [
+      1024,
+      1024
+     ]
+    },
+    "normal": {
+     "path": "Placed-Moving-Covers/chapter-a1-05-normal.png",
+     "sha256": "f3197e3baca7f86e72e6c345f185dd8c05fcf88288ea97cb90be001ab55c5e87",
+     "bytes": 1873089,
+     "dimensions": [
+      1024,
+      1024
+     ]
+    },
+    "orm": {
+     "path": "Placed-Moving-Covers/chapter-a1-05-orm.png",
+     "sha256": "b2ae020247482c20a115eb26c6a76fcc93bea22430eb4f1423abbf5ea96429ce",
+     "bytes": 1809336,
+     "dimensions": [
+      1024,
+      1024
+     ]
+    }
+   }
+  },
+  "chapter-a1-trial05": {
+   "node": "chapter-a1-trial05",
+   "sourceDonorMaterial": "V16 • special collection | Chapter cover • 04",
+   "newMaterialName": "Placed cover physical • chapter-a1-trial05",
+   "sourceCoverMaterialName": "Trial Cover physical • chapter-a1-trial05",
+   "sourceCropBox": null,
+   "sourceTrialTitleTilePreserved": true,
+   "newUVTransformGLTF": [
+    0.9765625,
+    0.9765625,
+    0.01171875,
+    0.01171875
+   ],
+   "actualScaleBefore": [
+    0.7747877431833535,
+    1.0274020366634657,
+    1.3475195401356426
+   ],
+   "actualScaleAfter": [
+    1.2210218408424676,
+    1.1807234833480584,
+    0.9435360270197167
+   ],
+   "sourceUniformPhysicalTitleScale": 0.700202111299061,
+   "sourceMmPerPixel": [
+    0.2634400687489986,
+    0.3184946241738601
+   ],
+   "fittedMmPerPixel": [
+    0.1844612923388186,
+    0.3660242715728337
+   ],
+   "fields": {
+    "act": {
+     "originalPhysicalSizeMm": [
+      36.881609624859806,
+      11.784301094432823
+     ],
+     "targetPhysicalSizeMm": [
+      25.824580927434603,
+      8.251392506505697
+     ],
+     "actualNewPhysicalSizeMm": [
+      25.824580927434607,
+      8.418558246175175
+     ],
+     "actualPhysicalAspect": 3.06757762698471,
+     "actualUVResampleXY": [
+      1.0,
+      0.6092781971142092
+     ],
+     "oldFoilDesignPreserved": true
+    },
+    "title": {
+     "originalPhysicalSizeMm": [
+      65.06969698100266,
+      35.98989253164619
+     ],
+     "targetPhysicalSizeMm": [
+      45.5619392076882,
+      25.200198736084968
+     ],
+     "actualNewPhysicalSizeMm": [
+      45.5619392076882,
+      25.255674738525524
+     ],
+     "actualPhysicalAspect": 1.8040277949171986,
+     "actualUVResampleXY": [
+      1.0,
+      0.6092781971142092
+     ],
+     "oldFoilDesignPreserved": true
+    },
+    "emblem": {
+     "originalPhysicalSizeMm": [
+      20.284885293672893,
+      15.924731208693006
+     ],
+     "targetPhysicalSizeMm": [
+      12.584783521613977,
+      12.584783521613977
+     ],
+     "actualNewPhysicalSizeMm": [
+      12.727829171378485,
+      12.444825233476346
+     ],
+     "actualPhysicalAspect": 1.0227406920220032,
+     "actualUVResampleXY": [
+      0.886032754957302,
+      0.6876474867383094
+     ],
+     "oldFoilDesignPreserved": true
+    },
+    "imprint": {
+     "originalPhysicalSizeMm": [
+      116.44051038705739,
+      22.294623692170205
+     ],
+     "targetPhysicalSizeMm": [
+      81.53189121375782,
+      15.610742579875643
+     ],
+     "actualNewPhysicalSizeMm": [
+      81.347429921419,
+      17.203140763923184
+     ],
+     "actualPhysicalAspect": 4.728638278192388,
+     "actualUVResampleXY": [
+      1.0,
+      0.6092781971142092
+     ],
+     "oldFoilDesignPreserved": true
+    }
+   },
+   "textures": {
+    "color": {
+     "path": "Placed-Moving-Covers/chapter-a1-trial05-color.png",
+     "sha256": "1805a7e55d5601c7b16353fb215dcc67ed429a78e211b8dcf8b6d81816ba4591",
+     "bytes": 1424989,
+     "dimensions": [
+      1024,
+      1024
+     ]
+    },
+    "normal": {
+     "path": "Placed-Moving-Covers/chapter-a1-trial05-normal.png",
+     "sha256": "9a548d2bad3bbbac0b05f56f597179c517d9e3f170eb1fbbfd4be798c699037c",
+     "bytes": 1873667,
+     "dimensions": [
+      1024,
+      1024
+     ]
+    },
+    "orm": {
+     "path": "Placed-Moving-Covers/chapter-a1-trial05-orm.png",
+     "sha256": "2254d1e45fd29a57565c1e07c573b006f7f65c6004454d87baa3bbafab2aa432",
+     "bytes": 1803452,
+     "dimensions": [
+      1024,
+      1024
+     ]
+    }
+   }
+  },
+  "chapter-a1-ex": {
+   "node": "chapter-a1-ex",
+   "sourceDonorMaterial": "V16 • special collection | Chapter cover • 05",
+   "newMaterialName": "Placed cover physical • chapter-a1-ex",
+   "sourceCoverMaterialName": "V16 • special collection | Chapter cover • 05",
+   "sourceCropBox": [
+    1024,
+    1024,
+    2048,
+    2048
+   ],
+   "sourceTrialTitleTilePreserved": false,
+   "newUVTransformGLTF": [
+    0.9765625,
+    0.9765625,
+    0.01171875,
+    0.01171875
+   ],
+   "actualScaleBefore": [
+    1.5909091234207153,
+    1.35161292552948,
+    1.35161292552948
+   ],
+   "actualScaleAfter": [
+    1.6269076703733234,
+    1.194312016878883,
+    0.8932371546923649
+   ],
+   "sourceUniformPhysicalTitleScale": 0.6608675737119403,
+   "sourceMmPerPixel": [
+    0.2642403255894004,
+    0.41899999745284827
+   ],
+   "fittedMmPerPixel": [
+    0.17462786284912019,
+    0.37023671687226956
+   ],
+   "fields": {
+    "act": {
+     "originalPhysicalSizeMm": [
+      49.67718121080728,
+      17.597999893019626
+     ],
+     "targetPhysicalSizeMm": [
+      32.830038215634595,
+      11.629947491482865
+     ],
+     "actualNewPhysicalSizeMm": [
+      32.65541035278547,
+      11.847574939912626
+     ],
+     "actualPhysicalAspect": 2.7562948973443087,
+     "actualUVResampleXY": [
+      1.0,
+      0.7479093754969305
+     ],
+     "oldFoilDesignPreserved": true
+    },
+    "title": {
+     "originalPhysicalSizeMm": [
+      79.27209767682012,
+      56.14599965868167
+     ],
+     "targetPhysicalSizeMm": [
+      52.388358854736055,
+      37.10507056806438
+     ],
+     "actualNewPhysicalSizeMm": [
+      52.388358854736055,
+      37.02367168722696
+     ],
+     "actualPhysicalAspect": 1.4149963109361154,
+     "actualUVResampleXY": [
+      1.0,
+      0.7479093754969305
+     ],
+     "oldFoilDesignPreserved": true
+    },
+    "emblem": {
+     "originalPhysicalSizeMm": [
+      14.533217907417022,
+      20.111999877736718
+     ],
+     "targetPhysicalSizeMm": [
+      9.604532456701609,
+      13.291368561694703
+     ],
+     "actualNewPhysicalSizeMm": [
+      9.60453245670161,
+      13.328521807401703
+     ],
+     "actualPhysicalAspect": 0.7205999731619108,
+     "actualUVResampleXY": [
+      1.0,
+      0.7479093754969305
+     ],
+     "oldFoilDesignPreserved": true
+    },
+    "imprint": {
+     "originalPhysicalSizeMm": [
+      116.79422391051499,
+      29.329999821699378
+     ],
+     "targetPhysicalSizeMm": [
+      77.18551537931111,
+      19.383245819138107
+     ],
+     "actualNewPhysicalSizeMm": [
+      77.010887516462,
+      21.473729578591634
+     ],
+     "actualPhysicalAspect": 3.586283753579466,
+     "actualUVResampleXY": [
+      1.0,
+      0.7479093754969305
+     ],
+     "oldFoilDesignPreserved": true
+    }
+   },
+   "textures": {
+    "color": {
+     "path": "Placed-Moving-Covers/chapter-a1-ex-color.png",
+     "sha256": "8987bf5e5de6fa53da1988eebc87756a88353fa6aadbaf53f51735e7a64121f9",
+     "bytes": 1349242,
+     "dimensions": [
+      1024,
+      1024
+     ]
+    },
+    "normal": {
+     "path": "Placed-Moving-Covers/chapter-a1-ex-normal.png",
+     "sha256": "553096bee7814671a21687ad4154b2623708a47c0441ffa499ace5aa23b35afe",
+     "bytes": 1884103,
+     "dimensions": [
+      1024,
+      1024
+     ]
+    },
+    "orm": {
+     "path": "Placed-Moving-Covers/chapter-a1-ex-orm.png",
+     "sha256": "babfcbc03518dbb94e5aab9f417336d542ee75407a78dc95dd827674914c9525",
+     "bytes": 1813590,
+     "dimensions": [
+      1024,
+      1024
+     ]
+    }
+   }
+  },
+  "chapter-a2-05": {
+   "node": "chapter-a2-05",
+   "sourceDonorMaterial": "V16 • special collection | Chapter cover • 10",
+   "newMaterialName": "Placed cover physical • chapter-a2-05",
+   "sourceCoverMaterialName": "V16 • special collection | Chapter cover • 10",
+   "sourceCropBox": [
+    2048,
+    2048,
+    3072,
+    3072
+   ],
+   "sourceTrialTitleTilePreserved": false,
+   "newUVTransformGLTF": [
+    0.9765625,
+    0.9765625,
+    0.01171875,
+    0.01171875
+   ],
+   "actualScaleBefore": [
+    2.1818182468414307,
+    1.3419355154037476,
+    1.3419355154037476
+   ],
+   "actualScaleAfter": [
+    1.8589350863686331,
+    1.2737413044211576,
+    1.1041567367805225
+   ],
+   "sourceUniformPhysicalTitleScale": 0.8228090874011299,
+   "sourceMmPerPixel": [
+    0.26234839191949716,
+    0.4160000003816131
+   ],
+   "fittedMmPerPixel": [
+    0.21586264093643542,
+    0.3948597954543697
+   ],
+   "fields": {
+    "act": {
+     "originalPhysicalSizeMm": [
+      49.32149768086546,
+      17.47200001602775
+     ],
+     "targetPhysicalSizeMm": [
+      40.582176496049854,
+      14.37612038826032
+     ],
+     "actualNewPhysicalSizeMm": [
+      40.58217649604986,
+      15.004672227266049
+     ],
+     "actualPhysicalAspect": 2.7046359881360904,
+     "actualUVResampleXY": [
+      1.0,
+      0.8668610595793612
+     ],
+     "oldFoilDesignPreserved": true
+    },
+    "title": {
+     "originalPhysicalSizeMm": [
+      99.16769214556993,
+      55.744000051136155
+     ],
+     "targetPhysicalSizeMm": [
+      81.5960782739726,
+      45.86666981016388
+     ],
+     "actualNewPhysicalSizeMm": [
+      81.5960782739726,
+      45.803736272706885
+     ],
+     "actualPhysicalAspect": 1.7814284360595563,
+     "actualUVResampleXY": [
+      1.0,
+      0.8668610595793612
+     ],
+     "oldFoilDesignPreserved": true
+    },
+    "emblem": {
+     "originalPhysicalSizeMm": [
+      20.200826177801282,
+      20.800000019080656
+     ],
+     "targetPhysicalSizeMm": [
+      16.866124937215144,
+      16.866124937215144
+     ],
+     "actualNewPhysicalSizeMm": [
+      17.0531486339784,
+      16.58411140908353
+     ],
+     "actualPhysicalAspect": 1.0282823247700787,
+     "actualUVResampleXY": [
+      1.014722059592966,
+      0.8542842361454955
+     ],
+     "oldFoilDesignPreserved": true
+    },
+    "imprint": {
+     "originalPhysicalSizeMm": [
+      115.95798922841774,
+      29.53600002709453
+     ],
+     "targetPhysicalSizeMm": [
+      95.41128729390445,
+      24.3024892277734
+     ],
+     "actualNewPhysicalSizeMm": [
+      95.41128729390445,
+      26.0607464999884
+     ],
+     "actualPhysicalAspect": 3.661111061954688,
+     "actualUVResampleXY": [
+      1.0,
+      0.8668610595793612
+     ],
+     "oldFoilDesignPreserved": true
+    }
+   },
+   "textures": {
+    "color": {
+     "path": "Placed-Moving-Covers/chapter-a2-05-color.png",
+     "sha256": "c8cc1d5f43025773b681c831fb9fe803bc9d198a1283917a9106518aa4a2ced7",
+     "bytes": 1460980,
+     "dimensions": [
+      1024,
+      1024
+     ]
+    },
+    "normal": {
+     "path": "Placed-Moving-Covers/chapter-a2-05-normal.png",
+     "sha256": "d8f5e84c7a068bc3c4476afb3c0329b434277cd73ba6d03a9dfa5fa8dc5de810",
+     "bytes": 1882948,
+     "dimensions": [
+      1024,
+      1024
+     ]
+    },
+    "orm": {
+     "path": "Placed-Moving-Covers/chapter-a2-05-orm.png",
+     "sha256": "5387193bdafeb8fe4fdd96a841f24727f2ebd1a264faef7dff6034cfb3ce4d1b",
+     "bytes": 1814081,
+     "dimensions": [
+      1024,
+      1024
+     ]
+    }
+   }
+  },
+  "chapter-a2-trial05": {
+   "node": "chapter-a2-trial05",
+   "sourceDonorMaterial": "V16 • special collection | Chapter cover • 10",
+   "newMaterialName": "Placed cover physical • chapter-a2-trial05",
+   "sourceCoverMaterialName": "Trial Cover physical • chapter-a2-trial05",
+   "sourceCropBox": null,
+   "sourceTrialTitleTilePreserved": true,
+   "newUVTransformGLTF": [
+    0.9765625,
+    0.9765625,
+    0.01171875,
+    0.01171875
+   ],
+   "actualScaleBefore": [
+    0.9968640170750941,
+    1.064878431005601,
+    1.4105121873570592
+   ],
+   "actualScaleAfter": [
+    1.3906266178844828,
+    1.0191778136491623,
+    1.2911218684383914
+   ],
+   "sourceUniformPhysicalTitleScale": 0.9153567618991121,
+   "sourceMmPerPixel": [
+    0.2757551312177929,
+    0.33011230615758724
+   ],
+   "fittedMmPerPixel": [
+    0.25241432398858366,
+    0.3159451150969956
+   ],
+   "fields": {
+    "act": {
+     "originalPhysicalSizeMm": [
+      36.67543245196645,
+      11.88404302167314
+     ],
+     "targetPhysicalSizeMm": [
+      33.57110509048162,
+      10.878139138588464
+     ],
+     "actualNewPhysicalSizeMm": [
+      33.57110509048162,
+      11.374024143491841
+     ],
+     "actualPhysicalAspect": 2.951559155049872,
+     "actualUVResampleXY": [
+      1.0,
+      0.9564019735981378
+     ],
+     "oldFoilDesignPreserved": true
+    },
+    "title": {
+     "originalPhysicalSizeMm": [
+      65.07821096739912,
+      36.64246598349219
+     ],
+     "targetPhysicalSizeMm": [
+      59.56978046130574,
+      33.54092901064777
+     ],
+     "actualNewPhysicalSizeMm": [
+      59.56978046130574,
+      33.806127315378525
+     ],
+     "actualPhysicalAspect": 1.7621001040899245,
+     "actualUVResampleXY": [
+      1.0,
+      0.9564019735981378
+     ],
+     "oldFoilDesignPreserved": true
+    },
+    "emblem": {
+     "originalPhysicalSizeMm": [
+      21.233145103770052,
+      16.505615307879363
+     ],
+     "targetPhysicalSizeMm": [
+      17.136156404210368,
+      17.136156404210368
+     ],
+     "actualNewPhysicalSizeMm": [
+      17.416588355212273,
+      17.06103621523776
+     ],
+     "actualPhysicalAspect": 1.0208400085134899,
+     "actualUVResampleXY": [
+      0.8816753433494975,
+      1.0847552682654735
+     ],
+     "oldFoilDesignPreserved": true
+    },
+    "imprint": {
+     "originalPhysicalSizeMm": [
+      121.88376799826446,
+      23.437973737188695
+     ],
+     "targetPhysicalSizeMm": [
+      111.56713120295397,
+      21.454107745549475
+     ],
+     "actualNewPhysicalSizeMm": [
+      111.56713120295397,
+      21.800212941692696
+     ],
+     "actualPhysicalAspect": 5.11770832245326,
+     "actualUVResampleXY": [
+      1.0,
+      0.9564019735981378
+     ],
+     "oldFoilDesignPreserved": true
+    }
+   },
+   "textures": {
+    "color": {
+     "path": "Placed-Moving-Covers/chapter-a2-trial05-color.png",
+     "sha256": "28fde508dbf11b881b13351721165db33e583a30929083cd9e96be7b089b2b82",
+     "bytes": 1448033,
+     "dimensions": [
+      1024,
+      1024
+     ]
+    },
+    "normal": {
+     "path": "Placed-Moving-Covers/chapter-a2-trial05-normal.png",
+     "sha256": "0e60871385e1c4f5d01e49303781f453b59850f788d8c35abe5da0d07b7d73ad",
+     "bytes": 1880421,
+     "dimensions": [
+      1024,
+      1024
+     ]
+    },
+    "orm": {
+     "path": "Placed-Moving-Covers/chapter-a2-trial05-orm.png",
+     "sha256": "3da5a014a419c6e86269e93da9c695b8777b73118fe49b5f9c5489287c348697",
+     "bytes": 1807864,
+     "dimensions": [
+      1024,
+      1024
+     ]
+    }
+   }
+  },
+  "chapter-a2-trial06": {
+   "node": "chapter-a2-trial06",
+   "sourceDonorMaterial": "V16 • special collection | Chapter cover • 11",
+   "newMaterialName": "Placed cover physical • chapter-a2-trial06",
+   "sourceCoverMaterialName": "Trial Cover physical • chapter-a2-trial06",
+   "sourceCropBox": null,
+   "sourceTrialTitleTilePreserved": true,
+   "newUVTransformGLTF": [
+    0.9765625,
+    0.9765625,
+    0.01171875,
+    0.01171875
+   ],
+   "actualScaleBefore": [
+    1.2900574652211652,
+    1.1451032021859386,
+    0.9601555945583822
+   ],
+   "actualScaleAfter": [
+    1.2025217594171123,
+    1.1610777811571724,
+    0.9497559221444377
+   ],
+   "sourceUniformPhysicalTitleScale": 0.9891687634036774,
+   "sourceMmPerPixel": [
+    0.18771041777600814,
+    0.35498198466191855
+   ],
+   "fittedMmPerPixel": [
+    0.18567728182948165,
+    0.3599341040311789
+   ],
+   "fields": {
+    "act": {
+     "originalPhysicalSizeMm": [
+      36.791241884097595,
+      11.714405493843312
+     ],
+     "targetPhysicalSizeMm": [
+      36.3927472385784,
+      11.587523996354234
+     ],
+     "actualNewPhysicalSizeMm": [
+      36.3927472385784,
+      11.877825433028905
+     ],
+     "actualPhysicalAspect": 3.0639233960603907,
+     "actualUVResampleXY": [
+      1.0,
+      0.9755593784138784
+     ],
+     "oldFoilDesignPreserved": true
+    },
+    "title": {
+     "originalPhysicalSizeMm": [
+      65.13551496827482,
+      37.98307235882528
+     ],
+     "targetPhysicalSizeMm": [
+      64.43001679483012,
+      37.57166871545161
+     ],
+     "actualNewPhysicalSizeMm": [
+      64.43001679483014,
+      37.793080923273784
+     ],
+     "actualPhysicalAspect": 1.704809854630104,
+     "actualUVResampleXY": [
+      1.0,
+      0.9755593784138784
+     ],
+     "oldFoilDesignPreserved": true
+    },
+    "emblem": {
+     "originalPhysicalSizeMm": [
+      14.453702168752626,
+      17.394117248434007
+     ],
+     "targetPhysicalSizeMm": [
+      15.684155549051114,
+      15.684155549051114
+     ],
+     "actualNewPhysicalSizeMm": [
+      15.78256895550594,
+      15.477166473340693
+     ],
+     "actualPhysicalAspect": 1.019732454431585,
+     "actualUVResampleXY": [
+      1.0970126759660312,
+      0.8892872432442943
+     ],
+     "oldFoilDesignPreserved": true
+    },
+    "imprint": {
+     "originalPhysicalSizeMm": [
+      82.9680046569956,
+      24.8487389263343
+     ],
+     "targetPhysicalSizeMm": [
+      82.06935856863089,
+      24.579596355902922
+     ],
+     "actualNewPhysicalSizeMm": [
+      82.06935856863089,
+      25.195387282182526
+     ],
+     "actualPhysicalAspect": 3.257316811584319,
+     "actualUVResampleXY": [
+      1.0,
+      0.9755593784138784
+     ],
+     "oldFoilDesignPreserved": true
+    }
+   },
+   "textures": {
+    "color": {
+     "path": "Placed-Moving-Covers/chapter-a2-trial06-color.png",
+     "sha256": "627c0cac054107d8ace9e5d9b9abbe73d4fef13f3ecb3f9573cddad582cb0889",
+     "bytes": 1256097,
+     "dimensions": [
+      1024,
+      1024
+     ]
+    },
+    "normal": {
+     "path": "Placed-Moving-Covers/chapter-a2-trial06-normal.png",
+     "sha256": "22974292d17e48146807659172758c5bb324eb78ce29a9a129bbe431b32edb01",
+     "bytes": 1830727,
+     "dimensions": [
+      1024,
+      1024
+     ]
+    },
+    "orm": {
+     "path": "Placed-Moving-Covers/chapter-a2-trial06-orm.png",
+     "sha256": "04fd856d612a920fc0df894c2275164ab4544b37517d8ec04d052b21d8eb3d74",
+     "bytes": 1820877,
+     "dimensions": [
+      1024,
+      1024
+     ]
+    }
+   }
+  },
+  "chapter-a2-ex": {
+   "node": "chapter-a2-ex",
+   "sourceDonorMaterial": "V16 • special collection | Chapter cover • 12",
+   "newMaterialName": "Placed cover physical • chapter-a2-ex",
+   "sourceCoverMaterialName": "V16 • special collection | Chapter cover • 12",
+   "sourceCropBox": [
+    0,
+    3072,
+    1024,
+    4096
+   ],
+   "sourceTrialTitleTilePreserved": false,
+   "newUVTransformGLTF": [
+    0.9765625,
+    0.9765625,
+    0.01171875,
+    0.01171875
+   ],
+   "actualScaleBefore": [
+    1.454545497894287,
+    1.3935483694076538,
+    1.3935483694076538
+   ],
+   "actualScaleAfter": [
+    1.4081336653173964,
+    1.2328094341743496,
+    1.4021569807957401
+   ],
+   "sourceUniformPhysicalTitleScale": 0.8846549292712182,
+   "sourceMmPerPixel": [
+    0.27243870482564797,
+    0.43199998476153406
+   ],
+   "fittedMmPerPixel": [
+    0.2741216883434102,
+    0.3821709159643823
+   ],
+   "fields": {
+    "act": {
+     "originalPhysicalSizeMm": [
+      51.218476507221816,
+      18.575999344745966
+     ],
+     "targetPhysicalSizeMm": [
+      45.31067771187587,
+      16.43334938646844
+     ],
+     "actualNewPhysicalSizeMm": [
+      45.5042002650061,
+      16.051178470504055
+     ],
+     "actualPhysicalAspect": 2.834944508817559,
+     "actualUVResampleXY": [
+      0.8792235470487164,
+      1.0
+     ],
+     "oldFoilDesignPreserved": true
+    },
+    "title": {
+     "originalPhysicalSizeMm": [
+      81.73161144769439,
+      57.88799795804557
+     ],
+     "targetPhysicalSizeMm": [
+      72.30427294448278,
+      51.21090273922723
+     ],
+     "actualNewPhysicalSizeMm": [
+      72.3681257226603,
+      51.21090273922723
+     ],
+     "actualPhysicalAspect": 1.4131390358644618,
+     "actualUVResampleXY": [
+      0.8792235470487164,
+      1.0
+     ],
+     "oldFoilDesignPreserved": true
+    },
+    "emblem": {
+     "originalPhysicalSizeMm": [
+      14.71169006058499,
+      19.871999299030566
+     ],
+     "targetPhysicalSizeMm": [
+      13.014769130006899,
+      17.579862134361584
+     ],
+     "actualNewPhysicalSizeMm": [
+      13.15784104048369,
+      17.579862134361587
+     ],
+     "actualPhysicalAspect": 0.7484609913274225,
+     "actualUVResampleXY": [
+      0.8792235470487164,
+      1.0
+     ],
+     "oldFoilDesignPreserved": true
+    },
+    "imprint": {
+     "originalPhysicalSizeMm": [
+      120.4179075329364,
+      30.67199891806892
+     ],
+     "targetPhysicalSizeMm": [
+      106.52829547153794,
+      27.134135033471143
+     ],
+     "actualNewPhysicalSizeMm": [
+      106.35921507724316,
+      26.75196411750676
+     ],
+     "actualPhysicalAspect": 3.975753503932095,
+     "actualUVResampleXY": [
+      0.8792235470487164,
+      1.0
+     ],
+     "oldFoilDesignPreserved": true
+    }
+   },
+   "textures": {
+    "color": {
+     "path": "Placed-Moving-Covers/chapter-a2-ex-color.png",
+     "sha256": "589158646555627b61a6fc5dc8f9909b740946bb688d910228ef34bf6b8484f1",
+     "bytes": 1417144,
+     "dimensions": [
+      1024,
+      1024
+     ]
+    },
+    "normal": {
+     "path": "Placed-Moving-Covers/chapter-a2-ex-normal.png",
+     "sha256": "36cbdc8bf39fc4cefe9b7d5e3aeb3ed1dcea7da5047fe88133886a3907b3d37f",
+     "bytes": 1849070,
+     "dimensions": [
+      1024,
+      1024
+     ]
+    },
+    "orm": {
+     "path": "Placed-Moving-Covers/chapter-a2-ex-orm.png",
+     "sha256": "171cd017bb1c5b0f4e1dfa2813878c31894aa8b1dda488d14a73eeef70793a9e",
+     "bytes": 1821375,
+     "dimensions": [
+      1024,
+      1024
+     ]
+    }
+   }
+  }
+ }
+}

@@ -259,7 +259,7 @@
       "normal": 0.6
     }
   },
-  "asset": "split-exact/room-overview-mobile.gltf",
+  "asset": "split-exact/room-overview-mobile-row23.gltf",
   "nearTextureStageManifest": "split-exact/stage-textures-mobile.json",
   "nearTextureRadius": 4.0,
   "nearTextureFrustum": true,
@@ -371,7 +371,9 @@
     "twigErrorMeters": 0.005
   },
   "expandedTrials": true,
-  "mobileStartupAsset": "split-exact/room-overview-v33-mobile-raw.gltf",
+  "mobileStartupAsset": "split-exact/room-overview-v33-mobile-raw-row23.gltf",
   "mobileStartupRawAsset": "split-exact/room-overview-v33-mobile-raw.gltf",
-  "motionPixelRatioFloor": 0.45
+  "motionPixelRatioFloor": 0.45,
+  "rowPlacement": true,
+  "repairShelfJoints": true
 }
