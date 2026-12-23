@@ -22,7 +22,7 @@ window.addEventListener('unhandledrejection',e=>bootError(e.reason));
 bootStage('configuration','Preparing library…');
 const qp=new URLSearchParams(location.search);
 const manual=qp.get('manual')==='1';
-const configURL= new URL(qp.get('config')||'./baseline.json?v=row406',location.href);
+const configURL= new URL(qp.get('config')||'./baseline.json?v=row406-contig1',location.href);
 const json=async(url)=>{const r=await fetch(url);if(!r.ok)throw Error('HTTP '+r.status+' '+url);return r.json()};
 const relative=(p,b=configURL)=>new URL(p,b).href;
 
@@ -145,7 +145,7 @@ bootStage('color','Preparing original room colour…');
 const nativeColorAudit=config.nativeColorLUT?await applyNativeAgX(loaded,renderer,manifest,nodeGPU):{mode:'Three.js AgX approximation',native:false};
 bootStage('shelves','Preparing physical bookshelves…');
 let rowNavigation=null,authoredSpineRepair=null;
-if(config.fileRowPlacement){const source=await json(relative('./content/routes-individual-runtime.json'));const nav=await json(relative('./file-row-navigation-data.json'));const {createPhysicalFileNavigation}=await import('./file-row-navigation.mjs?v=row406');rowNavigation=createPhysicalFileNavigation(nav,source,await json(relative('./row-navigation-data.json')));const {promotePhysicalFiles}=await import('./row406-runtime/file-promotions.mjs?v=row406');trialPromotions=await promotePhysicalFiles(loaded,manifest,{ktxLoader,renderer,source,nav:rowNavigation});const {repairAuthoredSpineIrradiance}=await import('./spine-irradiance-repair/spine-irradiance-repair.mjs?v=row406');authoredSpineRepair=await repairAuthoredSpineIrradiance(loaded,{renderer});}
+if(config.fileRowPlacement){const source=await json(relative('./content/routes-individual-runtime.json'));const nav=await json(relative('./file-row-navigation-data.json?v=row406-contig1'));const {createPhysicalFileNavigation}=await import('./file-row-navigation.mjs?v=row406');rowNavigation=createPhysicalFileNavigation(nav,source,await json(relative('./row-navigation-data.json')));const {promotePhysicalFiles}=await import('./row406-runtime/file-promotions.mjs?v=row406-contig1');trialPromotions=await promotePhysicalFiles(loaded,manifest,{ktxLoader,renderer,source,nav:rowNavigation});const {repairAuthoredSpineIrradiance}=await import('./spine-irradiance-repair/spine-irradiance-repair.mjs?v=row406');authoredSpineRepair=await repairAuthoredSpineIrradiance(loaded,{renderer});}
 else if(config.rowPlacement){const {promoteActualRows}=await import('./row-runtime/row-promotions-cell.mjs');trialPromotions=await promoteActualRows(loaded,manifest,{ktxLoader,renderer,runtimeManifestURL:'./row-runtime-cell-manifest-hybrid.json'});const {createRowNavigation}=await import('./row-navigation.mjs');rowNavigation=createRowNavigation(await json(relative('./row-navigation-data.json')));const {repairAuthoredSpineIrradiance}=await import('./spine-irradiance-repair/spine-irradiance-repair.mjs?v=row23-motion');authoredSpineRepair=await repairAuthoredSpineIrradiance(loaded,{renderer});}
 else if(config.expandedTrials){const {promoteActualTrials}=await import('./trial-promotions.mjs');trialPromotions=await promoteActualTrials(loaded,manifest,{ktxLoader,renderer});}
 if(config.physicalVolumes&&config.nativeColorLUT&&!nodeGPU){const {createPhysicalVolumeRenderer}=await import(config.performanceMode?'./physical-volumes-v32.mjs':config.physicalVolumeMulti?'./physical-volumes-next.mjs':'./physical-volumes.mjs');composer=createPhysicalVolumeRenderer(renderer,scene,camera,manifest,config.physicalVolumes);resize();}

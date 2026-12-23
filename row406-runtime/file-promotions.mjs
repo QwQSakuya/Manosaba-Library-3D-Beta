@@ -4,8 +4,10 @@
  * Invisible individual geometry is raycastable. A moved or hidden route atomically
  * takes ownership of its exact source triangles, with no duplicate rendered faces. */
 import * as THREE from 'three';
+import {applyContiguousShelves} from './contiguous-shelves.mjs';
 const check=(v,m)=>{if(!v)throw Error('File donor promotion: '+m)};
-const json=async f=>{const r=await fetch(new URL(f,import.meta.url));check(r.ok,'missing '+f);return r.json()};
+const versioned=f=>{const u=new URL(f,import.meta.url);u.searchParams.set('v','row406-contig1');return u};
+const json=async f=>{const r=await fetch(versioned(f));check(r.ok,'missing '+f);return r.json()};
 const roles=['color','normal','orm'];
 const slots=['map','normalMap','roughnessMap','metalnessMap','aoMap','emissiveMap'];
 const collect=n=>{const m=[];n.traverse(o=>{if(o.isMesh)m.push(o)});return m};
@@ -37,18 +39,18 @@ export async function promotePhysicalFiles(root,manifest,{ktxLoader=null,rendere
  check(Object.keys(source).length===406&&Object.keys(plan.routes).length===406&&fitting.count===405&&fitting.sourceRigSHA256===oldRig.reusableArticulatedGLBSHA256,'source counts/rig mismatch');
  const loader=new THREE.TextureLoader(),anisotropy=Math.min(8,renderer?.capabilities?.getMaxAnisotropy?.()??4);
  function configure(t,role){t.colorSpace=role==='color'?THREE.SRGBColorSpace:THREE.NoColorSpace;t.flipY=false;t.wrapS=t.wrapT=THREE.ClampToEdgeWrapping;t.magFilter=THREE.LinearFilter;t.minFilter=THREE.LinearMipmapLinearFilter;t.generateMipmaps=!t.isCompressedTexture;t.anisotropy=anisotropy;t.channel=0;t.needsUpdate=true;return t}
- async function fileAtlas(r){const path=fitting.spineAtlas[r];let t;if(ktxLoader)try{t=await ktxLoader.loadAsync(new URL(path.replace(/\.jpg$/,'.ktx2'),import.meta.url).href)}catch{}return configure(t??await loader.loadAsync(new URL(path,import.meta.url).href),r)}
+ async function fileAtlas(r){const path=fitting.spineAtlas[r];let t;if(ktxLoader)try{t=await ktxLoader.loadAsync(versioned(path.replace(/\.jpg$/,'.ktx2')).href)}catch{}return configure(t??await loader.loadAsync(versioned(path).href),r)}
  async function archiveMap(kind,role){const path='../row-runtime/maps/archive'+kind+'/overview/'+role;let t;if(ktxLoader)try{t=await ktxLoader.loadAsync(new URL(path+'.ktx2',import.meta.url).href)}catch{}return configure(t??await loader.loadAsync(new URL(path+'.png',import.meta.url).href),role)}
  const [atlas,archiveSpine,archiveCover]=await Promise.all([Promise.all(roles.map(async r=>[r,await fileAtlas(r)])),Promise.all(roles.map(async r=>[r,await archiveMap('Spine',r)])),Promise.all(roles.map(async r=>[r,await archiveMap('Cover',r)]))].map(p=>p.then(Object.fromEntries)));
- root.updateMatrixWorld(true);const hero=root.getObjectByName('chapter-a1-01'),heroRoute=Object.values(plan.routes).find(v=>v.protectedHero);
+ const contiguous=await applyContiguousShelves(root);root.updateMatrixWorld(true);const hero=root.getObjectByName('chapter-a1-01'),heroRoute=Object.values(plan.routes).find(v=>v.protectedHero);
  check(hero&&heroRoute?.key==='act01-0101Adv02','protected source hero unavailable');
  const sourceMaterials=new Map(),archived=[],retiredCandidates=new Set();root.traverse(o=>{if(o.isMesh)for(const m of Array.isArray(o.material)?o.material:[o.material])if(m?.name&&!sourceMaterials.has(m.name))sourceMaterials.set(m.name,m)});
  for(const [name,r] of Object.entries(oldSpines.archiveRoots)){const node=root.getObjectByName(name);check(node,'missing original archive root '+name);let count=0;for(const o of collect(node)){const d=o.material,isSpine=d.name===r.sourceSpineMaterial,isCover=d.name===r.sourceCoverMaterial;if(!isSpine&&!isCover)continue;for(const k of slots)if(d[k]?.name)retiredCandidates.add(d[k].name);
   const m=clone(d);m.name=isSpine?r.neutralSpineMaterial:r.neutralCoverMaterial;useMaps(m,d,isSpine?archiveSpine:archiveCover);m.userData={...m.userData,actualNeutralArchive:name,trialAtlasOnly:true,actualRowDedicatedAtlas:true};o.material=m;
   if(isSpine){const g=o.geometry.clone(),uv=g.attributes.uv;const a=new Float32Array(uv.count*2);for(let i=0;i<uv.count;i++){a[2*i]=uv.getX(i);a[2*i+1]=uv.getY(i)*2}g.setAttribute('uv',new THREE.BufferAttribute(a,2));o.geometry=g;}count++;
  }check(count===2,'neutralized actual authored spine and cover '+name+' count '+count);node.name='archived-neutral-'+name;node.userData.nonselectableArchive=true;delete node.userData.routeKey;manifest.receiverLinks[node.name]=[...(manifest.receiverLinks[name]??[])];archived.push(node.name)}
- const oldAnchors=manifest.anchors,heroAnchor=oldAnchors['act01-ch01'];manifest.anchors={};manifest.anchors[heroRoute.key]={...heroAnchor,actualPhysicalSourceId:heroRoute.donorId,actualRowSourceGroup:heroRoute.sourceGroup};hero.userData.routeKey=heroRoute.key;hero.userData.actualRowVolume=true;
- const rigManifest={...oldRig,actualActiveRouteCount:406,routes:{'chapter-a1-01':{...oldRig.routes['chapter-a1-01'],routeKey:heroRoute.key,title:source[heroRoute.key].title}}};
+ const oldAnchors=manifest.anchors,heroAnchor=oldAnchors['act01-ch01'],heroDX=contiguous.heroWorldXOffset,heroShift=a=>a?[a[0]+heroDX,a[1],a[2]]:a;manifest.anchors={};manifest.anchors[heroRoute.key]={...heroAnchor,position:heroShift(heroAnchor.position),pivot:heroShift(heroAnchor.pivot),actualPhysicalSourceId:heroRoute.donorId,actualRowSourceGroup:heroRoute.sourceGroup};hero.userData.routeKey=heroRoute.key;hero.userData.actualRowVolume=true;
+ const rigManifest={...oldRig,actualActiveRouteCount:406,routes:{'chapter-a1-01':{...oldRig.routes['chapter-a1-01'],restPositionWebMeters:heroShift(oldRig.routes['chapter-a1-01'].restPositionWebMeters),closedWebBounds:oldRig.routes['chapter-a1-01'].closedWebBounds.map(heroShift),routeKey:heroRoute.key,title:source[heroRoute.key].title}}};
  const byKey=new Map(),byNode=new Map(),sourceGroups=new Map(),sourceStates=new Map(),spineGroups=new Map(),allSourceMaterials=new Map(),rigMaterials=new Map();
  function getState(mesh){let s=sourceStates.get(mesh);if(!s){s={mesh,original:mesh.geometry.index.array,owners:new Map(),spines:new Set()};sourceStates.set(mesh,s)}return s}
  function rebuildSource(s,active){const from=s.original,indices=new from.constructor(from.length);let off=0;for(let i=0;i<from.length/3;i++){if(s.spines.has(i)||active.has(s.owners.get(i)))continue;indices[off++]=from[i*3];indices[off++]=from[i*3+1];indices[off++]=from[i*3+2]}s.mesh.geometry.setIndex(new THREE.BufferAttribute(indices.slice(0,off),1))}
@@ -84,7 +86,7 @@ export async function promotePhysicalFiles(root,manifest,{ktxLoader=null,rendere
  const batches=new Map();for(const [group,s] of spineGroups)batches.set(group,mergeSpine(s.records,s.m,root,group));
  let active=new Set();for(const s of sourceStates.values())rebuildSource(s,active);root.updateMatrixWorld(true);
  const stillUsed=new Set();root.traverse(o=>{if(o.isMesh)for(const m of Array.isArray(o.material)?o.material:[o.material])for(const k of slots)if(m[k]?.name)stillUsed.add(m[k].name)});
- const audit={actualActiveBooks:406,sourceDonorVolumes:405,approvedHeroUnchanged:true,sourceDonorTriangles:405*268,sourceSpineTriangles:405*24,sourceTrianglesRemoved:405*24,sourceTrianglesInserted:405*24,additionalRestTriangles:0,additionalRestDrawCalls:batches.size,sourceUV1Preserved:true,archiveNeutralized:archived,retiredOriginalMapNames:[...retiredCandidates].filter(n=>!stillUsed.has(n)),actualBatchCount:batches.size,activeProxyBooks:0,membershipUpdates:0,selectedCover:{loaded:0,released:0},highFamilyLoads:0,highFamily:null,maxSourceGeometryBoundsErrorMM:Math.max(...[...byKey.values()].map(r=>r.boundsError))*1000,maxRigFitExcessMM:fitting.maxFitExcessMM};
+ const audit={contiguousShelves:contiguous,actualActiveBooks:406,sourceDonorVolumes:405,approvedHeroUnchanged:true,sourceDonorTriangles:405*268,sourceSpineTriangles:405*24,sourceTrianglesRemoved:405*24,sourceTrianglesInserted:405*24,additionalRestTriangles:0,additionalRestDrawCalls:batches.size,sourceUV1Preserved:true,archiveNeutralized:archived,retiredOriginalMapNames:[...retiredCandidates].filter(n=>!stillUsed.has(n)),actualBatchCount:batches.size,activeProxyBooks:0,membershipUpdates:0,selectedCover:{loaded:0,released:0},highFamilyLoads:0,highFamily:null,maxSourceGeometryBoundsErrorMM:Math.max(...[...byKey.values()].map(r=>r.boundsError))*1000,maxRigFitExcessMM:fitting.maxFitExcessMM};
  function syncDynamic(){const next=new Set();for(const rec of byKey.values()){const n=rec.node,changed=!n.visible||n.position.distanceToSquared(rec.home)>1e-12||1-Math.abs(n.quaternion.dot(rec.homeQ))>1e-12||n.scale.distanceToSquared(new THREE.Vector3(1,1,1))>1e-12;if(changed){next.add(rec.key);if(active.has(rec.key))for(const o of rec.parts)o.visible=n.visible}}
  const changed=[...next].filter(k=>!active.has(k)).concat([...active].filter(k=>!next.has(k)));
  if(!changed.length)return false;const states=new Set(),groups=new Set();for(const key of changed){const r=byKey.get(key);for(const o of r.parts)o.visible=next.has(key)&&r.node.visible;for(const s of r.states)states.add(s);groups.add(r.source.sourceGroup)}
@@ -94,7 +96,7 @@ export async function promotePhysicalFiles(root,manifest,{ktxLoader=null,rendere
  function dropHigh(){if(!high)return;const {rec,material,texture}=high; if(rec.spine.material===material)rec.spine.material=rec.spineMaterial;material.dispose();texture.dispose();rigMaterials.delete(rec.key);high=null;audit.highFamily=null;audit.selectedCover.released++}
  async function ensureRowAtlasForNode(n){const r=record(n);if(!r){wanted=null;dropHigh();return true;}wanted=r.key;if(high?.rec===r)return true;
   // Moving/selected spine only: source-sized title cell. The static batch keeps the overview map.
-  const load=pending.get(r.key)??loader.loadAsync(new URL(r.fit.cellFile,import.meta.url).href).then(t=>configure(t,'color'));
+  const load=pending.get(r.key)??loader.loadAsync(versioned(r.fit.cellFile).href).then(t=>configure(t,'color'));
   pending.set(r.key,load);let tex;try{tex=await load}finally{if(pending.get(r.key)===load)pending.delete(r.key)}
   if(wanted!==r.key){if(high?.texture!==tex)tex.dispose();return false}if(high?.rec===r)return true;dropHigh();
   const [sx,sy,ox,oy]=r.fit.spineUVTransformGLTF;tex.repeat.set(1/sx,1/sy);tex.offset.set(-ox/sx,-oy/sy);tex.updateMatrix();
