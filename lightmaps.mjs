@@ -1,7 +1,7 @@
 import * as THREE from 'three';
 // No camera projection: baked irradiance is sampled from each surface's second UV
 // set. Original baseColor/normal/roughness/metallic/ao remain PBR independent.
-export async function attachLightmaps(root, entries, baseURL, renderer, nodeGPU, realLights,ktxLoader=null){
+export async function attachLightmaps(root, entries, baseURL, renderer, nodeGPU, realLights,ktxLoader=null,onProgress=null){
   const loader=new THREE.TextureLoader(),cache=new Map(),records=[],matched=new Map(),allClones=[];
   async function texture(entry){
     const url=new URL(entry.texture,baseURL).href;
@@ -20,6 +20,7 @@ export async function attachLightmaps(root, entries, baseURL, renderer, nodeGPU,
     cache.set(key,t);
     return t;
   }
+  const total=entries?.length??0;let loaded=0;onProgress?.({loaded,total});
   for(const entry of entries??[]){
     if(!entry.texture)throw Error('Lightmap entry lacks irradiance texture');
     if(!entry.materials?.length&&!entry.meshes?.length&&!entry.all)throw Error('Lightmap entry lacks explicit receiver selection');
@@ -94,6 +95,7 @@ export async function attachLightmaps(root, entries, baseURL, renderer, nodeGPU,
       }else o.material=clone;
     }
     records.push({texture:entry.texture,dimensions:[t.image.width,t.image.height],receiverSlots:selected.length,uv:uvName,includesDirect:!!entry.includesDirect,intensity:entry.intensity??1});
+    onProgress?.({loaded:++loaded,total});
   }
   return {records,setActive(active){if(nodeGPU&&!active)throw Error('Node baked model comparison uses a separate raw config');for(const {clone,blend,intensity} of allClones){blend.value=active?1:0;clone.lightMapIntensity=active?intensity:0;}}};
 }

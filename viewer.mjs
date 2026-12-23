@@ -1,20 +1,36 @@
 import * as THREE from 'three';
 import { GLTFLoader } from 'three/addons/loaders/GLTFLoader.js';
-import { attachLightmaps } from './lightmaps.mjs';
+import { attachLightmaps } from './lightmaps.mjs?v=hotfix1';
 import {buildSourceLights,assignSourceLightMasks} from './source-lights.mjs';
 import {applyNativeAgX,getNativeLUT} from './native-agx.mjs';
-import {createLibraryMechanics} from './mechanics.mjs';
+import {createLibraryMechanics} from './mechanics.mjs?v=hotfix1';
+import {createCameraSafety,angleAround,dollyStep} from './camera-safety.mjs?v=hotfix1';
+import {shelfDollyStep,boundShelfPanDelta} from './continuous-camera-path.mjs?v=hotfix1';
+import {createMotionQualityController} from './motion-quality-controller.mjs?v=hotfix1';
 
 const stage=document.getElementById('stage'), status=document.getElementById('status'),
       buttons=document.getElementById('buttons'), stats=document.getElementById('stats');
+// Network progress from FileLoader can be decoded bytes divided by an
+// encoded HTTP Content-Length on Safari. Never present that as overall room
+// progress. Report real loader phases/completed resources and baked maps.
+const startup=window.__manosabaStartup={phase:'configuration',complete:false,error:null,startedAt:performance.now(),history:[],assets:{loaded:0,total:0},lightmaps:{loaded:0,total:0},rootTransfer:null};
+function bootStage(phase,label,detail={}){if(startup.complete)return;const elapsedMS=Math.round(performance.now()-startup.startedAt);if(startup.phase!==phase||!startup.history.length)startup.history.push({phase,elapsedMS});startup.phase=phase;startup.label=label;Object.assign(startup,detail);status.hidden=false;status.textContent=label;}
+function bootError(error){if(startup.complete)return;startup.error=String(error?.message??error??'Unknown resource error').slice(0,200);status.hidden=false;status.textContent='Could not finish '+startup.phase.replaceAll('-',' ')+' · '+startup.error;}
+window.addEventListener('error',e=>{if(e instanceof ErrorEvent)bootError(e.message);else if(e.target?.tagName==='SCRIPT')bootError('A required script could not load');},true);
+window.addEventListener('unhandledrejection',e=>bootError(e.reason));
+bootStage('configuration','Preparing library…');
 const qp=new URLSearchParams(location.search);
 const manual=qp.get('manual')==='1';
-const configURL= new URL(qp.get('config')||'./baseline.json',location.href);
+const configURL= new URL(qp.get('config')||'./baseline.json?v=hotfix1',location.href);
 const json=async(url)=>{const r=await fetch(url);if(!r.ok)throw Error('HTTP '+r.status+' '+url);return r.json()};
 const relative=(p,b=configURL)=>new URL(p,b).href;
 
-const config=await json(configURL).catch(e=>{status.textContent=e.message;throw e});
+const config=await json(configURL).catch(e=>{bootError(e);throw e});
+const quality=qp.get('quality'),touchDevice=/iPad|iPhone|iPod|Android/i.test(navigator.userAgent)||(navigator.maxTouchPoints>0&&/Macintosh/i.test(navigator.userAgent)),mobileStartup=!!config.mobileStartupAsset&&(quality==='mobile'||(quality!=='desktop'&&touchDevice));
+if(mobileStartup){config.asset=config.mobileStartupAsset;config.assetWithoutKTX=config.mobileStartupRawAsset;config.treeLOD=false;}
+startup.geometryTier=mobileStartup?'precomputed-source-mobile-tree':'original-full-source-with-adaptive-tree';
 const manifest=config.manifest? await json(relative(config.manifest)): config;
+const cameraSafety=createCameraSafety(await json(new URL('./actual-camera-envelopes.json',import.meta.url)));
 const scene=new THREE.Scene();
 scene.background=new THREE.Color(config.background||'#100d0b');
 const requested=qp.get('backend')||'webgl2';
@@ -32,10 +48,11 @@ renderer.toneMappingExposure=config.exposure??manifest.exposure??1;
 stage.prepend(renderer.domElement);
 renderer.domElement.setAttribute('aria-label','Actual 3D Manosaba library. Drag to explore and use preset views to navigate.');
 renderer.domElement.tabIndex=0;
+renderer.domElement.addEventListener('webglcontextlost',()=>{startup.contextLost=true;status.hidden=false;status.textContent='Graphics context lost · reload this tab to retry';});
 const camera=new THREE.PerspectiveCamera(39.6,2,.025,100), target=new THREE.Vector3(0,1.31,-12);
 if(nodeGPU)camera.coordinateSystem=renderer.coordinateSystem;
 let lensShift=.032, selected='center', changed=false, dirty=true, cameraMode='look',activeAspect=2;let scheduled=false,loopReady=false,cacheEpoch=0;
-let orbitOriginTheta=0,orbitOriginPhi=Math.PI/2;let composer=null,mechanics=null;
+let orbitOriginTheta=0,orbitOriginPhi=Math.PI/2;let composer=null,mechanics=null;let manualCameraEpoch=0,manualTextureTimer=0;
 const v3=(a)=>new THREE.Vector3().fromArray(a);
 const setProjection=()=>{
   camera.aspect=activeAspect;camera.updateProjectionMatrix();camera.projectionMatrix.elements[9]+=lensShift;
@@ -77,21 +94,35 @@ for(const spec of lights){
   }
 }
 let loaded=null,mixer=null,action=null,textureUpgrade=null,pendingDolly=null,chosenChapter=null,trialPromotions=null;
-const gltfLoader=new GLTFLoader(); const {MeshoptDecoder}=await import('three/addons/libs/meshopt_decoder.module.js'); gltfLoader.setMeshoptDecoder(MeshoptDecoder);
-let ktxLoader=null;if(config.ktxTextures){const {KTX2Loader}=await import('three/addons/loaders/KTX2Loader.js');ktxLoader=new KTX2Loader().setTranscoderPath(new URL('vendor/examples/jsm/libs/basis/',import.meta.url).href).setWorkerLimit(2);ktxLoader.detectSupport(renderer);if(config.assetWithoutKTX&&!Object.values(ktxLoader.workerConfig).some(Boolean)){ktxLoader.dispose();ktxLoader=null;}else gltfLoader.setKTX2Loader(ktxLoader);}
+const roomManager=new THREE.LoadingManager();
+roomManager.onStart=(url,loaded,total)=>{if(startup.phase==='room-assets')bootStage('room-assets','Loading and decoding room assets · '+loaded+'/'+total,{assets:{loaded,total}});};
+roomManager.onProgress=(url,loaded,total)=>{if(startup.phase==='room-assets')bootStage('room-assets','Loading and decoding room assets · '+loaded+'/'+total,{assets:{loaded,total}});};
+roomManager.onLoad=()=>{if(startup.phase==='room-assets')bootStage('room-assets','Finishing geometry and texture decoding…');};
+roomManager.onError=url=>{startup.lastAssetError=String(url).split('/').pop();};
+bootStage('decoders','Preparing 3D and texture decoders…');
+const gltfLoader=new GLTFLoader(roomManager); const {MeshoptDecoder}=await import('three/addons/libs/meshopt_decoder.module.js'); gltfLoader.setMeshoptDecoder(MeshoptDecoder);
+let ktxLoader=null;if(config.ktxTextures){const {KTX2Loader}=await import('three/addons/loaders/KTX2Loader.js');ktxLoader=new KTX2Loader(roomManager).setTranscoderPath(new URL('vendor/examples/jsm/libs/basis/',import.meta.url).href).setWorkerLimit(2);ktxLoader.detectSupport(renderer);if(config.assetWithoutKTX&&!Object.values(ktxLoader.workerConfig).some(Boolean)){ktxLoader.dispose();ktxLoader=null;}else gltfLoader.setKTX2Loader(ktxLoader);}
 
 const baseModel=(!ktxLoader&&config.assetWithoutKTX)?config.assetWithoutKTX:(config.asset??manifest.asset);
 if(!baseModel)throw Error('No model specified');
 const markT0=performance.now();
+bootStage('room-assets','Downloading room geometry and surface materials…');
 const loading = await gltfLoader.loadAsync(relative(baseModel, config.asset?configURL:relative(config.manifest??'./')),p=>{
-  if(p.total>0)status.textContent='Loading room geometry · '+Math.round(p.loaded/p.total*100)+'%';
-}).catch(e=>{status.textContent='3D asset failed: '+e.message;throw e});
+ startup.rootTransfer={loaded:p.loaded,reportedTotal:p.total,encodedLengthMismatch:p.total>0&&p.loaded>p.total};
+ // This callback measures only the root GLTF manifest, not the room.
+ // Real LoadingManager resource counts continue once its dependencies start.
+ if(startup.phase==='room-assets'&&startup.assets.total<=1)bootStage('room-assets','Reading room model…');
+}).catch(e=>{bootError(e);throw e});
 loaded=loading.scene;scene.add(loaded);
+bootStage('source-lighting','Preparing room lighting…');
 const contactAudit={sourceDerivativeClearance:manifest.actualContactRecess??[],runtimeV17SlabHack:false};
 const canopyDensityAudit={actualFlowerExport:manifest.actualFlowerExport,legacyDensityApproximation:false};
 const sourceLightAudit=config.sourceLinkedLights?assignSourceLightMasks(loaded,manifest,realLights,renderer,config,nodeGPU):null;
-const bakedLightmaps=await attachLightmaps(loaded,(config.lightmaps??manifest.lightmaps??[]).map(e=>!ktxLoader&&e.exactUncompressedTexture?{...e,texture:e.exactUncompressedTexture}:e),config.lightmaps?configURL:new URL(config.manifest??'./',configURL),renderer,nodeGPU,realLights,ktxLoader);
+bootStage('lightmaps','Loading room lighting maps…');
+const bakedLightmaps=await attachLightmaps(loaded,(config.lightmaps??manifest.lightmaps??[]).map(e=>!ktxLoader&&e.exactUncompressedTexture?{...e,texture:e.exactUncompressedTexture}:e),config.lightmaps?configURL:new URL(config.manifest??'./',configURL),renderer,nodeGPU,realLights,ktxLoader,({loaded,total})=>bootStage('lightmaps','Room lighting maps · '+loaded+'/'+total,{lightmaps:{loaded,total}}));
+bootStage('color','Preparing original room colour…');
 const nativeColorAudit=config.nativeColorLUT?await applyNativeAgX(loaded,renderer,manifest,nodeGPU):{mode:'Three.js AgX approximation',native:false};
+bootStage('shelves','Preparing physical bookshelves…');
 if(config.expandedTrials){const {promoteActualTrials}=await import('./trial-promotions.mjs');trialPromotions=await promoteActualTrials(loaded,manifest,{ktxLoader,renderer});}
 if(config.physicalVolumes&&config.nativeColorLUT&&!nodeGPU){const {createPhysicalVolumeRenderer}=await import(config.performanceMode?'./physical-volumes-v32.mjs':config.physicalVolumeMulti?'./physical-volumes-next.mjs':'./physical-volumes.mjs');composer=createPhysicalVolumeRenderer(renderer,scene,camera,manifest,config.physicalVolumes);resize();}
 else if(config.physicalBloom&&config.nativeColorLUT&&!nodeGPU){const {makeNativeBloomComposer}=await import('./native-bloom.mjs');composer=makeNativeBloomComposer(renderer,scene,camera,config.physicalBloom);resize();}
@@ -110,11 +141,24 @@ loaded.traverse(o=>{
   }
   if(shadow){o.castShadow=o.receiveShadow=true}
 });
+bootStage('detail','Preparing detailed geometry…');
 if(config.performanceMode&&config.treeLOD!==false){const {createTreeLOD}=await import('./tree-lod-v32.mjs');treeLOD=await createTreeLOD(loaded,camera,config.treeLODOptions??{});}
 if(config.nearTextureStageManifest){const {makeNearTextureStage}=await import(config.performanceMode?'./near-texture-stage-v6.mjs':(config.ktxNearStageNarrow||config.mechanicsNearNarrow)?'./near-texture-stage-v5.mjs':config.ktxNearStage?'./near-texture-stage-v4.mjs':config.nearTextureVisibleRays?'./near-texture-stage-v3.mjs':config.nearTextureFrustum?'./near-texture-stage-v2.mjs':'./near-texture-stage.mjs');textureUpgrade=await makeNearTextureStage(loaded,relative(config.nearTextureStageManifest),config.nearTextureRadius??4.0,ktxLoader,renderer);}
 else if(config.stagedTextureManifest){const {makeTextureStage}=await import('./staged-textures.mjs');textureUpgrade=await makeTextureStage(loaded,relative(config.stagedTextureManifest));}
-async function ensureFullTextures(){if(!textureUpgrade||textureUpgrade.full)return true;status.hidden=false;status.textContent='Loading full-resolution materials';await textureUpgrade.ensureFull();status.hidden=true;invalidate();return true;}
-async function ensureNearTextures(position,reset=false,pose=null){if(!textureUpgrade?.ensureForCamera)return true;status.hidden=false;status.textContent='Loading full-resolution nearby materials';const request=config.nearTextureFrustum?(pose??{position,target:target.toArray(),fovDegrees:camera.fov,aspect:camera.aspect}):position;const ok=reset?await textureUpgrade.resetOverview():await textureUpgrade.ensureForCamera(request);status.hidden=true;invalidate();return ok;}
+// After the first visible frame, normal motion and texture promotion stream
+// silently. Deliberate shelf/preset navigation may show a delayed single
+// status only when actually blocked, and never flashes for quick requests.
+let materialNoticeEpoch=0;
+async function quietMaterialWait(work,{blocking=false,label='Preparing selected detail…'}={}){
+ if(!startup.complete){bootStage('overview','Preparing overview materials…');return work();}
+ const notice=blocking?++materialNoticeEpoch:0;let shown=false,failed=false;
+ const timer=blocking?setTimeout(()=>{if(notice===materialNoticeEpoch&&!startup.contextLost){status.textContent=label;status.hidden=false;shown=true;}},1200):null;
+ try{return await work();}
+ catch(error){failed=true;console.warn('Room detail streaming failed',error);if(blocking&&notice===materialNoticeEpoch&&!startup.contextLost){status.textContent='Could not prepare the selected detail · try again';status.hidden=false;}return false;}
+ finally{if(timer!==null)clearTimeout(timer);if(shown&&!failed&&notice===materialNoticeEpoch&&!startup.contextLost)status.hidden=true;invalidate();}
+}
+async function ensureFullTextures(options={}){if(!textureUpgrade||textureUpgrade.full)return true;const ok=await quietMaterialWait(()=>textureUpgrade.ensureFull(),options);return ok!==false;}
+async function ensureNearTextures(position,reset=false,pose=null,options={}){if(!textureUpgrade?.ensureForCamera)return true;const request=config.nearTextureFrustum?(pose??{position,target:target.toArray(),fovDegrees:camera.fov,aspect:camera.aspect}):position;return quietMaterialWait(()=>reset?textureUpgrade.resetOverview():textureUpgrade.ensureForCamera(request),options);}
 
 const modelLoadMS=performance.now()-markT0;
 const textureAudit=()=>{
@@ -151,16 +195,17 @@ const presets={
 function view(name,options={}){
  const spec=typeof name==='string'?presets[name]:name;
  if(!spec)throw Error('Unknown view '+name);
- if(textureUpgrade?.ensureForCamera&&!options.texturesPrepared)return ensureNearTextures(spec.position,name==='center',{...spec,position:spec.position,target:spec.target??target.toArray(),selectedNode:options.selectedNode??null}).then(ok=>ok?view(name,{...options,texturesPrepared:true}):false);
+ if(textureUpgrade?.ensureForCamera&&!options.texturesPrepared)return ensureNearTextures(spec.position,name==='center',{...spec,position:spec.position,target:spec.target??target.toArray(),selectedNode:options.selectedNode??null},{blocking:startup.complete&&name!=='center',label:'Preparing selected view…'}).then(ok=>ok?view(name,{...options,texturesPrepared:true}):false);
  if(name!=='center'&&textureUpgrade&&!textureUpgrade.ensureForCamera&&!textureUpgrade.full)return ensureFullTextures().then(()=>view(name,options));
+ manualCameraEpoch++;pendingDolly=null;clearTimeout(manualTextureTimer);
+ if(!cameraSafety.isSafe(spec.position))throw Error('Unsafe source camera preset');
  camera.position.fromArray(spec.position);target.fromArray(spec.target||v3(spec.position).add(v3(spec.forward||[0,0,-1])).toArray());
  camera.fov=(spec.yfov??spec.yfovRadians)?THREE.MathUtils.radToDeg(spec.yfov??spec.yfovRadians):spec.fov??39.6;
  lensShift=spec.shiftNDC??spec.verticalLensShiftNDC??4*(spec.shiftY??0);
  activeAspect=spec.aspect??2;stage.style.aspectRatio=String(activeAspect);resize();
  camera.lookAt(target);setProjection();camera.updateMatrixWorld(true);
  cameraMode=spec.cameraMode??(name==='center'?'look':'orbit');
- const origin=new THREE.Spherical().setFromVector3(camera.position.clone().sub(target));
- orbitOriginTheta=origin.theta;orbitOriginPhi=origin.phi;
+ refreshOrbitOrigin();
  selected=typeof name==='string'?name:'custom';changed=false;invalidate();
  for(const el of buttons.children)el.setAttribute('aria-pressed',String(el.dataset.view===selected));
  if(options.render)render();
@@ -199,7 +244,7 @@ function render(){
  if(config.performanceMode&&info?.phase==='reader-full'){dirty=false;renderSuppressed++;return;}
  if(treeLOD?.update(camera,{motion:motionResolution,exact:treeExact})){cacheEpoch++;composer?.invalidateOpaque?.();}if(config.performanceMode){camera.updateMatrixWorld(true);perfFrustum.setFromProjectionMatrix(perfMatrix.multiplyMatrices(camera.projectionMatrix,camera.matrixWorldInverse));for(const r of staticCull){if(r.mesh.visible&&!perfFrustum.intersectsBox(r.box)){r.mesh.visible=false;hidden.push(r.mesh)}}additionalCulled=hidden.length;}
  try{if(composer){const fixed=config.performanceMode&&info&&['hover','dragging','pulling','opening','closing'].includes(info.phase)&&info.staticNode;const roots=fixed?[info.staticNode,info.rigRoot].filter(Boolean):[];composer.render({dynamicRoots:roots,cacheKey:fixed?cacheEpoch+'|'+info.staticNode.uuid:null});}else renderer.render(scene,camera);}finally{for(const o of hidden)o.visible=true;}
- frameTime.push(performance.now()-t0);if(frameTime.length>240)frameTime.shift();frameCount++;dirty=false;markGPUFrame();
+ frameTime.push(performance.now()-t0);if(frameTime.length>240)frameTime.shift();frameCount++;dirty=false;markGPUFrame();if(!startup.complete){startup.complete=true;startup.phase='ready';startup.finishedMS=Math.round(performance.now()-startup.startedAt);startup.history.push({phase:'ready',elapsedMS:startup.finishedMS});status.hidden=true;}
 }
 function loop(t){
  scheduled=false;
@@ -207,22 +252,29 @@ function loop(t){
  if(mixer&&action?.isRunning()){mixer.update(dt);dirty=true}
  if(mechanics)mechanics.tick(t);const phase=mechanics?.renderInfo?.().phase;
  if(dirty&&!document.hidden&&phase!=='reader-full'&&phase!=='expanding-reader'&&permitActualGPUFrame()){
-  if(config.performanceMode&&motionResolution&&lastDrawWall){const elapsed=t-lastDrawWall;actualDrawTime.push(elapsed);if(actualDrawTime.length>120)actualDrawTime.shift();if(elapsed>65)slowDrawStreak++;else slowDrawStreak=Math.max(0,slowDrawStreak-1);if(slowDrawStreak>=3&&activeMotionRatio>.42){activeMotionRatio=Math.max(.42,activeMotionRatio*.86);renderer.setPixelRatio(activeMotionRatio);resize();slowDrawStreak=0;}}lastDrawWall=t;render();
+  if(config.performanceMode&&motionResolution){if(lastDrawWall){const elapsed=t-lastDrawWall;actualDrawTime.push(elapsed);if(actualDrawTime.length>120)actualDrawTime.shift();}const learned=motionQuality.observe(t);if(learned.changed){activeMotionRatio=learned.ratio;renderer.setPixelRatio(activeMotionRatio);resize();}}lastDrawWall=t;render();
  }else if(dirty&&(phase==='reader-full'||phase==='expanding-reader')){dirty=false;renderSuppressed++;}
  if(t-lastStat>800){const i=renderer.info;stats.textContent=i.render.triangles.toLocaleString()+' tris · '+(i.render.drawCalls??i.render.calls)+' draws';lastStat=t}
  if(!document.hidden&&(dirty||mixer&&action?.isRunning()))invalidate();
 }
 let dragStart=null;const pointers=new Map;let orbitQualityTimer=0;function orbitMotion(){if(!config.performanceMode)return;clearTimeout(orbitQualityTimer);setMechanicsMotionQuality(true);orbitQualityTimer=setTimeout(()=>{if(!mechanics?.isActive()&&!pointers.size)setMechanicsMotionQuality(false)},180)}
-const markChange=()=>{orbitMotion();changed=true;selected='custom';invalidate();for(const b of buttons.children)b.setAttribute('aria-pressed','false');camera.updateMatrixWorld(true)};
+const markChange=()=>{manualCameraEpoch++;pendingDolly=null;orbitMotion();changed=true;selected='custom';invalidate();for(const b of buttons.children)b.setAttribute('aria-pressed','false');camera.updateMatrixWorld(true);const back=document.getElementById('library-return');if(back&&isCameraOffCenter())back.hidden=false;queueManualNearTexture();};
+function refreshOrbitOrigin(){const s=new THREE.Spherical().setFromVector3(camera.position.clone().sub(target));orbitOriginTheta=s.theta;orbitOriginPhi=s.phi;}
+function isCameraOffCenter(){const home=getCenterPose(),cp=new THREE.Vector3().fromArray(home.position),cf=new THREE.Vector3().fromArray(home.target).sub(cp).normalize(),f=target.clone().sub(camera.position).normalize();return camera.position.distanceTo(cp)>.012||f.dot(cf)<.9999;}
+function recoverIfTrapped(){if(cameraSafety.isSafe(camera.position.toArray()))return false;const home=getCenterPose();applyMechanicsPose(home);if(mechanics)mechanics.close().catch(()=>{});return true;}
+function manualAllowed(){return !mechanics||mechanics.canOrbit();}
+function focusedCameraLimits(){return mechanics?.cameraLimits?.()??null;}
+function queueManualNearTexture(){if(!textureUpgrade?.ensureForCamera)return;clearTimeout(manualTextureTimer);manualTextureTimer=setTimeout(()=>{if(!manualAllowed())return;const p=getPose();ensureNearTextures(p.position,false,{position:p.position,target:p.target,fovDegrees:p.fov,aspect:p.aspect}).catch(()=>{});},180);}
+
+function safeEye(to,sliding=true){const result=cameraSafety.constrain(camera.position.toArray(),to.toArray(),{slide:sliding});return new THREE.Vector3().fromArray(result.position);}
 function orbit(dx,dy){
- // Original overview stays a grounded look-around. Detail presets use actual
- // orbital translation around the inspected shelf/desk/book, not a flat crop.
+ if(!manualAllowed()||recoverIfTrapped())return;
  if(cameraMode==='orbit'){
    const s=new THREE.Spherical().setFromVector3(camera.position.clone().sub(target));
-   s.theta=THREE.MathUtils.clamp(s.theta-dx*.004,orbitOriginTheta-.62,orbitOriginTheta+.62);
+   s.theta=THREE.MathUtils.clamp(angleAround(s.theta,orbitOriginTheta)-dx*.004,orbitOriginTheta-.62,orbitOriginTheta+.62);
    s.phi=THREE.MathUtils.clamp(s.phi-dy*.004,Math.max(.25,orbitOriginPhi-.45),Math.min(2.6,orbitOriginPhi+.45));
-   camera.position.copy(target).add(new THREE.Vector3().setFromSpherical(s));
-   camera.position.y=Math.max(.3,camera.position.y);
+   const proposed=target.clone().add(new THREE.Vector3().setFromSpherical(s));
+   const p=safeEye(proposed,false),lim=focusedCameraLimits();if(p.distanceTo(target)<(lim?.minDistance??.35)-1e-5)return;camera.position.copy(p);
  }else{
    const offset=target.clone().sub(camera.position);const s=new THREE.Spherical().setFromVector3(offset);
    s.theta-=dx*.003;s.phi=THREE.MathUtils.clamp(s.phi+dy*.003,.35,2.45);
@@ -231,10 +283,12 @@ function orbit(dx,dy){
  camera.lookAt(target);markChange();
 }
 function pan(dx,dy){
- const forward=target.clone().sub(camera.position).normalize(), right=new THREE.Vector3().crossVectors(forward,camera.up).normalize();
- const scale=THREE.MathUtils.clamp(camera.position.distanceTo(target)*.0012,.0007,.009);
- const d=right.multiplyScalar(-dx*scale).add(new THREE.Vector3(0,dy*scale,0));
- camera.position.add(d);target.add(d);camera.lookAt(target);markChange();
+ if(!manualAllowed()||recoverIfTrapped())return;
+ const forward=target.clone().sub(camera.position).normalize(),right=new THREE.Vector3().crossVectors(forward,camera.up).normalize();
+ const ratio=THREE.MathUtils.clamp(camera.position.distanceTo(target)*.0012,.0007,.009);
+ const raw=right.multiplyScalar(-dx*ratio).add(new THREE.Vector3(0,dy*ratio,0));const d=new THREE.Vector3().fromArray(boundShelfPanDelta(target.toArray(),raw.toArray(),focusedCameraLimits()));
+ const p=safeEye(camera.position.clone().add(d)),actual=p.clone().sub(camera.position);
+ camera.position.copy(p);target.add(actual);camera.lookAt(target);markChange();
 }
 const ray=new THREE.Raycaster();
 const chapterPickMeshes=[];
@@ -251,24 +305,25 @@ async function choosePhysicalChapter(clientX,clientY){if(!config.bookSelectionQA
 }
 
 function dolly(delta,texturesPrepared=false){
- if(textureUpgrade?.ensureForCamera&&!texturesPrepared){const v=target.clone().sub(camera.position).normalize(),dest=camera.position.clone().addScaledVector(v,THREE.MathUtils.clamp(delta,-1.4,1.4));pendingDolly=delta;return ensureNearTextures(dest.toArray(),false,{position:dest.toArray(),target:target.toArray(),fovDegrees:camera.fov,aspect:camera.aspect}).then(ok=>{if(ok&&pendingDolly!==null){const d=pendingDolly;pendingDolly=null;dolly(d,true)}});}
- if(delta>0&&textureUpgrade&&!textureUpgrade.ensureForCamera&&!textureUpgrade.full){pendingDolly=delta;return ensureFullTextures().then(()=>{if(pendingDolly!==null){const d=pendingDolly;pendingDolly=null;dolly(d)}});}
- const f=target.clone().sub(camera.position);let dist=f.length();f.normalize();
- let n=THREE.MathUtils.clamp(delta,-1.4,1.4);
- if(n>0){ray.set(camera.position,f);const h=ray.intersectObjects(collisionMeshes,false).find(x=>x.distance>.04);if(h)n=Math.min(n,Math.max(0,h.distance-.12));}
- camera.position.addScaledVector(f,n);if(cameraMode!=='orbit')target.addScaledVector(f,n);else camera.lookAt(target);
- camera.position.y=THREE.MathUtils.clamp(camera.position.y,.25,4.8);
- markChange();
+ if(!manualAllowed()||recoverIfTrapped()||!Number.isFinite(delta))return;
+ const f=target.clone().sub(camera.position),dist=f.length();if(dist<1e-8)return;f.normalize();
+ const n=cameraMode==='orbit'?shelfDollyStep(delta,dist,focusedCameraLimits()):dollyStep(delta,dist,false),dest=safeEye(camera.position.clone().addScaledVector(f,n),false),actual=dest.clone().sub(camera.position);
+ if(actual.lengthSq()<1e-9)return;
+ // Never let an asynchronous texture completion move the camera after the user's gesture.
+ // Resident overview maps remain visible, exact nearby maps are staged silently once settled.
+ camera.position.copy(dest);if(cameraMode!=='orbit')target.add(actual);camera.lookAt(target);markChange();
+ if(delta>0&&textureUpgrade&&!textureUpgrade.ensureForCamera&&!textureUpgrade.full)ensureFullTextures().catch(()=>{});
 }
 const canvas=renderer.domElement;
 const restingPixelRatio=Math.min(window.devicePixelRatio||1,config.pixelRatioCap||1.5);
-let motionResolution=false,activeMotionRatio=Math.min(restingPixelRatio,config.motionPixelRatio??.56);let lastDrawWall=0,slowDrawStreak=0;
+const motionQuality=createMotionQualityController(restingPixelRatio,{desired:config.motionPixelRatio??1.05,floor:config.motionPixelRatioFloor??.45});
+let motionResolution=false,activeMotionRatio=motionQuality.ratio;let lastDrawWall=0;
 function getPose(){return {position:camera.position.toArray(),target:target.toArray(),fov:camera.fov,lensShift,aspect:activeAspect,cameraMode}}
 function getCenterPose(){const p=presets.center;return {position:[...p.position],target:[...p.target],fov:THREE.MathUtils.radToDeg(p.yfovRadians??p.yfov??.691111),lensShift:p.verticalLensShiftNDC??(p.shiftY??0)*4,aspect:window.innerWidth<=620?stage.clientWidth/Math.max(1,stage.clientHeight):p.aspect??2,cameraMode:'look'}}
-function applyMechanicsPose(p){camera.position.fromArray(p.position);target.fromArray(p.target);camera.fov=p.fov;lensShift=p.lensShift??0;activeAspect=window.innerWidth<=620?stage.clientWidth/Math.max(1,stage.clientHeight):p.aspect??2;cameraMode=p.cameraMode??'orbit';camera.lookAt(target);setProjection();camera.updateMatrixWorld(true);invalidate();}
-async function preloadMechanicsApproach(selectedNode,p){if(trialPromotions?.isTrialNode(selectedNode))await trialPromotions.ensureTrialAtlas();if(!textureUpgrade?.ensureForCamera)return true;const donor=trialPromotions?.donorNodeFor(selectedNode);const ok=await textureUpgrade.ensureForCamera({position:p.position,target:p.target,fovDegrees:p.fov,aspect:p.aspect,selectedNode,alsoSelectedNodes:donor?[donor]:[]});cacheEpoch++;composer?.invalidateOpaque?.();invalidate();return ok;}
+function applyMechanicsPose(p){manualCameraEpoch++;pendingDolly=null;clearTimeout(manualTextureTimer);if(!cameraSafety.isSafe(p.position))throw Error('Unsafe camera path endpoint');camera.position.fromArray(p.position);target.fromArray(p.target);camera.fov=p.fov;lensShift=p.lensShift??0;activeAspect=window.innerWidth<=620?stage.clientWidth/Math.max(1,stage.clientHeight):p.aspect??2;cameraMode=p.cameraMode??'orbit';refreshOrbitOrigin();camera.lookAt(target);setProjection();camera.updateMatrixWorld(true);invalidate();}
+async function preloadMechanicsApproach(selectedNode,p,options={}){const ok=await quietMaterialWait(async()=>{if(trialPromotions?.isTrialNode(selectedNode))await trialPromotions.ensureTrialAtlas();if(!textureUpgrade?.ensureForCamera)return true;const donor=trialPromotions?.donorNodeFor(selectedNode);return textureUpgrade.ensureForCamera({position:p.position,target:p.target,fovDegrees:p.fov,aspect:p.aspect,selectedNode,alsoSelectedNodes:donor?[donor]:[]});},{blocking:options.blocking===true,label:'Preparing selected bookshelf…'});cacheEpoch++;composer?.invalidateOpaque?.();invalidate();return ok;}
 async function resetMechanicsOverview(){if(textureUpgrade?.resetOverview)await textureUpgrade.resetOverview();cacheEpoch++;composer?.invalidateOpaque?.();invalidate();}
-function setMechanicsMotionQuality(on){if(!config.mechanicsAdaptiveMotion||motionResolution===on)return;motionResolution=on;composer?.setMotion?.(on);if(!manual){renderer.setPixelRatio(on?activeMotionRatio:restingPixelRatio);resize();}if(!on){slowDrawStreak=0;lastDrawWall=0;}invalidate();}
+function setMechanicsMotionQuality(on){if(!config.mechanicsAdaptiveMotion||motionResolution===on)return;motionResolution=on;composer?.setMotion?.(on);activeMotionRatio=on?motionQuality.start():motionQuality.end();lastDrawWall=0;if(!manual){renderer.setPixelRatio(on?activeMotionRatio:restingPixelRatio);resize();}invalidate();}
 // Source physical compositor already has the actual opaque scene depth.
 // A temporary reading-state dim is applied to scene depth behind the selected
 // book, not to camera projection, source geometry or every material shader.
@@ -296,19 +351,30 @@ function setFocusedInteriorLight(act){
 }
 function setShelfStage(active){if(!active)setFocusedInteriorLight(null);stage.classList.toggle('shelf-focus',!!active);const b=stage.getBoundingClientRect();activeAspect=active?b.width/Math.max(1,b.height):(window.innerWidth<=620?b.width/Math.max(1,b.height):2);resize();camera.updateMatrixWorld(true);invalidate();return activeAspect}
 function prepareRigLighting(bookRoot,chapterName){const old=bookRoot.name;bookRoot.name=chapterName;const rigConfig={...config,provenOccludedDirectLights:{},materialColorResponse:{},materialNormalScale:{},materialLocalBounce:{}};if(config.sourceLinkedLights)assignSourceLightMasks(bookRoot,manifest,realLights,renderer,rigConfig,nodeGPU);bookRoot.name=old;const native=getNativeLUT();if(native&&!nodeGPU){const seen=new Set();bookRoot.traverse(o=>{if(!o.isMesh)return;for(const m of Array.isArray(o.material)?o.material:[o.material]){if(seen.has(m.uuid))continue;seen.add(m.uuid);const prev=m.onBeforeCompile,pk=m.customProgramCacheKey;m.onBeforeCompile=function(shader,r){prev?.call(this,shader,r);shader.uniforms.uNativeBlenderAgX={value:native.texture}};m.customProgramCacheKey=function(){return (pk?.call(this)||'')+'|actual-articulated-native-agx'};m.needsUpdate=true}})}const fill={value:0};const dynamicMats=new Set();bookRoot.traverse(o=>{if(o.isMesh)for(const m of Array.isArray(o.material)?o.material:[o.material])dynamicMats.add(m)});for(const m of dynamicMats){if(!m.isMeshStandardMaterial&&!m.isMeshPhysicalMaterial)continue;const prev=m.onBeforeCompile,pk=m.customProgramCacheKey;m.onBeforeCompile=function(shader,r){prev?.call(this,shader,r);shader.uniforms.uReadBookFill=fill;shader.fragmentShader='uniform float uReadBookFill;\n'+shader.fragmentShader;shader.fragmentShader=shader.fragmentShader.replace('#include <opaque_fragment>','outgoingLight += diffuseColor.rgb * uReadBookFill * (0.30 + 0.70 * max(0.0, dot(normal,normalize(vViewPosition))));\n#include <opaque_fragment>')};m.customProgramCacheKey=function(){return (pk?.call(this)||'')+'|isolated-review-facing-fill'};m.needsUpdate=true}const release=()=>{for(const m of dynamicMats)m.dispose()};release.setFill=v=>{fill.value=v;invalidate()};return release}
-if(config.mechanics)mechanics=await createLibraryMechanics({THREE,scene,root:loaded,camera,canvas,stage,manifest,gltfLoader,collisionMeshes,getPose,getCenterPose,applyPose:applyMechanicsPose,preloadApproach:preloadMechanicsApproach,resetOverview:resetMechanicsOverview,setMotionQuality:setMechanicsMotionQuality,prepareRigLighting,setRoomDim:setReadingRoomDim,setShelfStage,setBookHighlight:setMechanicsHoverLight,setFocusedInteriorLight,invalidate,trialPromotions,materialResolver:(name,sel)=>trialPromotions?.resolveMaterial(name,sel)??null});
+bootStage('navigation','Preparing shelf navigation…');
+if(config.mechanics)mechanics=await createLibraryMechanics({THREE,scene,root:loaded,camera,canvas,stage,manifest,gltfLoader,collisionMeshes,getPose,getCenterPose,applyPose:applyMechanicsPose,isCameraOffCenter,cameraSafety,preloadApproach:preloadMechanicsApproach,resetOverview:resetMechanicsOverview,setMotionQuality:setMechanicsMotionQuality,prepareRigLighting,setRoomDim:setReadingRoomDim,setShelfStage,setBookHighlight:setMechanicsHoverLight,setFocusedInteriorLight,invalidate,trialPromotions,materialResolver:(name,sel)=>trialPromotions?.resolveMaterial(name,sel)??null});
 canvas.addEventListener('pointerleave',()=>mechanics?.pointerLeave());
 canvas.addEventListener('contextmenu',e=>e.preventDefault());
-canvas.addEventListener('pointerdown',e=>{if(mechanics?.pointerDown(e))return;canvas.setPointerCapture(e.pointerId);pointers.set(e.pointerId,{x:e.clientX,y:e.clientY});dragStart={x:e.clientX,y:e.clientY};});
+const touchContacts=new Map();let pinchSession=false;
+canvas.addEventListener('pointerdown',e=>{
+ if(e.pointerType==='touch'){
+  touchContacts.set(e.pointerId,{x:e.clientX,y:e.clientY});
+  if(touchContacts.size>=2&&(pinchSession||mechanics?.cancelPendingForPinch?.()||!mechanics&&manualAllowed())){
+   pinchSession=true;dragStart=null;pointers.clear();for(const [id,v] of touchContacts){pointers.set(id,{...v});try{canvas.setPointerCapture(id)}catch{}}e.preventDefault();return;
+  }
+ }
+ if(!pointers.size&&mechanics?.pointerDown(e))return;if(!manualAllowed()||recoverIfTrapped())return;try{canvas.setPointerCapture(e.pointerId)}catch{}pointers.set(e.pointerId,{x:e.clientX,y:e.clientY});dragStart={x:e.clientX,y:e.clientY};
+});
 canvas.addEventListener('pointermove',e=>{
- if(mechanics?.pointerMove(e))return;
- if(!pointers.has(e.pointerId))return;
+ if(touchContacts.has(e.pointerId))touchContacts.set(e.pointerId,{x:e.clientX,y:e.clientY});
+ if(!pointers.has(e.pointerId)){mechanics?.pointerMove(e);return;}
+ if(!manualAllowed())return;
  const old=pointers.get(e.pointerId);let dx=e.clientX-old.x,dy=e.clientY-old.y;
  if(pointers.size===2){const other=[...pointers.entries()].find(([id])=>id!==e.pointerId)[1];const before=Math.hypot(old.x-other.x,old.y-other.y),after=Math.hypot(e.clientX-other.x,e.clientY-other.y);dolly((after-before)*.007);}
- else if(e.shiftKey||e.altKey||e.buttons===2)pan(dx,dy);else orbit(dx,dy);
+ else if(!pinchSession){if(e.shiftKey||e.altKey||e.buttons===2)pan(dx,dy);else orbit(dx,dy);}
  pointers.set(e.pointerId,{x:e.clientX,y:e.clientY});
 });
-for(const ev of ['pointerup','pointercancel','lostpointercapture'])canvas.addEventListener(ev,e=>{if(mechanics?.pointerUp(e))return;const st=dragStart;pointers.delete(e.pointerId);dragStart=null;if(config.performanceMode&&!pointers.size&&!mechanics?.isActive()){clearTimeout(orbitQualityTimer);setMechanicsMotionQuality(false)}if(ev==='pointerup'&&st&&pointers.size===0&&Math.hypot(e.clientX-st.x,e.clientY-st.y)<4&&config.bookSelectionQA&&!mechanics)choosePhysicalChapter(e.clientX,e.clientY).catch(err=>{status.hidden=false;status.textContent=err.message;console.error(err)});});
+for(const ev of ['pointerup','pointercancel','lostpointercapture'])canvas.addEventListener(ev,e=>{const wasManual=pointers.has(e.pointerId),wasPinch=pinchSession;const st=dragStart;touchContacts.delete(e.pointerId);pointers.delete(e.pointerId);if(!touchContacts.size)pinchSession=false;dragStart=null;if(!wasManual&&!wasPinch&&mechanics?.pointerUp(e))return;if(config.performanceMode&&!pointers.size&&!mechanics?.isActive()){clearTimeout(orbitQualityTimer);setMechanicsMotionQuality(false)}if(ev==='pointerup'&&!wasPinch&&st&&pointers.size===0&&Math.hypot(e.clientX-st.x,e.clientY-st.y)<4&&config.bookSelectionQA&&!mechanics)choosePhysicalChapter(e.clientX,e.clientY).catch(err=>{status.hidden=false;status.textContent=err.message;console.error(err)});});
 canvas.addEventListener('wheel',e=>{e.preventDefault();if(mechanics&&!mechanics.canOrbit())return;dolly(-e.deltaY*.004)}, {passive:false});
 canvas.addEventListener('keydown',e=>{
  if(mechanics?.keydown(e))return;
@@ -327,12 +393,13 @@ function details(){
  return {asset:relative(baseModel,config.asset?configURL:relative(config.manifest??'./')),meshes:meshCount,geometryCount:geometries.size,materials:materials.size,
        triangles:composer?.sceneDrawAudit?.triangles??renderer.info.render.triangles,drawCalls:composer?.sceneDrawAudit?.drawCalls??renderer.info.render.drawCalls??renderer.info.render.calls,textures:renderer.info.memory.textures,textureMax:renderer.capabilities?.maxTextureSize??renderer.backend?.device?.limits?.maxTextureDimension2D??null,
        pixelRatio:renderer.getPixelRatio(),resolution:renderer.getDrawingBufferSize(new THREE.Vector2()).toArray(),textureAudit:textureAudit(),loadMS:modelLoadMS,frames:frameCount,
-       actualTrialPromotion:trialPromotions?.audit??null,treeLOD:treeLOD?.audit??null,performanceRuntime:{onDemand:true,gpuFenceBackpressure:!manual&&!!config.performanceMode,gpuFenceWaits,gpuFenceRecovery,gpuFenceStatusSignals,gpuFenceDriverFallback:gpuFenceDisabled,gpuFenceWatchdogMS:GPU_FENCE_WATCHDOG_MS,additionalExactAABBCulled:additionalCulled,renderSuppressedWhileReader:renderSuppressed,motionPixelRatio:activeMotionRatio,actualRenderedIntervalMs:actualDrawTime,cacheEpoch,manual},frameSubmitMS:sorted.length?{median:sorted[Math.floor(sorted.length*.5)],p95:sorted[Math.floor(sorted.length*.95)]}:null,
+       actualTrialPromotion:trialPromotions?.audit??null,treeLOD:treeLOD?.audit??null,performanceRuntime:{onDemand:true,gpuFenceBackpressure:!manual&&!!config.performanceMode,gpuFenceWaits,gpuFenceRecovery,gpuFenceStatusSignals,gpuFenceDriverFallback:gpuFenceDisabled,gpuFenceWatchdogMS:GPU_FENCE_WATCHDOG_MS,additionalExactAABBCulled:additionalCulled,renderSuppressedWhileReader:renderSuppressed,motionPixelRatio:activeMotionRatio,restingPixelRatio,adaptiveMotionQuality:motionQuality.snapshot(),geometryTier:startup.geometryTier,actualRenderedIntervalMs:actualDrawTime,cacheEpoch,manual},frameSubmitMS:sorted.length?{median:sorted[Math.floor(sorted.length*.5)],p95:sorted[Math.floor(sorted.length*.95)]}:null,
        renderer:device,backend:actualBackend,requestedBackend:requested,three:THREE.REVISION,exposure:renderer.toneMappingExposure,camera:cameraPose,
        bakedLightmaps:bakedLightmaps.records,projectedRadiance:false,physicalBloom:!!config.physicalBloom&&!config.physicalVolumes,physicalVolumes:composer?.volumeAudit??null,ktxActualDeviceSupport:ktxLoader?.workerConfig??null,textureUpgrade:textureUpgrade?.audit??null,chosenChapter,sourceLightAudit,nativeColorAudit,canopyDensityAudit,contactAudit,mechanics:mechanics?.state()||null};
 }
 window.mechanics=mechanics;window.inspector={ready:false,renderCount:()=>frameCount,ensureFullTextures,setMotionQuality:setMechanicsMotionQuality,setTreeExact(v){treeExact=!!v;cacheEpoch++;composer?.invalidateOpaque?.();invalidate()},setScatterScale(v){composer?.setScatterScale?.(v);invalidate()},setOcclusionEnabled(v){sourceLightAudit.setOcclusionEnabled(v);cacheEpoch++;composer?.invalidateOpaque?.();invalidate()},async finish(){if(renderer.backend?.device)await renderer.backend.device.queue.onSubmittedWorkDone();else renderer.getContext?.().finish();return true},view,details,render,orbit,pan,dolly,playBook,async compile(){if(!composer)await renderer.compileAsync(scene,camera);return true},setPhysicalVolumes(v){if(!composer?.setEnabled)throw Error('Physical volume path unavailable');composer.setEnabled(!!v);invalidate()},setBakedActive(v){bakedLightmaps.setActive(!!v);composer?.invalidateOpaque?.();invalidate()},setSourceSpecularScales(v){if(!sourceLightAudit)throw Error('No actual source-light audit');sourceLightAudit.setFactors(v);composer?.invalidateOpaque?.();invalidate()},model:loaded,scene,camera,presets,anchors:manifest.anchors,choosePhysicalChapter};
-await view(qp.get('view') in presets?qp.get('view'):'center',{render:false});status.hidden=true;window.inspector.ready=true;
+bootStage('overview','Preparing the room view…');
+await view(qp.get('view') in presets?qp.get('view'):'center',{render:false});bootStage('first-frame','Rendering the first room view…');window.inspector.ready=true;
 if(shadow)renderer.shadowMap.needsUpdate=true;
 invalidate();if(!manual){loopReady=true;invalidate();if(textureUpgrade&&!textureUpgrade.ensureForCamera)setTimeout(()=>ensureFullTextures().catch(e=>{status.hidden=false;status.textContent=e.message}),1000);}
 document.addEventListener('visibilitychange',()=>{if(!document.hidden)invalidate()});

@@ -270,7 +270,7 @@
   "mechanicsNearNarrow": true,
   "mechanicsAdaptiveMotion": true,
   "performanceMode": true,
-  "motionPixelRatio": 0.58,
+  "motionPixelRatio": 1.05,
   "provenOccludedDirectLights": {
     "Room_FrontLeftBooks_01": [
       "Fore sconce -1 actual warm point",
@@ -374,5 +374,8 @@
   "ktxTextures": true,
   "ktxNearStage": true,
   "ktxNearStageNarrow": true,
-  "expandedTrials": true
+  "expandedTrials": true,
+  "mobileStartupAsset": "split-exact/room-overview-v33-mobile-ktx.gltf",
+  "mobileStartupRawAsset": "split-exact/room-overview-v33-mobile-raw.gltf",
+  "motionPixelRatioFloor": 0.45
 }
