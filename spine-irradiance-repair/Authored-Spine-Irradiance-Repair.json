@@ -1,0 +1,463 @@
+{
+  "type": "Actual authored spine UV0-to-original-Cycles-UV1 reprojection with local missing-irradiance correction; not color texture, not material gain, not photo projection",
+  "texture": "Authored-Spine-Irradiance-Repair-1024x512.png",
+  "textureSHA256": "3d45a65e0ebf7f37833bdee0b3f0cd53090dc133fac963221443775aa58db52e",
+  "width": 1024,
+  "height": 512,
+  "colorSpace": "srgb",
+  "flipY": false,
+  "channel": 1,
+  "lightMapIntensity": "unchanged source entry",
+  "sampledSourceMaps": {
+    "1": "0f8e1de637888792c83e2753c74df031f0fbf0db1311ef2bb952996718c35a9b",
+    "2": "d43ee12973955c3e9ed312e3607b97ad57ba1fbeef2695b11afd1f6d636a7949"
+  },
+  "books": {
+    "chapter-a1-01": {
+      "node": "chapter-a1-01",
+      "sourcePrimitive": 5,
+      "sourceMaterial": "Photographic leather | one stamped spine title",
+      "vertexCount": 871,
+      "triangleCount": 1536,
+      "runtimeUV0Min": [
+        0.0,
+        0.0
+      ],
+      "runtimeUV0Max": [
+        1.0,
+        1.0
+      ],
+      "cellPixelBounds": [
+        4,
+        4,
+        56,
+        504
+      ],
+      "actualOutwardSourceNormalRange": [
+        0.03368171273597073,
+        0.9999595168844528
+      ],
+      "changedTexelCount": 13120,
+      "unchangedTexelCount": 15104,
+      "outwardDarkBefore": 4633,
+      "outwardDarkAfter": 0,
+      "bottomDarkBefore": 533,
+      "bottomDarkAfter": 0,
+      "validSourceUnchanged": true,
+      "frontMedianSource": 138.7971,
+      "frontMedianCorrected": 180.60739999999998
+    },
+    "chapter-a1-02": {
+      "node": "archived-neutral-chapter-a1-02",
+      "sourcePrimitive": 9,
+      "sourceMaterial": "V16 \u2022 special collection | Chapter spine \u2022 01",
+      "vertexCount": 871,
+      "triangleCount": 1536,
+      "runtimeUV0Min": [
+        0.126953125,
+        0.00390625
+      ],
+      "runtimeUV0Max": [
+        0.248046875,
+        0.49609375
+      ],
+      "cellPixelBounds": [
+        68,
+        4,
+        56,
+        504
+      ],
+      "actualOutwardSourceNormalRange": [
+        0.03812896924613045,
+        0.9999595168844528
+      ],
+      "changedTexelCount": 6927,
+      "unchangedTexelCount": 21297,
+      "outwardDarkBefore": 3154,
+      "outwardDarkAfter": 0,
+      "bottomDarkBefore": 376,
+      "bottomDarkAfter": 0,
+      "validSourceUnchanged": true,
+      "frontMedianSource": 194.6796,
+      "frontMedianCorrected": 194.6796
+    },
+    "chapter-a1-03": {
+      "node": "archived-neutral-chapter-a1-03",
+      "sourcePrimitive": 9,
+      "sourceMaterial": "V16 \u2022 special collection | Chapter spine \u2022 02",
+      "vertexCount": 873,
+      "triangleCount": 1536,
+      "runtimeUV0Min": [
+        0.251953125,
+        0.00390625
+      ],
+      "runtimeUV0Max": [
+        0.373046875,
+        0.49609375
+      ],
+      "cellPixelBounds": [
+        132,
+        4,
+        56,
+        504
+      ],
+      "actualOutwardSourceNormalRange": [
+        0.03366823331930847,
+        0.9999595168844528
+      ],
+      "changedTexelCount": 10498,
+      "unchangedTexelCount": 17726,
+      "outwardDarkBefore": 4359,
+      "outwardDarkAfter": 0,
+      "bottomDarkBefore": 293,
+      "bottomDarkAfter": 0,
+      "validSourceUnchanged": true,
+      "frontMedianSource": 192.463,
+      "frontMedianCorrected": 192.463
+    },
+    "chapter-a1-04": {
+      "node": "archived-neutral-chapter-a1-04",
+      "sourcePrimitive": 9,
+      "sourceMaterial": "V16 \u2022 special collection | Chapter spine \u2022 03",
+      "vertexCount": 873,
+      "triangleCount": 1536,
+      "runtimeUV0Min": [
+        0.376953125,
+        0.00390625
+      ],
+      "runtimeUV0Max": [
+        0.498046875,
+        0.49609375
+      ],
+      "cellPixelBounds": [
+        196,
+        4,
+        56,
+        504
+      ],
+      "actualOutwardSourceNormalRange": [
+        0.04602209817640302,
+        0.9999595168844528
+      ],
+      "changedTexelCount": 7669,
+      "unchangedTexelCount": 20555,
+      "outwardDarkBefore": 4483,
+      "outwardDarkAfter": 0,
+      "bottomDarkBefore": 208,
+      "bottomDarkAfter": 0,
+      "validSourceUnchanged": true,
+      "frontMedianSource": 184.46699999999998,
+      "frontMedianCorrected": 187.3948
+    },
+    "chapter-a1-05": {
+      "node": "archived-neutral-chapter-a1-05",
+      "sourcePrimitive": 9,
+      "sourceMaterial": "V16 \u2022 special collection | Chapter spine \u2022 04",
+      "vertexCount": 871,
+      "triangleCount": 1536,
+      "runtimeUV0Min": [
+        0.501953125,
+        0.00390625
+      ],
+      "runtimeUV0Max": [
+        0.623046875,
+        0.49609375
+      ],
+      "cellPixelBounds": [
+        260,
+        4,
+        56,
+        504
+      ],
+      "actualOutwardSourceNormalRange": [
+        0.0336817127197763,
+        0.9999595168844528
+      ],
+      "changedTexelCount": 85,
+      "unchangedTexelCount": 28139,
+      "outwardDarkBefore": 30,
+      "outwardDarkAfter": 0,
+      "bottomDarkBefore": 0,
+      "bottomDarkAfter": 0,
+      "validSourceUnchanged": true,
+      "frontMedianSource": 187.53519999999997,
+      "frontMedianCorrected": 187.53519999999997
+    },
+    "chapter-a1-ex": {
+      "node": "archived-neutral-chapter-a1-ex",
+      "sourcePrimitive": 9,
+      "sourceMaterial": "V16 \u2022 special collection | Chapter spine \u2022 05",
+      "vertexCount": 871,
+      "triangleCount": 1536,
+      "runtimeUV0Min": [
+        0.626953125,
+        0.00390625
+      ],
+      "runtimeUV0Max": [
+        0.748046875,
+        0.49609375
+      ],
+      "cellPixelBounds": [
+        324,
+        4,
+        56,
+        504
+      ],
+      "actualOutwardSourceNormalRange": [
+        0.03367120218821222,
+        0.9999595168844528
+      ],
+      "changedTexelCount": 0,
+      "unchangedTexelCount": 28224,
+      "outwardDarkBefore": 0,
+      "outwardDarkAfter": 0,
+      "bottomDarkBefore": 0,
+      "bottomDarkAfter": 0,
+      "validSourceUnchanged": true,
+      "frontMedianSource": 191.3226,
+      "frontMedianCorrected": 191.3226
+    },
+    "chapter-a2-01": {
+      "node": "archived-neutral-chapter-a2-01",
+      "sourcePrimitive": 4,
+      "sourceMaterial": "V16 \u2022 special collection | Chapter spine \u2022 06",
+      "vertexCount": 873,
+      "triangleCount": 1536,
+      "runtimeUV0Min": [
+        0.751953125,
+        0.00390625
+      ],
+      "runtimeUV0Max": [
+        0.873046875,
+        0.49609375
+      ],
+      "cellPixelBounds": [
+        388,
+        4,
+        56,
+        504
+      ],
+      "actualOutwardSourceNormalRange": [
+        0.0336817127197763,
+        0.9999595168844528
+      ],
+      "changedTexelCount": 4367,
+      "unchangedTexelCount": 23857,
+      "outwardDarkBefore": 3260,
+      "outwardDarkAfter": 0,
+      "bottomDarkBefore": 208,
+      "bottomDarkAfter": 0,
+      "validSourceUnchanged": true,
+      "frontMedianSource": 179.60739999999998,
+      "frontMedianCorrected": 182.39479999999998
+    },
+    "chapter-a2-02": {
+      "node": "archived-neutral-chapter-a2-02",
+      "sourcePrimitive": 9,
+      "sourceMaterial": "V16 \u2022 special collection | Chapter spine \u2022 07",
+      "vertexCount": 871,
+      "triangleCount": 1536,
+      "runtimeUV0Min": [
+        0.876953125,
+        0.00390625
+      ],
+      "runtimeUV0Max": [
+        0.998046875,
+        0.49609375
+      ],
+      "cellPixelBounds": [
+        452,
+        4,
+        56,
+        504
+      ],
+      "actualOutwardSourceNormalRange": [
+        0.03812896924613045,
+        0.9999595168844528
+      ],
+      "changedTexelCount": 12138,
+      "unchangedTexelCount": 16086,
+      "outwardDarkBefore": 7980,
+      "outwardDarkAfter": 0,
+      "bottomDarkBefore": 589,
+      "bottomDarkAfter": 0,
+      "validSourceUnchanged": true,
+      "frontMedianSource": 183.2544,
+      "frontMedianCorrected": 187.32459999999998
+    },
+    "chapter-a2-03": {
+      "node": "archived-neutral-chapter-a2-03",
+      "sourcePrimitive": 9,
+      "sourceMaterial": "V16 \u2022 special collection | Chapter spine \u2022 08",
+      "vertexCount": 873,
+      "triangleCount": 1536,
+      "runtimeUV0Min": [
+        0.001953125,
+        0.50390625
+      ],
+      "runtimeUV0Max": [
+        0.123046875,
+        0.99609375
+      ],
+      "cellPixelBounds": [
+        516,
+        4,
+        56,
+        504
+      ],
+      "actualOutwardSourceNormalRange": [
+        0.038146419900302646,
+        0.9999595168844528
+      ],
+      "changedTexelCount": 3108,
+      "unchangedTexelCount": 25116,
+      "outwardDarkBefore": 1568,
+      "outwardDarkAfter": 0,
+      "bottomDarkBefore": 160,
+      "bottomDarkAfter": 0,
+      "validSourceUnchanged": true,
+      "frontMedianSource": 193.6034,
+      "frontMedianCorrected": 193.6034
+    },
+    "chapter-a2-04": {
+      "node": "archived-neutral-chapter-a2-04",
+      "sourcePrimitive": 9,
+      "sourceMaterial": "V16 \u2022 special collection | Chapter spine \u2022 09",
+      "vertexCount": 873,
+      "triangleCount": 1536,
+      "runtimeUV0Min": [
+        0.126953125,
+        0.50390625
+      ],
+      "runtimeUV0Max": [
+        0.248046875,
+        0.99609375
+      ],
+      "cellPixelBounds": [
+        580,
+        4,
+        56,
+        504
+      ],
+      "actualOutwardSourceNormalRange": [
+        0.0336817127197763,
+        0.9999595168844528
+      ],
+      "changedTexelCount": 4102,
+      "unchangedTexelCount": 24122,
+      "outwardDarkBefore": 716,
+      "outwardDarkAfter": 0,
+      "bottomDarkBefore": 118,
+      "bottomDarkAfter": 0,
+      "validSourceUnchanged": true,
+      "frontMedianSource": 188.39479999999998,
+      "frontMedianCorrected": 188.39479999999998
+    },
+    "chapter-a2-05": {
+      "node": "archived-neutral-chapter-a2-05",
+      "sourcePrimitive": 9,
+      "sourceMaterial": "V16 \u2022 special collection | Chapter spine \u2022 10",
+      "vertexCount": 873,
+      "triangleCount": 1536,
+      "runtimeUV0Min": [
+        0.251953125,
+        0.50390625
+      ],
+      "runtimeUV0Max": [
+        0.373046875,
+        0.99609375
+      ],
+      "cellPixelBounds": [
+        644,
+        4,
+        56,
+        504
+      ],
+      "actualOutwardSourceNormalRange": [
+        0.046221903588453565,
+        0.9999595168844528
+      ],
+      "changedTexelCount": 6861,
+      "unchangedTexelCount": 21363,
+      "outwardDarkBefore": 3045,
+      "outwardDarkAfter": 0,
+      "bottomDarkBefore": 235,
+      "bottomDarkAfter": 0,
+      "validSourceUnchanged": true,
+      "frontMedianSource": 194.2504,
+      "frontMedianCorrected": 194.2504
+    },
+    "chapter-a2-06": {
+      "node": "archived-neutral-chapter-a2-06",
+      "sourcePrimitive": 9,
+      "sourceMaterial": "V16 \u2022 special collection | Chapter spine \u2022 11",
+      "vertexCount": 873,
+      "triangleCount": 1536,
+      "runtimeUV0Min": [
+        0.376953125,
+        0.50390625
+      ],
+      "runtimeUV0Max": [
+        0.498046875,
+        0.99609375
+      ],
+      "cellPixelBounds": [
+        708,
+        4,
+        56,
+        504
+      ],
+      "actualOutwardSourceNormalRange": [
+        0.03366823331930847,
+        0.9999595168844528
+      ],
+      "changedTexelCount": 0,
+      "unchangedTexelCount": 28224,
+      "outwardDarkBefore": 0,
+      "outwardDarkAfter": 0,
+      "bottomDarkBefore": 0,
+      "bottomDarkAfter": 0,
+      "validSourceUnchanged": true,
+      "frontMedianSource": 194.3948,
+      "frontMedianCorrected": 194.3948
+    },
+    "chapter-a2-ex": {
+      "node": "archived-neutral-chapter-a2-ex",
+      "sourcePrimitive": 9,
+      "sourceMaterial": "V16 \u2022 special collection | Chapter spine \u2022 12",
+      "vertexCount": 873,
+      "triangleCount": 1536,
+      "runtimeUV0Min": [
+        0.501953125,
+        0.50390625
+      ],
+      "runtimeUV0Max": [
+        0.623046875,
+        0.99609375
+      ],
+      "cellPixelBounds": [
+        772,
+        4,
+        56,
+        504
+      ],
+      "actualOutwardSourceNormalRange": [
+        0.029197808108593345,
+        0.9999595168844528
+      ],
+      "changedTexelCount": 0,
+      "unchangedTexelCount": 28224,
+      "outwardDarkBefore": 0,
+      "outwardDarkAfter": 0,
+      "bottomDarkBefore": 0,
+      "bottomDarkAfter": 0,
+      "validSourceUnchanged": true,
+      "frontMedianSource": 193.5392,
+      "frontMedianCorrected": 193.5392
+    }
+  },
+  "geometryChanged": false,
+  "uv0Changed": false,
+  "sourceLightingMapsChanged": false,
+  "additionalTriangles": 0
+}

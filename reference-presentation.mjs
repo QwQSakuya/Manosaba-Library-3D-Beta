@@ -86,26 +86,26 @@ const PREMISES={
 'act01-chex':'与主线不同的选择及共通结局记录。','act02-chex':'与主线不同的选择及共通结局记录。'};
 export async function makeInteriorPages(entry,rig,window,previewAllowed){
  const source=await paperImage(),ming='"Noto Serif SC Variable"',display='"Bodoni Moda Variable"',tools='"Manrope Variable"';
- const premise=previewAllowed?(entry.key==='act01-ch01'?PREMISES[entry.key]:(entry.route.premise??PREMISES[entry.key])):null;
+ const premise=previewAllowed?((entry.key==='act01-ch01'||entry.key==='act01-0101Adv02')?PREMISES[entry.key==='act01-0101Adv02'?'act01-ch01':entry.key]:(entry.route.editorialSourceExcerpt??entry.route.premise??PREMISES[entry.key==='act01-0101Adv02'?'act01-ch01':entry.key])):null;
  await Promise.all([document.fonts.load('500 42px '+ming,entry.title+' '+(premise??'')+' '+(entry.route.title??'')+' 魔法少女ノ魔女裁判'),document.fonts.load('600 80px '+ming,entry.title),document.fonts.load('600 76px '+display,'Manosaba Library'),document.fonts.load('italic 400 62px '+display,'Awakening'),document.fonts.load('500 38px '+tools,'ACT I 01'),document.fonts.ready]);
  const actualPreview=entry.route.preview,sourceStill=actualPreview?.sceneImage??actualPreview?.segments?.find(s=>s.background)?.background;
  const contextual=actualPreview?.assets?.find(a=>a.url?.includes('Background_')&&a.url!==sourceStill)?.url;
  const actualSourceArt=entry.route.sourceArt?.find(a=>a.id?.startsWith('Background_'))??entry.route.sourceArt?.[0];
  const srcPath=previewAllowed?(contextual??sourceStill??entry.route.editorialArt?.image??actualSourceArt?.image):null;let art=null;
- if(srcPath){try{art=await new Promise((resolve,reject)=>{const im=new Image();im.onload=()=>resolve(im);im.onerror=reject;im.src=new URL(srcPath,location.href).href})}catch{}}
+ if(srcPath){try{art=await new Promise((resolve,reject)=>{const im=new Image();im.onload=()=>resolve(im);im.onerror=reject;im.src=new URL(srcPath.startsWith('/Manosaba-Library/')?'./'+srcPath.slice(1):srcPath,location.href).href})}catch{}}
  const W=1280,H=1920,build=(side)=>{const c=document.createElement('canvas'),scale=side==='left'?1.5:.5;c.width=Math.round(W*scale);c.height=Math.round(H*scale);const g=c.getContext('2d');g.scale(scale,scale);g.drawImage(source,0,0,W,H);g.fillStyle='rgba(246,241,228,.60)';g.fillRect(0,0,W,H);
  const ink='#100b08',quiet='#35291e';
  function txt(t,x,y,size,weight=500,color=ink,font=ming,italic=false,tracking=0){g.font=(italic?'italic ':'')+weight+' '+size+'px '+font;g.fillStyle=color;if('letterSpacing' in g)g.letterSpacing=tracking+'px';if(weight>=600&&color===ink){g.strokeStyle=color;g.lineWidth=Math.max(.55,size*.012);g.lineJoin='round';g.strokeText(t,x,y)}g.fillText(t,x,y);if('letterSpacing' in g)g.letterSpacing='0px'}
  function lines(t,maxW,size){g.font='600 '+size+'px '+ming;const parts=[];let line='';for(const ch of t){if(line&&g.measureText(line+ch).width>maxW&&!/^[，。！？；：、）】」』]$/.test(ch)){parts.push(line);line=ch}else line+=ch}if(line)parts.push(line);if(parts.length>1&&parts.at(-1).length<=2){const last=parts.pop(),prev=parts.pop(),cut=Math.max(1,prev.length-3);parts.push(prev.slice(0,cut),prev.slice(cut)+last)}return parts}
  function rule(y,x=92,w=W-184){g.fillStyle='rgba(74,53,31,.22)';g.fillRect(x,y,w,2)}
  if(side==='left'){
- const n=entry.key.endsWith('ex')?'EX':String(Number(entry.key.slice(-2))).padStart(2,'0');
+ const n=entry.route.shortTitle??(entry.key.endsWith('ex')?'EX':String(Number(entry.key.slice(-2))).padStart(2,'0'));
  txt('Manosaba',94,132,76,600,ink,display,false,1);txt('Library',94,213,76,600,ink,display,false,1);g.textAlign='right';txt(n,W-94,143,38,500,quiet,tools);g.textAlign='left';
  if(art){const x=94,y=510,ww=502,hh=637,scale=Math.max(ww/art.width,hh/art.height);g.save();g.beginPath();g.rect(x,y,ww,hh);g.clip();g.drawImage(art,x+(ww-art.width*scale)/2,y+(hh-art.height*scale)/2,art.width*scale,art.height*scale);g.restore()}
- if(premise){const bx=art?660:94,size=art?50:55;for(const [i,line] of (entry.key==='act01-ch01'?['艾玛从噩梦中惊醒，','发现自己身处','陌生的牢房。']:lines(premise,W-bx-98,size)).entries())txt(line,bx,563+i*84,size,600,ink,ming,false,.6)}
+ if(premise){const bx=art?660:94,size=art?50:55;for(const [i,line] of ((entry.key==='act01-ch01'||entry.key==='act01-0101Adv02')?['艾玛从噩梦中惊醒，','发现自己身处','陌生的牢房。']:lines(premise,W-bx-98,size)).entries())txt(line,bx,563+i*84,size,600,ink,ming,false,.6)}
  let size=82;g.font='600 '+size+'px '+ming;while(g.measureText(entry.title).width>W-190&&size>52){size-=4;g.font='600 '+size+'px '+ming}
  txt(entry.title,94,1290,size,600,ink,ming,false,3);
- if(entry.key==='act01-ch01'){txt('Awakening',94,1380,65,450,quiet,display,true,1);txt(entry.route.title??entry.title,94,1470,44,500,quiet,ming)}else txt(entry.route.title??entry.title,94,1390,44,500,quiet,ming);
+ if((entry.key==='act01-ch01'||entry.key==='act01-0101Adv02')){txt('Awakening',94,1380,65,450,quiet,display,true,1);txt(entry.route.title??entry.title,94,1470,44,500,quiet,ming)}else txt(entry.route.chapterTitle?entry.route.chapterTitle+' · '+entry.route.phaseLabel:entry.route.title??entry.title,94,1390,44,500,quiet,ming);
  rule(1720);txt('魔法少女ノ魔女裁判',94,1788,34,500,quiet,ming);g.textAlign='right';txt(entry.act,W-94,1788,34,500,quiet,tools);g.textAlign='left';
  } // Right physical paper remains genuinely blank during hinge transition;
  // it is hidden with its backing at the 2D Reader presentation endpoint.

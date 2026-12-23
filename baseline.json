@@ -379,5 +379,6 @@
   "mobileStartupRawAsset": "split-exact/room-overview-v33-mobile-raw.gltf",
   "motionPixelRatioFloor": 0.45,
   "rowPlacement": true,
-  "repairShelfJoints": true
+  "repairShelfJoints": true,
+  "fileRowPlacement": true
 }

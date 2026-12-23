@@ -20,6 +20,7 @@
 .sr-only{position:absolute!important;clip:rect(0,0,0,0);height:1px;width:1px;overflow:hidden;white-space:nowrap}nav.debug-nav{display:none!important}.hint{padding:4px 10px;color:#8c7c66;text-align:center;font:10px/1.6 system-ui,sans-serif;letter-spacing:.035em}.stage:focus-within{outline:none}main:has(.stage.shelf-focus){width:100%;max-width:none}.stage.shelf-focus{height:100svh;aspect-ratio:auto!important}main:has(.stage.shelf-focus)>.hint{display:none}
 @media(max-width:620px){.stage:not(.shelf-focus){aspect-ratio:1.45/1!important}.quiet{font-size:11px;padding:6px 8px}.quiet.index{top:8px;right:8px}.quiet.back{top:8px;left:8px}#library-index{right:8px;top:42px;max-height:calc(100% - 50px);padding:10px 12px}#book-hover{width:min(220px,68%)} .hover-title{font-size:18px}.hover-act.english{font-size:15px}}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;transition:none!important;animation:none!important}}
+.stage[style*="clip-path"] .quiet.back{transform:translate(var(--optical-left,0px),var(--optical-top,0px))}.stage[style*="clip-path"] .quiet.index{transform:translate(calc(-1*var(--optical-right,0px)),var(--optical-top,0px))}
 </style>
 <main aria-label="Manosaba Library">
  <section class="stage" id="stage" aria-label="Interactive original library room">
@@ -38,5 +39,5 @@
  <nav class="debug-nav" aria-hidden="true"><div id="buttons"></div><label><input id="baked" type="checkbox" checked>baked</label><span id="stats"></span></nav>
 </main>
 <script type="importmap">{"imports":{"three":"./vendor/build/three.module.js","three/webgpu":"./vendor/build/three.webgpu.js","three/addons/":"./vendor/examples/jsm/"}}</script>
-<script type="module" src="viewer.mjs?v=row23"></script>
+<script type="module" src="viewer.mjs?v=row406"></script>
 </html>

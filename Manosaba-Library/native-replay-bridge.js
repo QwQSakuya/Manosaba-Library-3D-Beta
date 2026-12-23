@@ -9,7 +9,7 @@ let mode=location.pathname.endsWith('/reader.html')?'reader':'playback';
 let interactive=false,wantExit=false;
 const valid=/^#story\/(act01|act02)\/[A-Za-z0-9_-]+\/read\/[A-Za-z0-9_-]+\/(timeline|scroll)$/.test(requested) && Number.isInteger(gate)&&gate>=1&&gate<=12;
 if(!valid){console.error('Native replay launch rejected invalid route/progress');return;}
-let muted=qs.get('mute')!=='0', started=false, ready=false, lockedPick=false, finished=false;
+let muted=qs.get('mute')!=='0', started=false, ready=false, lockedPick=false, finished=false,readerSettling=false,readerGeneration=0;
 const stage=()=>document.querySelector('dialog.replay-dialog[open] .replay-stage');
 const activeLabel=()=>location.hash.split('/')[4]||'';
 const report=(type, extra={})=>{if(parent!==window)parent.postMessage({type,route:requested,activeLabel:activeLabel(),actual:true,...extra},location.origin);};
@@ -43,7 +43,13 @@ function activate(){
  }
  const replayBtn=document.querySelector('.play-entry');
  if(replayBtn&&mode==='reader'){
-  const row=document.querySelector('.transcript .utterance'); if(row&&!ready){ready=state.ready=true;state.closing=false;wantExit=false;const message={text:row.textContent,gate,mode};report('native-reader:ready',message);report('native-replay:reader-ready',message);}return;
+  const row=document.querySelector('.transcript .utterance'); if(row&&!ready&&!readerSettling){readerSettling=true;const gen=++readerGeneration;
+   const sleep=ms=>new Promise(r=>setTimeout(r,ms));
+   (async()=>{const imgs=[...document.images].filter(i=>{const q=i.getBoundingClientRect();return q.width>0&&q.height>0&&q.top<=innerHeight+100&&q.bottom>=0});
+    await Promise.race([Promise.allSettled([document.fonts?.ready,...imgs.map(i=>i.decode?i.decode():Promise.resolve())]),sleep(5000)]);
+    let last='',stable=0;for(let i=0;i<60&&stable<3;i++){if(finished||gen!==readerGeneration||mode!=='reader')return;const r=document.querySelector('.transcript .utterance');if(!r){stable=0;await sleep(45);continue}const q=r.getBoundingClientRect(),sig=[r.textContent,Math.round(q.x),Math.round(q.y),Math.round(q.width),Math.round(q.height),document.body.scrollHeight,innerWidth,innerHeight,document.fonts?.status].join('|');stable=sig===last&&document.fonts?.status!=='loading'?stable+1:0;last=sig;await sleep(45)}
+    if(finished||gen!==readerGeneration||mode!=='reader')return;readerSettling=false;if(stable<3)return;const current=document.querySelector('.transcript .utterance');if(!current)return;ready=state.ready=true;state.closing=false;wantExit=false;const message={text:current.textContent,gate,mode,settledNativeLayout:true,viewport:[innerWidth,innerHeight]};report('native-reader:ready',message);report('native-replay:reader-ready',message);
+   })().catch(()=>{if(gen===readerGeneration)readerSettling=false});}return;
  }
  if(replayBtn&&!started){started=state.started=true;replayBtn.click();return;}
  if(!replayBtn&&!lockedPick){
@@ -64,8 +70,8 @@ window.addEventListener('message',e=>{
  if(e.data.type==='native-replay:mute')setMute(e.data.value);
  if(e.data.type==='native-replay:pause')setPause(e.data.value);
  if(e.data.type==='native-replay:interactive')interactive=!!e.data.value;
- if(e.data.type==='native-replay:reader'){wantExit=true;mode='reader';ready=state.ready=false;started=state.started=false;state.closing=false;activate();}
- if(e.data.type==='native-replay:play'){wantExit=false;mode='playback';ready=state.ready=false;started=state.started=false;state.closing=false;activate();}
+ if(e.data.type==='native-replay:reader'){readerGeneration++;readerSettling=false;wantExit=true;mode='reader';ready=state.ready=false;started=state.started=false;state.closing=false;activate();}
+ if(e.data.type==='native-replay:play'){readerGeneration++;readerSettling=false;wantExit=false;mode='playback';ready=state.ready=false;started=state.started=false;state.closing=false;activate();}
  if(e.data.type==='native-replay:stop'){finished=true;clearInterval(timer);setPause(true);report('native-replay:stopped');}
 });
 window.addEventListener('keydown',e=>{if(interactive&&mode==='reader'&&e.key==='Escape'&&!document.querySelector('dialog[open]')){e.preventDefault();e.stopImmediatePropagation();report('native-reader:back');}},true);
