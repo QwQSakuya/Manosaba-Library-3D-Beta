@@ -1,0 +1,67 @@
+{
+  "sourceSHA256": "1deaaad10be6b1962f8e9ae935190df231788f6089d6ddad6ee032d2f3914a1b",
+  "sourceBinarySHA256": "9e2c620dac2b45cd4af4d7fb65ca8e5653ad25fdea5272405419b31727fd283e",
+  "method": "Actual material primitive index simplification, no Prune, absolute metre error bound, all source positions/normal/UV0/UV1 retained at indexed vertices; original full geometry remains available. Near-camera exact original.",
+  "records": [
+    {
+      "node": "Room_Furniture_06",
+      "primitive": 0,
+      "material": "V15 ARCH | chair hand-rubbed golden walnut",
+      "sourceAccessor": 1353,
+      "sourceVertices": 3142,
+      "sourceIndices": 12324,
+      "lodIndices": 6162,
+      "byteOffset": 0,
+      "byteLength": 24648,
+      "errorMeters": 0.0011498263338580728,
+      "hardMinDistanceMeters": 2,
+      "sourceVertexIndicesOnly": true
+    },
+    {
+      "node": "Room_Furniture_06",
+      "primitive": 1,
+      "material": "Indigo velvet upholstery",
+      "sourceAccessor": 1358,
+      "sourceVertices": 1544,
+      "sourceIndices": 6564,
+      "lodIndices": 3282,
+      "byteOffset": 24648,
+      "byteLength": 13128,
+      "errorMeters": 0.0007930334541015327,
+      "hardMinDistanceMeters": 2,
+      "sourceVertexIndicesOnly": true
+    },
+    {
+      "node": "Room_Furniture_08",
+      "primitive": 0,
+      "material": "V15 ARCH | chair hand-rubbed golden walnut",
+      "sourceAccessor": 1398,
+      "sourceVertices": 3144,
+      "sourceIndices": 12324,
+      "lodIndices": 6162,
+      "byteOffset": 37776,
+      "byteLength": 24648,
+      "errorMeters": 0.0011611630907282233,
+      "hardMinDistanceMeters": 2,
+      "sourceVertexIndicesOnly": true
+    },
+    {
+      "node": "Room_Furniture_08",
+      "primitive": 1,
+      "material": "Indigo velvet upholstery",
+      "sourceAccessor": 1403,
+      "sourceVertices": 1542,
+      "sourceIndices": 6564,
+      "lodIndices": 3282,
+      "byteOffset": 62424,
+      "byteLength": 13128,
+      "errorMeters": 0.0008098924299702048,
+      "hardMinDistanceMeters": 2,
+      "sourceVertexIndicesOnly": true
+    }
+  ],
+  "selectedFullTriangles": 12592,
+  "selectedLODtriangles": 6296,
+  "allTargetGroupTriangles": 643110,
+  "reduction": 6296
+}

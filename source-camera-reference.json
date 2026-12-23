@@ -1,0 +1,154 @@
+{
+  "center": {
+    "position": [
+      0.0,
+      1.4299999475479126,
+      7.800000190734863
+    ],
+    "target": [
+      0.0,
+      1.4299999475479126,
+      -12.0
+    ],
+    "yfovRadians": 0.6911111611634243,
+    "aspect": 2.0,
+    "verticalLensShiftNDC": 0.016,
+    "width": 1600,
+    "height": 800,
+    "file": "V29b-center-actual.png",
+    "label": "Matched source camera"
+  },
+  "shelf-left": {
+    "position": [
+      -2.450000047683716,
+      2.490000009536743,
+      2.700000047683716
+    ],
+    "target": [
+      -2.450000047683716,
+      2.490000009536743,
+      -0.05000000074505806
+    ],
+    "yfovRadians": 0.47311561908803174,
+    "aspect": 1.7777777777777777,
+    "verticalLensShiftNDC": 0.0,
+    "width": 1600,
+    "height": 900,
+    "file": "V28-shelf-left.png",
+    "label": "Act I shelf"
+  },
+  "shelf-right": {
+    "position": [
+      2.450000047683716,
+      2.490000009536743,
+      2.700000047683716
+    ],
+    "target": [
+      2.450000047683716,
+      2.490000009536743,
+      -0.05000000074505806
+    ],
+    "yfovRadians": 0.47311561908803174,
+    "aspect": 1.7777777777777777,
+    "verticalLensShiftNDC": 0.0,
+    "width": 1600,
+    "height": 900,
+    "file": "V28-shelf-right.png",
+    "label": "Act II shelf"
+  },
+  "desk-chair": {
+    "position": [
+      -0.8999999761581421,
+      1.649999976158142,
+      4.150000095367432
+    ],
+    "target": [
+      -3.75,
+      0.7300000190734863,
+      1.2999999523162842
+    ],
+    "yfovRadians": 0.6761322456736509,
+    "aspect": 1.6,
+    "verticalLensShiftNDC": 0.0,
+    "width": 1600,
+    "height": 1000,
+    "file": "V28-desk-chair.png",
+    "label": "Reading desk and chair"
+  },
+  "tree-floor": {
+    "position": [
+      0.0,
+      1.649999976158142,
+      -5.0
+    ],
+    "target": [
+      0.0,
+      3.3499999046325684,
+      -10.800000190734863
+    ],
+    "yfovRadians": 0.7640896748741035,
+    "aspect": 1.6,
+    "verticalLensShiftNDC": 0.0,
+    "width": 1440,
+    "height": 900,
+    "file": "V28-tree-floor.png",
+    "label": "Physical tree and rear close"
+  },
+  "hero-book-close": {
+    "position": [
+      -2.5999999046325684,
+      2.549999952316284,
+      1.0099999904632568
+    ],
+    "target": [
+      -2.619999885559082,
+      2.5399999618530273,
+      0.014999999664723873
+    ],
+    "yfovRadians": 0.30999348384788195,
+    "aspect": 1.6,
+    "verticalLensShiftNDC": 0.0,
+    "width": 1600,
+    "height": 1000,
+    "file": "V28-hero-book-close.png",
+    "label": "Actual chapter spines"
+  },
+  "support-front": {
+    "position": [
+      -2.1,
+      2.53,
+      1.03
+    ],
+    "target": [
+      -2.46,
+      2.385,
+      -0.15
+    ],
+    "yfovRadians": 0.42161354581928556,
+    "aspect": 1.5294117647058822,
+    "verticalLensShiftNDC": 0.0,
+    "width": 1300,
+    "height": 850,
+    "file": "V29-support-front-actual.png",
+    "label": "Actual grounded front support macro"
+  },
+  "deep-clipping": {
+    "position": [
+      2.02,
+      2.295,
+      -8.12
+    ],
+    "target": [
+      2.3,
+      2.29,
+      -9.17
+    ],
+    "yfovRadians": 0.36372475692080647,
+    "aspect": 1.5294117647058822,
+    "verticalLensShiftNDC": 0.0,
+    "width": 1300,
+    "height": 850,
+    "file": "V29b-deep-clipping-actual.png",
+    "label": "Actual corrected inherited deep-book macro"
+  }
+}

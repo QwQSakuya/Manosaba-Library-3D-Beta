@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="zh-Hans">
+<meta name="robots" content="noindex,nofollow">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Manosaba Library | 藏書室</title>
+<link rel="stylesheet" href="fonts/source-design/noto-serif-sc/index.css">
+<link rel="stylesheet" href="fonts/source-design/bodoni-moda/standard.css">
+<link rel="stylesheet" href="fonts/source-design/bodoni-moda/standard-italic.css">
+<link rel="stylesheet" href="fonts/source-design/manrope/index.css">
+<style>
+:root{color-scheme:dark;--ink:#e9e1d0;--muted:#b8ac97;--paper:#d6c5a6;--dark:#191612;--line:#eae0c9aa;font-family:'Noto Serif SC Variable','Songti SC',serif}
+*{box-sizing:border-box}html,body{margin:0;min-height:100%;background:#17140f;color:var(--ink)}body{display:grid;min-height:100svh;place-items:center;overflow-x:hidden}main{width:min(100%,1800px)}.stage{position:relative;width:100%;aspect-ratio:2/1;background:#100d0b;overflow:hidden;touch-action:none;isolation:isolate}canvas{display:block;width:100%;height:100%;touch-action:none;outline:none;cursor:grab}canvas:active{cursor:grabbing}canvas.book-target{cursor:pointer}canvas.book-dragging{cursor:grabbing}canvas.book-open{cursor:default}
+#status{position:absolute;inset:0;display:grid;place-items:center;background:#17140f;color:#c3b49b;z-index:3;pointer-events:none;letter-spacing:.08em;font-size:13px}#status[hidden],[hidden]{display:none!important}
+#library-overlay{position:absolute;inset:0;z-index:2;pointer-events:none}.quiet{position:absolute;display:inline-flex;align-items:center;justify-content:center;min-width:48px;min-height:44px;padding:5px 4px;border:0;background:none;color:#e8d9c1;cursor:pointer;pointer-events:auto;font:500 13px/1.4 'Noto Serif SC Variable',serif;letter-spacing:.07em;text-shadow:0 1px 6px #0008;opacity:.78}.quiet:hover,.quiet:focus-visible{opacity:1;color:#fff}.quiet:focus-visible{outline:.5px solid #ead9ba;outline-offset:2px}.quiet.index{right:16px;top:10px}.quiet.back{left:16px;top:10px}#interaction-message{position:absolute;left:15px;bottom:12px;color:#d9c7a7;letter-spacing:.06em;font-size:12px;pointer-events:none;text-shadow:0 1px 5px #000}
+#book-tether{position:absolute;inset:0;width:100%;height:100%;overflow:visible;pointer-events:none}#book-tether line{stroke:#f4e8d5;stroke-opacity:.72;stroke-width:.5;vector-effect:non-scaling-stroke}
+#book-hover{position:absolute;width:min(330px,44%);pointer-events:none;color:#f5e9d7;text-shadow:0 2px 5px #0008;z-index:3;font-family:'Noto Serif SC Variable',serif}.hover-title{font-size:20px;font-weight:500;line-height:1.3;letter-spacing:.09em}.hover-act{font:400 13px/1.45 'Noto Serif SC Variable',serif;color:#d9c2a0;margin-top:4px;letter-spacing:.04em}.hover-act.english{font:italic 400 17px/1.35 'Bodoni Moda Variable',serif;letter-spacing:.015em}
+#live-tile{position:absolute;left:0;top:0;transform-origin:0 0;z-index:4;pointer-events:none;background:#110e13;overflow:hidden;will-change:transform;opacity:1;isolation:isolate}#live-tile.hover-mode{border-radius:16px;box-shadow:0 0 0 1px #e1d6c33a}#live-tile.read-mode{border-radius:0;box-shadow:none;pointer-events:auto;cursor:pointer}#live-tile.expand-mode,#live-tile.full-mode{position:absolute;z-index:500;pointer-events:auto;border-radius:0;box-shadow:none}#reader-gateway{display:block;position:absolute;inset:0;color:inherit;text-decoration:none;pointer-events:inherit;overflow:hidden;cursor:inherit}#reader-gateway:focus-visible{outline:2px solid #e6d1ad;outline-offset:-3px}#native-surface{position:absolute;inset:0;overflow:hidden;background:#110e13}#native-surface iframe{position:absolute;display:block;border:0;transform-origin:0 0;pointer-events:none;background:#110e13}#live-tile.full-mode #reader-gateway{pointer-events:none;cursor:auto}#live-tile.full-mode iframe{pointer-events:auto;cursor:auto}
+#library-index{position:absolute;right:15px;top:53px;width:min(330px,calc(100% - 30px));max-height:calc(100% - 66px);overflow:auto;touch-action:pan-y;overscroll-behavior:contain;-webkit-overflow-scrolling:touch;pointer-events:auto;background:#201a13f5;backdrop-filter:blur(12px);border:1px solid #84745b;margin:0;padding:14px 17px 18px;box-shadow:0 10px 40px #0009}#library-index h1{font-size:19px;font-weight:400;letter-spacing:.08em;margin:0 0 6px}#library-index .index-intro{font:10px/1.35 system-ui,sans-serif;color:#c6b79d;margin:0 0 14px}.preview-option{display:flex;gap:7px;align-items:center;color:#c6b79d;font:500 11px 'Manrope Variable','Noto Serif SC Variable',sans-serif}.preview-option select{max-width:100%;border:1px solid #6f5b41;background:#231b11;color:#ebd9b5;padding:4px;font:500 11px 'Manrope Variable','Noto Serif SC Variable',sans-serif}.shelf-index h2{font-size:13px;letter-spacing:.12em;color:#cdb58e;font-weight:400;margin:12px 0 1px;border-bottom:1px solid #66573f;padding-bottom:5px}.shelf-index button{display:flex;width:100%;justify-content:space-between;background:none;border:0;border-bottom:1px solid #55452f83;padding:10px 0;color:#f1e6d3;font:500 14px 'Noto Serif SC Variable',serif;text-align:left;cursor:pointer;gap:10px}.shelf-index button small{font:500 10px 'Manrope Variable','Noto Serif SC Variable',sans-serif;letter-spacing:.08em;color:#b2a188;align-self:center}.shelf-index button:focus-visible,.shelf-index button:hover{outline:none;color:#ffeab4;background:#63513844}.shelf-index button:focus-visible{outline:1px solid #d4b989;outline-offset:2px}
+
+.sr-only{position:absolute!important;clip:rect(0,0,0,0);height:1px;width:1px;overflow:hidden;white-space:nowrap}nav.debug-nav{display:none!important}.hint{padding:4px 10px;color:#8c7c66;text-align:center;font:10px/1.6 system-ui,sans-serif;letter-spacing:.035em}.stage:focus-within{outline:none}main:has(.stage.shelf-focus){width:100%;max-width:none}.stage.shelf-focus{height:100svh;aspect-ratio:auto!important}main:has(.stage.shelf-focus)>.hint{display:none}
+@media(max-width:620px){.stage:not(.shelf-focus){aspect-ratio:1.45/1!important}.quiet{font-size:11px;padding:6px 8px}.quiet.index{top:8px;right:8px}.quiet.back{top:8px;left:8px}#library-index{right:8px;top:42px;max-height:calc(100% - 50px);padding:10px 12px}#book-hover{width:min(220px,68%)} .hover-title{font-size:18px}.hover-act.english{font-size:15px}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;transition:none!important;animation:none!important}}
+</style>
+<main aria-label="Manosaba Library">
+ <section class="stage" id="stage" aria-label="Interactive original library room">
+  <div id="status" role="status">Preparing the library…</div>
+  <div id="library-overlay">
+   <svg id="book-tether" aria-hidden="true" hidden><line id="book-tether-top" x1="0" y1="0" x2="0" y2="0"/><line id="book-tether-line" x1="0" y1="0" x2="0" y2="0"/></svg>
+   <div id="book-hover" hidden aria-hidden="true"><div id="hover-title" class="hover-title"></div><div id="hover-act" class="hover-act"></div></div>
+   <button class="quiet index" id="library-index-button" type="button" aria-expanded="false" aria-controls="library-index"><span>目录</span></button>
+   <button class="quiet back" id="library-return" type="button" hidden><span>〈 返回</span></button>
+   <aside id="library-index" aria-label="Chapter index" hidden><h1>目录</h1><label class="preview-option">预览范围 <select id="preview-progress" aria-label="预览进度"><option value="1">第一案</option><option value="5">第一周目（剧透）</option><option value="12">全篇（剧透）</option></select></label><div id="index-sections"></div></aside>
+   <div id="live-tile" hidden><a id="reader-gateway"><span id="reader-title" class="sr-only"></span><div id="native-surface"></div></a></div>
+   <div id="interaction-message" role="status" aria-live="polite"></div>
+  </div>
+ </section>
+ 
+ <nav class="debug-nav" aria-hidden="true"><div id="buttons"></div><label><input id="baked" type="checkbox" checked>baked</label><span id="stats"></span></nav>
+</main>
+<script type="importmap">{"imports":{"three":"./vendor/build/three.module.js","three/webgpu":"./vendor/build/three.webgpu.js","three/addons/":"./vendor/examples/jsm/"}}</script>
+<script type="module" src="viewer.mjs"></script>
+</html>

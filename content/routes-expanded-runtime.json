@@ -1,0 +1,3030 @@
+{
+  "version": "V33 actual 21 +2",
+  "routes": {
+    "act01-ch01": {
+      "title": "一周目 · 第一案",
+      "shortTitle": "第一案 · 日常",
+      "volume": 1,
+      "phase": "daily",
+      "shelfGroup": "act01-daily",
+      "sourceSection": "A1C1",
+      "requiresExplicitUnlock": false,
+      "premise": "关于囚牢的序幕，接续艾玛从噩梦中醒来的场景。",
+      "act": "act01",
+      "chapter": "01",
+      "node": "0101Adv02",
+      "line": "0101Adv02_Ema001",
+      "progressRequired": 1,
+      "readerURL": "https://qwqsakuya.github.io/Manosaba-Library/#story/act01/0101Adv02/read/0101Adv02_Ema001/timeline",
+      "nativeReaderURL": "/Manosaba-Library-3D-Beta/Manosaba-Library/reader.html?progress=1#story/act01/0101Adv01/read/0101Adv01_Narrative001/timeline",
+      "nativeReplayURL": "/Manosaba-Library-3D-Beta/Manosaba-Library/replay.html?progress=1#story/act01/0101Adv01/read/0101Adv01_Narrative001/timeline",
+      "timelineURL": "https://qwqsakuya.github.io/Manosaba-Library/#story/act01/0101Adv02/timeline",
+      "sourceJSON": "https://qwqsakuya.github.io/Manosaba-Library/story/act01/01.json",
+      "sourceMediaJSON": "https://qwqsakuya.github.io/Manosaba-Library/story/act01/01.media.json",
+      "sourceJapaneseJSON": "https://qwqsakuya.github.io/Manosaba-Library/story/act01/01.ja.json",
+      "sourceArt": [
+        {
+          "id": "Still_140_001",
+          "image": "/Manosaba-Library-3D-Beta/Manosaba-Library/_astro/Still_140_001.DsUEUzaT.webp",
+          "thumb": "/Manosaba-Library-3D-Beta/Manosaba-Library/_astro/Still_140_001.Dq-vzosZ.webp"
+        },
+        {
+          "id": "Still_140_002",
+          "image": "/Manosaba-Library-3D-Beta/Manosaba-Library/_astro/Still_140_002.BHkZGiIX.webp",
+          "thumb": "/Manosaba-Library-3D-Beta/Manosaba-Library/_astro/Still_140_002.DKQ87BWK.webp"
+        }
+      ],
+      "approvedAwakeningAlternative": {
+        "act": "act01",
+        "chapter": "01",
+        "node": "0101Adv02",
+        "line": "0101Adv02_Ema001",
+        "progressRequired": 1,
+        "readerURL": "https://qwqsakuya.github.io/Manosaba-Library/#story/act01/0101Adv02/read/0101Adv02_Ema001/timeline",
+        "nativeReaderURL": "/Manosaba-Library-3D-Beta/Manosaba-Library/reader.html?progress=1#story/act01/0101Adv02/read/0101Adv02_Ema001/timeline",
+        "nativeReplayURL": "/Manosaba-Library-3D-Beta/Manosaba-Library/replay.html?progress=1#story/act01/0101Adv02/read/0101Adv02_Ema001/timeline",
+        "timelineURL": "https://qwqsakuya.github.io/Manosaba-Library/#story/act01/0101Adv02/timeline",
+        "sourceJSON": "https://qwqsakuya.github.io/Manosaba-Library/story/act01/01.json",
+        "sourceMediaJSON": "https://qwqsakuya.github.io/Manosaba-Library/story/act01/01.media.json",
+        "sourceJapaneseJSON": "https://qwqsakuya.github.io/Manosaba-Library/story/act01/01.ja.json",
+        "sourceArt": [
+          {
+            "id": "Still_490_001",
+            "image": "/Manosaba-Library-3D-Beta/Manosaba-Library/_astro/Still_490_001.CoB_HDO6.webp",
+            "thumb": "/Manosaba-Library-3D-Beta/Manosaba-Library/_astro/Still_490_001.WEKd6mq2.webp"
+          },
+          {
+            "id": "Background_001_001",
+            "image": "/Manosaba-Library-3D-Beta/Manosaba-Library/_astro/Background_001_001.CAH2mFnn.webp",
+            "thumb": "/Manosaba-Library-3D-Beta/Manosaba-Library/_astro/Background_001_001.BlB7n8sJ.webp"
+          },
+          {
+            "id": "Background_025_001",
+            "image": "/Manosaba-Library-3D-Beta/Manosaba-Library/_astro/Background_025_001.UtQ7QQzf.webp",
+            "thumb": "/Manosaba-Library-3D-Beta/Manosaba-Library/_astro/Background_025_001.Cz-hYY64.webp"
+          },
+          {
+            "id": "Background_001_002",
+            "image": "/Manosaba-Library-3D-Beta/Manosaba-Library/_astro/Background_001_002.CBVwonnD.webp",
+            "thumb": "/Manosaba-Library-3D-Beta/Manosaba-Library/_astro/Background_001_002.CSxMwiXu.webp"
+          }
+        ]
+      },
+      "preview": {
+        "type": "scripted-playback",
+        "sceneTitle": "噩梦初醒",
+        "node": "0101Adv02",
+        "sceneImage": "content/preview-assets/Still_490_001.webp",
+        "captions": [
+          {
+            "cursor": 0,
+            "label": "0101Adv02_Ema001",
+            "speaker": "Ema",
+            "text": "——不对！",
+            "image": null,
+            "duration": 1.550375,
+            "audio": "content/preview-assets/0101Adv02_Ema001.ogg"
+          },
+          {
+            "cursor": 1,
+            "label": "0101Adv02_Narrative001",
+            "speaker": "Narrative",
+            "text": "樱羽艾玛大喊着，爬起身来。",
+            "image": "content/preview-assets/Still_490_001.webp",
+            "duration": 2.0
+          },
+          {
+            "cursor": 2,
+            "label": "0101Adv02_Narrative002",
+            "speaker": "Narrative",
+            "text": "大概是因为做了噩梦，她的呼吸相当紊乱，\n而且满身都是汗水。",
+            "image": "content/preview-assets/Still_490_001.webp",
+            "duration": 3.465
+          },
+          {
+            "cursor": 3,
+            "label": "0101Adv02_Narrative003",
+            "speaker": "Narrative",
+            "text": "原来是做梦。她才刚安下心来——\n眼前的光景就逐渐清晰了起来。",
+            "image": "content/preview-assets/Still_490_001.webp",
+            "duration": 3.57
+          },
+          {
+            "cursor": 4,
+            "label": "0101Adv02_Ema002",
+            "speaker": "Ema",
+            "text": "咦，怎么回事，这里是……？",
+            "image": "content/preview-assets/Still_490_001.webp",
+            "duration": 2.0
+          },
+          {
+            "cursor": 5,
+            "label": "0101Adv02_Narrative004",
+            "speaker": "Narrative",
+            "text": "醒来的艾玛发现，这里不是她自己的房间。\n这是张做工粗糙的双层床，她睡在了这里的下铺。",
+            "image": "content/preview-assets/Still_490_001.webp",
+            "duration": 4.83
+          }
+        ],
+        "assets": [
+          {
+            "url": "content/preview-assets/Still_490_001.webp",
+            "sourceURL": "https://raw.githubusercontent.com/QwQSakuya/Manosaba-Library/main/assets/cg/stills/Still_490_001.webp",
+            "sha256": "edffa9abaf62c72429bd14037773bcaa659af000509088a50abf65ce74a9c828",
+            "bytes": 543382
+          },
+          {
+            "url": "content/preview-assets/Background_001_001.webp",
+            "sourceURL": "https://raw.githubusercontent.com/QwQSakuya/Manosaba-Library/main/assets/cg/background/Background_001_001.webp",
+            "sha256": "f6f062d1c20b88324a3413add018fcbcedde563a0d645fa669e20d123be00953",
+            "bytes": 1232058
+          },
+          {
+            "url": "content/preview-assets/0101Adv02_Ema001.ogg",
+            "sourceURL": "https://raw.githubusercontent.com/QwQSakuya/Manosaba-Library/main/assets/audio/voice/Act01_Chapter01/0101Adv02_Ema001.ogg",
+            "sha256": "51ec2127c534e55be513d254b08b23e07e2e347c1bbf876f2d09cd16f04635cb",
+            "bytes": 40529
+          }
+        ],
+        "sourceJSON": "https://qwqsakuya.github.io/Manosaba-Library/story/act01/01.json",
+        "sourceMediaJSON": "https://qwqsakuya.github.io/Manosaba-Library/story/act01/01.media.json",
+        "events": [
+          {
+            "order": 0,
+            "line": 1,
+            "cursor": 0,
+            "after": null,
+            "before": "0101Adv02_Ema001",
+            "op": "Gosub",
+            "ref": "System/System_Subroutine.BeginAdv"
+          },
+          {
+            "order": 1,
+            "line": 11,
+            "cursor": 1,
+            "after": "0101Adv02_Ema001",
+            "before": "0101Adv02_Narrative001",
+            "op": "PlaySfxModified",
+            "ref": [
+              "Sfx_1"
+            ],
+            "channel": "sfx",
+            "files": [
+              "web/assets/audio/sfx/Scenario/Sfx_Scenario_001 Wake up.ogg"
+            ]
+          },
+          {
+            "order": 2,
+            "line": 12,
+            "cursor": 1,
+            "after": "0101Adv02_Ema001",
+            "before": "0101Adv02_Narrative001",
+            "op": "Still",
+            "ref": "Still_490_001",
+            "channel": "still"
+          },
+          {
+            "order": 3,
+            "line": 14,
+            "cursor": 1,
+            "after": "0101Adv02_Ema001",
+            "before": "0101Adv02_Narrative001",
+            "op": "Overlay",
+            "ref": "#000000"
+          },
+          {
+            "order": 4,
+            "line": 23,
+            "cursor": 4,
+            "after": "0101Adv02_Narrative003",
+            "before": "0101Adv02_Ema002",
+            "op": "PlayBgm",
+            "ref": [
+              "Bgm_21_1"
+            ],
+            "channel": "music",
+            "files": [
+              "Assets/#WitchTrials/Audio/BGM/Common/Bgm_021_001_Loop.ogg"
+            ]
+          },
+          {
+            "order": 5,
+            "line": 27,
+            "cursor": 5,
+            "after": "0101Adv02_Ema002",
+            "before": "0101Adv02_Narrative004",
+            "op": "Still",
+            "ref": "Still_490_001",
+            "channel": "still"
+          }
+        ],
+        "spoilerGate": 1,
+        "kind": "scene",
+        "segments": [
+          {
+            "durationMs": 1550,
+            "background": null,
+            "speaker": "Ema",
+            "text": "——不对！",
+            "cursor": 0,
+            "label": "0101Adv02_Ema001",
+            "voice": "content/preview-assets/0101Adv02_Ema001.ogg"
+          },
+          {
+            "durationMs": 2000,
+            "background": "content/preview-assets/Still_490_001.webp",
+            "speaker": "Narrative",
+            "text": "樱羽艾玛大喊着，爬起身来。",
+            "cursor": 1,
+            "label": "0101Adv02_Narrative001"
+          },
+          {
+            "durationMs": 3465,
+            "background": "content/preview-assets/Still_490_001.webp",
+            "speaker": "Narrative",
+            "text": "大概是因为做了噩梦，她的呼吸相当紊乱，\n而且满身都是汗水。",
+            "cursor": 2,
+            "label": "0101Adv02_Narrative002"
+          },
+          {
+            "durationMs": 3570,
+            "background": "content/preview-assets/Still_490_001.webp",
+            "speaker": "Narrative",
+            "text": "原来是做梦。她才刚安下心来——\n眼前的光景就逐渐清晰了起来。",
+            "cursor": 3,
+            "label": "0101Adv02_Narrative003"
+          },
+          {
+            "durationMs": 2000,
+            "background": "content/preview-assets/Still_490_001.webp",
+            "speaker": "Ema",
+            "text": "咦，怎么回事，这里是……？",
+            "cursor": 4,
+            "label": "0101Adv02_Ema002"
+          },
+          {
+            "durationMs": 4830,
+            "background": "content/preview-assets/Still_490_001.webp",
+            "speaker": "Narrative",
+            "text": "醒来的艾玛发现，这里不是她自己的房间。\n这是张做工粗糙的双层床，她睡在了这里的下铺。",
+            "cursor": 5,
+            "label": "0101Adv02_Narrative004"
+          }
+        ],
+        "audioStatus": "First line actual Ema001 voice recovered. Ema002 local asset not available; remaining speech is timed captions. Source BGM and wake-up SFX verified as cues only, not bundled."
+      },
+      "source": "https://qwqsakuya.github.io/Manosaba-Library/story/act01/01.json",
+      "previewStatus": "verified local, authentic six-line original scene excerpt",
+      "canonicalOpening": "https://qwqsakuya.github.io/Manosaba-Library/#story/act01/0101Adv01/read/0101Adv01_Narrative001/timeline"
+    },
+    "act01-trial01": {
+      "title": "一周目 · 第一案 · 审判",
+      "shortTitle": "第一案 · 审判",
+      "volume": 1,
+      "phase": "trial",
+      "shelfGroup": "act01-trial",
+      "sourceSection": "A1C1Trial",
+      "requiresExplicitUnlock": true,
+      "premise": "第一场魔女审判从讨论该从何处开始展开。",
+      "act": "act01",
+      "chapter": "01",
+      "node": "0101Trial00",
+      "line": "0101Trial00_Leia001",
+      "progressRequired": 1,
+      "readerURL": "https://qwqsakuya.github.io/Manosaba-Library/#story/act01/0101Trial00/read/0101Trial00_Leia001/timeline",
+      "nativeReaderURL": "/Manosaba-Library-3D-Beta/Manosaba-Library/reader.html?progress=1#story/act01/0101Trial00/read/0101Trial00_Leia001/timeline",
+      "nativeReplayURL": "/Manosaba-Library-3D-Beta/Manosaba-Library/replay.html?progress=1#story/act01/0101Trial00/read/0101Trial00_Leia001/timeline",
+      "timelineURL": "https://qwqsakuya.github.io/Manosaba-Library/#story/act01/0101Trial00/timeline",
+      "sourceJSON": "https://qwqsakuya.github.io/Manosaba-Library/story/act01/01.json",
+      "sourceMediaJSON": "https://qwqsakuya.github.io/Manosaba-Library/story/act01/01.media.json",
+      "sourceJapaneseJSON": "https://qwqsakuya.github.io/Manosaba-Library/story/act01/01.ja.json",
+      "sourceArt": [],
+      "aftermath": {
+        "title": "第一案 · 审判后",
+        "sourceSection": "A1C1TrialAfter",
+        "requiresExplicitUnlock": true,
+        "premise": "审判结束后的剧情与后续发展。",
+        "act": "act01",
+        "chapter": "01",
+        "node": "0101Adv35",
+        "line": "0101Adv35_Narrative001",
+        "progressRequired": 1,
+        "readerURL": "https://qwqsakuya.github.io/Manosaba-Library/#story/act01/0101Adv35/read/0101Adv35_Narrative001/timeline",
+        "nativeReaderURL": "/Manosaba-Library-3D-Beta/Manosaba-Library/reader.html?progress=1#story/act01/0101Adv35/read/0101Adv35_Narrative001/timeline",
+        "nativeReplayURL": "/Manosaba-Library-3D-Beta/Manosaba-Library/replay.html?progress=1#story/act01/0101Adv35/read/0101Adv35_Narrative001/timeline",
+        "timelineURL": "https://qwqsakuya.github.io/Manosaba-Library/#story/act01/0101Adv35/timeline",
+        "sourceJSON": "https://qwqsakuya.github.io/Manosaba-Library/story/act01/01.json",
+        "sourceMediaJSON": "https://qwqsakuya.github.io/Manosaba-Library/story/act01/01.media.json",
+        "sourceJapaneseJSON": "https://qwqsakuya.github.io/Manosaba-Library/story/act01/01.ja.json",
+        "sourceArt": [
+          {
+            "id": "Background_002_001",
+            "image": "/Manosaba-Library-3D-Beta/Manosaba-Library/_astro/Background_002_001.BxudgLej.webp",
+            "thumb": "/Manosaba-Library-3D-Beta/Manosaba-Library/_astro/Background_002_001.BlEg0Osc.webp"
+          },
+          {
+            "id": "Background_013_001",
+            "image": "/Manosaba-Library-3D-Beta/Manosaba-Library/_astro/Background_013_001.CnoPy7c3.webp",
+            "thumb": "/Manosaba-Library-3D-Beta/Manosaba-Library/_astro/Background_013_001.CmWmlMt_.webp"
+          },
+          {
+            "id": "Background_014_001",
+            "image": "/Manosaba-Library-3D-Beta/Manosaba-Library/_astro/Background_014_001.C5Cg9i4W.webp",
+            "thumb": "/Manosaba-Library-3D-Beta/Manosaba-Library/_astro/Background_014_001.DcP-TfsQ.webp"
+          },
+          {
+            "id": "Background_009_001",
+            "image": "/Manosaba-Library-3D-Beta/Manosaba-Library/_astro/Background_009_001.Bt27mlXQ.webp",
+            "thumb": "/Manosaba-Library-3D-Beta/Manosaba-Library/_astro/Background_009_001.DVV76Q6R.webp"
+          },
+          {
+            "id": "Still_580_001",
+            "image": "/Manosaba-Library-3D-Beta/Manosaba-Library/_astro/Still_580_001.BSa-n0sG.webp",
+            "thumb": "/Manosaba-Library-3D-Beta/Manosaba-Library/_astro/Still_580_001.C-pTl8KQ.webp"
+          },
+          {
+            "id": "Still_410_003",
+            "image": "/Manosaba-Library-3D-Beta/Manosaba-Library/_astro/Still_410_003.j8uRLGcL.webp",
+            "thumb": "/Manosaba-Library-3D-Beta/Manosaba-Library/_astro/Still_410_003.DAWl6go9.webp"
+          },
+          {
+            "id": "Still_410_001",
+            "image": "/Manosaba-Library-3D-Beta/Manosaba-Library/_astro/Still_410_001.BBoe8FDq.webp",
+            "thumb": "/Manosaba-Library-3D-Beta/Manosaba-Library/_astro/Still_410_001.DmwtzADC.webp"
+          },
+          {
+            "id": "Still_410_002",
+            "image": "/Manosaba-Library-3D-Beta/Manosaba-Library/_astro/Still_410_002.C891NxJE.webp",
+            "thumb": "/Manosaba-Library-3D-Beta/Manosaba-Library/_astro/Still_410_002.bZyJHT6F.webp"
+          }
+        ]
+      },
+      "preview": {
+        "kind": "actual-native-replay",
+        "spoilerGate": 1
+      },
+      "editorialArt": {
+        "id": "Background_013_001",
+        "image": "/Manosaba-Library-3D-Beta/Manosaba-Library/_astro/Background_013_001.CnoPy7c3.webp",
+        "thumb": "/Manosaba-Library-3D-Beta/Manosaba-Library/_astro/Background_013_001.CmWmlMt_.webp",
+        "provenance": "Original native atlas.illustrate: first matching Still/Background, otherwise exact featured[2] Tribunal fallback."
+      }
+    },
+    "act01-ch02": {
+      "title": "一周目 · 第二案 · 日常",
+      "act": "act01",
+      "chapter": "02",
+      "node": "0102Adv01",
+      "line": "Toast_102",
+      "progressRequired": 2,
+      "readerURL": "https://qwqsakuya.github.io/Manosaba-Library/#story/act01/0102Adv01/read/Toast_102/timeline",
+      "timelineURL": "https://qwqsakuya.github.io/Manosaba-Library/#story/act01/0102Adv01/timeline",
+      "preview": {
+        "kind": "scene",
+        "segments": [
+          {
+            "durationMs": 2000,
+            "background": "content/preview-assets/Still_120_001.webp",
+            "speaker": "Narrative",
+            "text": "第２章",
+            "cursor": 0,
+            "label": "Toast_102"
+          },
+          {
+            "durationMs": 2000,
+            "background": "content/preview-assets/Still_120_001.webp",
+            "speaker": "Narrative",
+            "text": "典狱长被击倒在地上，\n彻底没了动静。",
+            "cursor": 1,
+            "label": "0102Adv01_Narrative001"
+          },
+          {
+            "durationMs": 3850,
+            "background": "content/preview-assets/Still_120_001.webp",
+            "speaker": "Narrative",
+            "text": "这群身为预备魔女的少女们屏住呼吸，\n目不转睛地凝视着端枪的黑部奈叶香。",
+            "cursor": 2,
+            "label": "0102Adv01_Narrative002"
+          },
+          {
+            "durationMs": 2733,
+            "background": "content/preview-assets/Still_120_001.webp",
+            "speaker": "Ema",
+            "text": "奈叶香，你在说什么……",
+            "cursor": 3,
+            "label": "0102Adv01_Ema001",
+            "voice": "content/preview-assets/0102Adv01_Ema001.ogg"
+          }
+        ],
+        "node": "0102Adv01",
+        "sceneImage": "content/preview-assets/Still_120_001.webp",
+        "sourceJSON": "https://qwqsakuya.github.io/Manosaba-Library/story/act01/02.json",
+        "sourceMediaJSON": "https://qwqsakuya.github.io/Manosaba-Library/story/act01/02.media.json",
+        "assets": [
+          {
+            "url": "content/preview-assets/Still_120_001.webp",
+            "sourceURL": "https://raw.githubusercontent.com/QwQSakuya/Manosaba-Library/main/assets/cg/stills/Still_120_001.webp",
+            "sha256": "e967c634c2836507a095d7c0b61d56b88861cf085f2e949a3b2928bfcd1bfe60",
+            "bytes": 2081992
+          },
+          {
+            "url": "content/preview-assets/0102Adv01_Ema001.ogg",
+            "sourceURL": "https://raw.githubusercontent.com/QwQSakuya/Manosaba-Library/main/assets/audio/voice/Act01_Chapter02/0102Adv01_Ema001.ogg",
+            "sha256": "0ea9a2b77fde9a87b27ce97a07d46f53d497dd57a656fd0d5d059b832f8ebcf7",
+            "bytes": 87880,
+            "duration": 2.733083
+          }
+        ],
+        "spoilerGate": 2
+      },
+      "source": "https://qwqsakuya.github.io/Manosaba-Library/story/act01/02.json",
+      "previewStatus": "verified local authorized script excerpt; spoiler-gated",
+      "shortTitle": "第二案 · 日常",
+      "volume": 2,
+      "phase": "daily",
+      "shelfGroup": "act01-daily",
+      "sourceSection": "A1C2",
+      "requiresExplicitUnlock": true,
+      "premise": "预备魔女们面对突发状况，开始重新审视眼前的处境。",
+      "nativeReaderURL": "/Manosaba-Library-3D-Beta/Manosaba-Library/reader.html?progress=2#story/act01/0102Adv01/read/Toast_102/timeline",
+      "nativeReplayURL": "/Manosaba-Library-3D-Beta/Manosaba-Library/replay.html?progress=2#story/act01/0102Adv01/read/Toast_102/timeline",
+      "sourceJSON": "https://qwqsakuya.github.io/Manosaba-Library/story/act01/02.json",
+      "sourceMediaJSON": "https://qwqsakuya.github.io/Manosaba-Library/story/act01/02.media.json",
+      "sourceJapaneseJSON": "https://qwqsakuya.github.io/Manosaba-Library/story/act01/02.ja.json",
+      "sourceArt": [
+        {
+          "id": "Background_013_001",
+          "image": "/Manosaba-Library-3D-Beta/Manosaba-Library/_astro/Background_013_001.CnoPy7c3.webp",
+          "thumb": "/Manosaba-Library-3D-Beta/Manosaba-Library/_astro/Background_013_001.CmWmlMt_.webp"
+        },
+        {
+          "id": "Background_014_001",
+          "image": "/Manosaba-Library-3D-Beta/Manosaba-Library/_astro/Background_014_001.C5Cg9i4W.webp",
+          "thumb": "/Manosaba-Library-3D-Beta/Manosaba-Library/_astro/Background_014_001.DcP-TfsQ.webp"
+        },
+        {
+          "id": "Still_410_001",
+          "image": "/Manosaba-Library-3D-Beta/Manosaba-Library/_astro/Still_410_001.BBoe8FDq.webp",
+          "thumb": "/Manosaba-Library-3D-Beta/Manosaba-Library/_astro/Still_410_001.DmwtzADC.webp"
+        },
+        {
+          "id": "Still_120_001",
+          "image": "/Manosaba-Library-3D-Beta/Manosaba-Library/_astro/Still_120_001.DA-GSKeb.webp",
+          "thumb": "/Manosaba-Library-3D-Beta/Manosaba-Library/_astro/Still_120_001.Dxvz4yRc.webp"
+        },
+        {
+          "id": "Still_220_001",
+          "image": "/Manosaba-Library-3D-Beta/Manosaba-Library/_astro/Still_220_001.BxJppKHc.webp",
+          "thumb": "/Manosaba-Library-3D-Beta/Manosaba-Library/_astro/Still_220_001.ChqF8A2p.webp"
+        }
+      ]
+    },
+    "act01-trial02": {
+      "title": "一周目 · 第二案 · 审判",
+      "shortTitle": "第二案 · 审判",
+      "volume": 2,
+      "phase": "trial",
+      "shelfGroup": "act01-trial",
+      "sourceSection": "A1C2Trial",
+      "requiresExplicitUnlock": true,
+      "premise": "第二次审判在沉重而无言的氛围中开始。",
+      "act": "act01",
+      "chapter": "02",
+      "node": "0102Trial00",
+      "line": "0102Trial00_Ema001",
+      "progressRequired": 2,
+      "readerURL": "https://qwqsakuya.github.io/Manosaba-Library/#story/act01/0102Trial00/read/0102Trial00_Ema001/timeline",
+      "nativeReaderURL": "/Manosaba-Library-3D-Beta/Manosaba-Library/reader.html?progress=2#story/act01/0102Trial00/read/0102Trial00_Ema001/timeline",
+      "nativeReplayURL": "/Manosaba-Library-3D-Beta/Manosaba-Library/replay.html?progress=2#story/act01/0102Trial00/read/0102Trial00_Ema001/timeline",
+      "timelineURL": "https://qwqsakuya.github.io/Manosaba-Library/#story/act01/0102Trial00/timeline",
+      "sourceJSON": "https://qwqsakuya.github.io/Manosaba-Library/story/act01/02.json",
+      "sourceMediaJSON": "https://qwqsakuya.github.io/Manosaba-Library/story/act01/02.media.json",
+      "sourceJapaneseJSON": "https://qwqsakuya.github.io/Manosaba-Library/story/act01/02.ja.json",
+      "sourceArt": [],
+      "aftermath": {
+        "title": "第二案 · 审判后",
+        "sourceSection": "A1C2TrialAfter",
+        "requiresExplicitUnlock": true,
+        "premise": "审判结束后的剧情与后续发展。",
+        "act": "act01",
+        "chapter": "02",
+        "node": "0102Adv27",
+        "line": "0102Adv27_Narrative001",
+        "progressRequired": 2,
+        "readerURL": "https://qwqsakuya.github.io/Manosaba-Library/#story/act01/0102Adv27/read/0102Adv27_Narrative001/timeline",
+        "nativeReaderURL": "/Manosaba-Library-3D-Beta/Manosaba-Library/reader.html?progress=2#story/act01/0102Adv27/read/0102Adv27_Narrative001/timeline",
+        "nativeReplayURL": "/Manosaba-Library-3D-Beta/Manosaba-Library/replay.html?progress=2#story/act01/0102Adv27/read/0102Adv27_Narrative001/timeline",
+        "timelineURL": "https://qwqsakuya.github.io/Manosaba-Library/#story/act01/0102Adv27/timeline",
+        "sourceJSON": "https://qwqsakuya.github.io/Manosaba-Library/story/act01/02.json",
+        "sourceMediaJSON": "https://qwqsakuya.github.io/Manosaba-Library/story/act01/02.media.json",
+        "sourceJapaneseJSON": "https://qwqsakuya.github.io/Manosaba-Library/story/act01/02.ja.json",
+        "sourceArt": [
+          {
+            "id": "Background_003_001",
+            "image": "/Manosaba-Library-3D-Beta/Manosaba-Library/_astro/Background_003_001.DCeQXqXQ.webp",
+            "thumb": "/Manosaba-Library-3D-Beta/Manosaba-Library/_astro/Background_003_001.D-GwdiEv.webp"
+          },
+          {
+            "id": "Background_021_001",
+            "image": "/Manosaba-Library-3D-Beta/Manosaba-Library/_astro/Background_021_001.BWDdUVg_.webp",
+            "thumb": "/Manosaba-Library-3D-Beta/Manosaba-Library/_astro/Background_021_001.B0bH6cwg.webp"
+          },
+          {
+            "id": "Background_013_001",
+            "image": "/Manosaba-Library-3D-Beta/Manosaba-Library/_astro/Background_013_001.CnoPy7c3.webp",
+            "thumb": "/Manosaba-Library-3D-Beta/Manosaba-Library/_astro/Background_013_001.CmWmlMt_.webp"
+          },
+          {
+            "id": "Background_014_001",
+            "image": "/Manosaba-Library-3D-Beta/Manosaba-Library/_astro/Background_014_001.C5Cg9i4W.webp",
+            "thumb": "/Manosaba-Library-3D-Beta/Manosaba-Library/_astro/Background_014_001.DcP-TfsQ.webp"
+          },
+          {
+            "id": "Still_580_002",
+            "image": "/Manosaba-Library-3D-Beta/Manosaba-Library/_astro/Still_580_002.B5YXGI8R.webp",
+            "thumb": "/Manosaba-Library-3D-Beta/Manosaba-Library/_astro/Still_580_002.Cd7Zk6sp.webp"
+          },
+          {
+            "id": "Still_420_003",
+            "image": "/Manosaba-Library-3D-Beta/Manosaba-Library/_astro/Still_420_003.lKWwYhJC.webp",
+            "thumb": "/Manosaba-Library-3D-Beta/Manosaba-Library/_astro/Still_420_003.D8IbCe-Z.webp"
+          },
+          {
+            "id": "Still_420_001",
+            "image": "/Manosaba-Library-3D-Beta/Manosaba-Library/_astro/Still_420_001.BJmBk-NU.webp",
+            "thumb": "/Manosaba-Library-3D-Beta/Manosaba-Library/_astro/Still_420_001.qIM8xI-0.webp"
+          },
+          {
+            "id": "Still_421_001",
+            "image": "/Manosaba-Library-3D-Beta/Manosaba-Library/_astro/Still_421_001.BVN0zQu0.webp",
+            "thumb": "/Manosaba-Library-3D-Beta/Manosaba-Library/_astro/Still_421_001.ajIzzAHa.webp"
+          },
+          {
+            "id": "Still_421_002",
+            "image": "/Manosaba-Library-3D-Beta/Manosaba-Library/_astro/Still_421_002.CugW0loh.webp",
+            "thumb": "/Manosaba-Library-3D-Beta/Manosaba-Library/_astro/Still_421_002.Yr9rBzA1.webp"
+          },
+          {
+            "id": "Still_421_003",
+            "image": "/Manosaba-Library-3D-Beta/Manosaba-Library/_astro/Still_421_003.DCf5mXoZ.webp",
+            "thumb": "/Manosaba-Library-3D-Beta/Manosaba-Library/_astro/Still_421_003.BXo0n76o.webp"
+          },
+          {
+            "id": "Still_421_004",
+            "image": "/Manosaba-Library-3D-Beta/Manosaba-Library/_astro/Still_421_004.lj2l8Qoj.webp",
+            "thumb": "/Manosaba-Library-3D-Beta/Manosaba-Library/_astro/Still_421_004.BROGajEE.webp"
+          },
+          {
+            "id": "Still_421_005",
+            "image": "/Manosaba-Library-3D-Beta/Manosaba-Library/_astro/Still_421_005.27GHzikJ.webp",
+            "thumb": "/Manosaba-Library-3D-Beta/Manosaba-Library/_astro/Still_421_005.BmWjz9aS.webp"
+          },
+          {
+            "id": "Still_421_006",
+            "image": "/Manosaba-Library-3D-Beta/Manosaba-Library/_astro/Still_421_006.Cr1HMiJo.webp",
+            "thumb": "/Manosaba-Library-3D-Beta/Manosaba-Library/_astro/Still_421_006.BqARvf8k.webp"
+          },
+          {
+            "id": "Still_421_007",
+            "image": "/Manosaba-Library-3D-Beta/Manosaba-Library/_astro/Still_421_007.FSRnIPrf.webp",
+            "thumb": "/Manosaba-Library-3D-Beta/Manosaba-Library/_astro/Still_421_007.BELbpZlZ.webp"
+          },
+          {
+            "id": "Still_190_001",
+            "image": "/Manosaba-Library-3D-Beta/Manosaba-Library/_astro/Still_190_001.DHAvacQJ.webp",
+            "thumb": "/Manosaba-Library-3D-Beta/Manosaba-Library/_astro/Still_190_001.cxmKUudL.webp"
+          },
+          {
+            "id": "Still_421_008",
+            "image": "/Manosaba-Library-3D-Beta/Manosaba-Library/_astro/Still_421_008.BLyIPG14.webp",
+            "thumb": "/Manosaba-Library-3D-Beta/Manosaba-Library/_astro/Still_421_008.CdzdXQbC.webp"
+          },
+          {
+            "id": "Still_421_009",
+            "image": "/Manosaba-Library-3D-Beta/Manosaba-Library/_astro/Still_421_009.DgbkuMZo.webp",
+            "thumb": "/Manosaba-Library-3D-Beta/Manosaba-Library/_astro/Still_421_009.eKwVhOds.webp"
+          },
+          {
+            "id": "Still_420_002",
+            "image": "/Manosaba-Library-3D-Beta/Manosaba-Library/_astro/Still_420_002.w2Rd_RER.webp",
+            "thumb": "/Manosaba-Library-3D-Beta/Manosaba-Library/_astro/Still_420_002.C3Q2DTFv.webp"
+          },
+          {
+            "id": "Still_420_004",
+            "image": "/Manosaba-Library-3D-Beta/Manosaba-Library/_astro/Still_420_004.Upj3IJm7.webp",
+            "thumb": "/Manosaba-Library-3D-Beta/Manosaba-Library/_astro/Still_420_004.DNdApKiz.webp"
+          }
+        ]
+      },
+      "preview": {
+        "kind": "actual-native-replay",
+        "spoilerGate": 2
+      },
+      "editorialArt": {
+        "id": "Background_013_001",
+        "image": "/Manosaba-Library-3D-Beta/Manosaba-Library/_astro/Background_013_001.CnoPy7c3.webp",
+        "thumb": "/Manosaba-Library-3D-Beta/Manosaba-Library/_astro/Background_013_001.CmWmlMt_.webp",
+        "provenance": "Original native atlas.illustrate: first matching Still/Background, otherwise exact featured[2] Tribunal fallback."
+      }
+    },
+    "act01-ch03": {
+      "title": "一周目 · 第三案 · 日常",
+      "act": "act01",
+      "chapter": "03",
+      "node": "0103Adv01",
+      "line": "Toast_103",
+      "progressRequired": 3,
+      "readerURL": "https://qwqsakuya.github.io/Manosaba-Library/#story/act01/0103Adv01/read/Toast_103/timeline",
+      "timelineURL": "https://qwqsakuya.github.io/Manosaba-Library/#story/act01/0103Adv01/timeline",
+      "preview": {
+        "kind": "scene",
+        "segments": [
+          {
+            "durationMs": 2000,
+            "background": "content/preview-assets/Background_005_002.webp",
+            "speaker": "Narrative",
+            "text": "第３章",
+            "cursor": 0,
+            "label": "Toast_103"
+          },
+          {
+            "durationMs": 2000,
+            "background": "content/preview-assets/Background_005_002.webp",
+            "speaker": "Narrative",
+            "text": "——审判结束的第二天。",
+            "cursor": 1,
+            "label": "0103Adv01_Narrative001"
+          },
+          {
+            "durationMs": 2860,
+            "background": "content/preview-assets/Background_005_002.webp",
+            "speaker": "Narrative",
+            "text": "艾玛在早餐后的放风时间里，\n将少女们召集到了会客厅。",
+            "cursor": 2,
+            "label": "0103Adv01_Narrative002"
+          },
+          {
+            "durationMs": 3520,
+            "background": "content/preview-assets/Background_005_002.webp",
+            "speaker": "Narrative",
+            "text": "存活的成员还剩：\n艾玛、雪莉、汉娜、梅露露、玛格、可可、亚里沙。",
+            "cursor": 3,
+            "label": "0103Adv01_Narrative003"
+          }
+        ],
+        "node": "0103Adv01",
+        "sceneImage": "content/preview-assets/Background_005_002.webp",
+        "sourceJSON": "https://qwqsakuya.github.io/Manosaba-Library/story/act01/03.json",
+        "sourceMediaJSON": "https://qwqsakuya.github.io/Manosaba-Library/story/act01/03.media.json",
+        "assets": [
+          {
+            "url": "content/preview-assets/Background_005_002.webp",
+            "sourceURL": "https://raw.githubusercontent.com/QwQSakuya/Manosaba-Library/main/assets/cg/background/Background_005_002.webp",
+            "sha256": "d4049a185ffe44dd98800532b8223f47e76555f22c1376aefea65edeb02b3094",
+            "bytes": 383078
+          }
+        ],
+        "spoilerGate": 3
+      },
+      "source": "https://qwqsakuya.github.io/Manosaba-Library/story/act01/03.json",
+      "previewStatus": "verified local authorized script excerpt; spoiler-gated",
+      "shortTitle": "第三案 · 日常",
+      "volume": 3,
+      "phase": "daily",
+      "shelfGroup": "act01-daily",
+      "sourceSection": "A1C3",
+      "requiresExplicitUnlock": true,
+      "premise": "放风时间，艾玛召集众人在会客厅交谈。",
+      "nativeReaderURL": "/Manosaba-Library-3D-Beta/Manosaba-Library/reader.html?progress=3#story/act01/0103Adv01/read/Toast_103/timeline",
+      "nativeReplayURL": "/Manosaba-Library-3D-Beta/Manosaba-Library/replay.html?progress=3#story/act01/0103Adv01/read/Toast_103/timeline",
+      "sourceJSON": "https://qwqsakuya.github.io/Manosaba-Library/story/act01/03.json",
+      "sourceMediaJSON": "https://qwqsakuya.github.io/Manosaba-Library/story/act01/03.media.json",
+      "sourceJapaneseJSON": "https://qwqsakuya.github.io/Manosaba-Library/story/act01/03.ja.json",
+      "sourceArt": [
+        {
+          "id": "Background_005_002",
+          "image": "/Manosaba-Library-3D-Beta/Manosaba-Library/_astro/Background_005_002.BDIi1wnw.webp",
+          "thumb": "/Manosaba-Library-3D-Beta/Manosaba-Library/_astro/Background_005_002.B1VXoRbY.webp"
+        }
+      ]
+    },
+    "act01-trial03": {
+      "title": "一周目 · 第三案 · 审判",
+      "shortTitle": "第三案 · 审判",
+      "volume": 3,
+      "phase": "trial",
+      "shelfGroup": "act01-trial",
+      "sourceSection": "A1C3Trial",
+      "requiresExplicitUnlock": true,
+      "premise": "第三次魔女审判即将展开。",
+      "act": "act01",
+      "chapter": "03",
+      "node": "0103Trial00",
+      "line": "0103Trial00_Ema001",
+      "progressRequired": 3,
+      "readerURL": "https://qwqsakuya.github.io/Manosaba-Library/#story/act01/0103Trial00/read/0103Trial00_Ema001/timeline",
+      "nativeReaderURL": "/Manosaba-Library-3D-Beta/Manosaba-Library/reader.html?progress=3#story/act01/0103Trial00/read/0103Trial00_Ema001/timeline",
+      "nativeReplayURL": "/Manosaba-Library-3D-Beta/Manosaba-Library/replay.html?progress=3#story/act01/0103Trial00/read/0103Trial00_Ema001/timeline",
+      "timelineURL": "https://qwqsakuya.github.io/Manosaba-Library/#story/act01/0103Trial00/timeline",
+      "sourceJSON": "https://qwqsakuya.github.io/Manosaba-Library/story/act01/03.json",
+      "sourceMediaJSON": "https://qwqsakuya.github.io/Manosaba-Library/story/act01/03.media.json",
+      "sourceJapaneseJSON": "https://qwqsakuya.github.io/Manosaba-Library/story/act01/03.ja.json",
+      "sourceArt": [],
+      "aftermath": {
+        "title": "第三案 · 审判后",
+        "sourceSection": "A1C3TrialAfter",
+        "requiresExplicitUnlock": true,
+        "premise": "审判结束后的剧情与后续发展。",
+        "act": "act01",
+        "chapter": "03",
+        "node": "0103Adv27",
+        "line": "0103Adv27_Narrative001",
+        "progressRequired": 3,
+        "readerURL": "https://qwqsakuya.github.io/Manosaba-Library/#story/act01/0103Adv27/read/0103Adv27_Narrative001/timeline",
+        "nativeReaderURL": "/Manosaba-Library-3D-Beta/Manosaba-Library/reader.html?progress=3#story/act01/0103Adv27/read/0103Adv27_Narrative001/timeline",
+        "nativeReplayURL": "/Manosaba-Library-3D-Beta/Manosaba-Library/replay.html?progress=3#story/act01/0103Adv27/read/0103Adv27_Narrative001/timeline",
+        "timelineURL": "https://qwqsakuya.github.io/Manosaba-Library/#story/act01/0103Adv27/timeline",
+        "sourceJSON": "https://qwqsakuya.github.io/Manosaba-Library/story/act01/03.json",
+        "sourceMediaJSON": "https://qwqsakuya.github.io/Manosaba-Library/story/act01/03.media.json",
+        "sourceJapaneseJSON": "https://qwqsakuya.github.io/Manosaba-Library/story/act01/03.ja.json",
+        "sourceArt": [
+          {
+            "id": "Background_016_001",
+            "image": "/Manosaba-Library-3D-Beta/Manosaba-Library/_astro/Background_016_001.L_jHDoUy.webp",
+            "thumb": "/Manosaba-Library-3D-Beta/Manosaba-Library/_astro/Background_016_001.CIAHBsSM.webp"
+          },
+          {
+            "id": "Background_013_001",
+            "image": "/Manosaba-Library-3D-Beta/Manosaba-Library/_astro/Background_013_001.CnoPy7c3.webp",
+            "thumb": "/Manosaba-Library-3D-Beta/Manosaba-Library/_astro/Background_013_001.CmWmlMt_.webp"
+          },
+          {
+            "id": "Background_014_001",
+            "image": "/Manosaba-Library-3D-Beta/Manosaba-Library/_astro/Background_014_001.C5Cg9i4W.webp",
+            "thumb": "/Manosaba-Library-3D-Beta/Manosaba-Library/_astro/Background_014_001.DcP-TfsQ.webp"
+          },
+          {
+            "id": "Still_040_001",
+            "image": "/Manosaba-Library-3D-Beta/Manosaba-Library/_astro/Still_040_001.BXUVVC8f.webp",
+            "thumb": "/Manosaba-Library-3D-Beta/Manosaba-Library/_astro/Still_040_001.Dk9L-0br.webp"
+          },
+          {
+            "id": "Still_580_003",
+            "image": "/Manosaba-Library-3D-Beta/Manosaba-Library/_astro/Still_580_003.BLAh4Zqo.webp",
+            "thumb": "/Manosaba-Library-3D-Beta/Manosaba-Library/_astro/Still_580_003.ChNJXeO_.webp"
+          },
+          {
+            "id": "Still_050_004",
+            "image": "/Manosaba-Library-3D-Beta/Manosaba-Library/_astro/Still_050_004.CQd9nuY4.webp",
+            "thumb": "/Manosaba-Library-3D-Beta/Manosaba-Library/_astro/Still_050_004.vU1X9DPy.webp"
+          },
+          {
+            "id": "Still_180_001",
+            "image": "/Manosaba-Library-3D-Beta/Manosaba-Library/_astro/Still_180_001.ob8AMyca.webp",
+            "thumb": "/Manosaba-Library-3D-Beta/Manosaba-Library/_astro/Still_180_001.uAaRzOAJ.webp"
+          },
+          {
+            "id": "Still_050_001",
+            "image": "/Manosaba-Library-3D-Beta/Manosaba-Library/_astro/Still_050_001.BxuzB5dH.webp",
+            "thumb": "/Manosaba-Library-3D-Beta/Manosaba-Library/_astro/Still_050_001.Bo8ZFz0y.webp"
+          },
+          {
+            "id": "Still_050_002",
+            "image": "/Manosaba-Library-3D-Beta/Manosaba-Library/_astro/Still_050_002.UpUXK-0N.webp",
+            "thumb": "/Manosaba-Library-3D-Beta/Manosaba-Library/_astro/Still_050_002.D3y2NU18.webp"
+          },
+          {
+            "id": "Still_050_003",
+            "image": "/Manosaba-Library-3D-Beta/Manosaba-Library/_astro/Still_050_003.Dl96VyV0.webp",
+            "thumb": "/Manosaba-Library-3D-Beta/Manosaba-Library/_astro/Still_050_003.BEUho6DA.webp"
+          }
+        ]
+      },
+      "preview": {
+        "kind": "actual-native-replay",
+        "spoilerGate": 3
+      },
+      "editorialArt": {
+        "id": "Background_013_001",
+        "image": "/Manosaba-Library-3D-Beta/Manosaba-Library/_astro/Background_013_001.CnoPy7c3.webp",
+        "thumb": "/Manosaba-Library-3D-Beta/Manosaba-Library/_astro/Background_013_001.CmWmlMt_.webp",
+        "provenance": "Original native atlas.illustrate: first matching Still/Background, otherwise exact featured[2] Tribunal fallback."
+      }
+    },
+    "act01-ch04": {
+      "title": "一周目 · 第四案 · 日常",
+      "act": "act01",
+      "chapter": "04",
+      "node": "0104Adv01",
+      "line": "Toast_104",
+      "progressRequired": 4,
+      "readerURL": "https://qwqsakuya.github.io/Manosaba-Library/#story/act01/0104Adv01/read/Toast_104/timeline",
+      "timelineURL": "https://qwqsakuya.github.io/Manosaba-Library/#story/act01/0104Adv01/timeline",
+      "preview": {
+        "kind": "scene",
+        "segments": [
+          {
+            "durationMs": 2000,
+            "background": "content/preview-assets/Background_005_002.webp",
+            "speaker": "Narrative",
+            "text": "第４章",
+            "cursor": 0,
+            "label": "Toast_104"
+          },
+          {
+            "durationMs": 2000,
+            "background": "content/preview-assets/Background_005_002.webp",
+            "speaker": "Narrative",
+            "text": "从那以后不知又过了多少天……",
+            "cursor": 1,
+            "label": "0104Adv01_Narrative001"
+          },
+          {
+            "durationMs": 2420,
+            "background": "content/preview-assets/Background_006_001.webp",
+            "speaker": "Narrative",
+            "text": "到点了吃饭，吃完洗澡，然后盖上毛毯躺下睡觉。",
+            "cursor": 2,
+            "label": "0104Adv01_Narrative002"
+          },
+          {
+            "durationMs": 3190,
+            "background": "content/preview-assets/Background_006_001.webp",
+            "speaker": "Narrative",
+            "text": "这群少女犹如机器一般，\n麻木地遵守着规定，浑浑噩噩地度日。",
+            "cursor": 3,
+            "label": "0104Adv01_Narrative003"
+          }
+        ],
+        "node": "0104Adv01",
+        "sceneImage": "content/preview-assets/Background_005_002.webp",
+        "sourceJSON": "https://qwqsakuya.github.io/Manosaba-Library/story/act01/04.json",
+        "sourceMediaJSON": "https://qwqsakuya.github.io/Manosaba-Library/story/act01/04.media.json",
+        "assets": [
+          {
+            "url": "content/preview-assets/Background_005_002.webp",
+            "sourceURL": "https://raw.githubusercontent.com/QwQSakuya/Manosaba-Library/main/assets/cg/background/Background_005_002.webp",
+            "sha256": "d4049a185ffe44dd98800532b8223f47e76555f22c1376aefea65edeb02b3094",
+            "bytes": 383078
+          },
+          {
+            "url": "content/preview-assets/Background_006_001.webp",
+            "sourceURL": "https://raw.githubusercontent.com/QwQSakuya/Manosaba-Library/main/assets/cg/background/Background_006_001.webp",
+            "sha256": "005b0eefb0aba759c2d26099dc72da5f20e45f60662bf384835ae2f456b5d901",
+            "bytes": 361812
+          }
+        ],
+        "spoilerGate": 4
+      },
+      "source": "https://qwqsakuya.github.io/Manosaba-Library/story/act01/04.json",
+      "previewStatus": "verified local authorized script excerpt; spoiler-gated",
+      "shortTitle": "第四案 · 日常",
+      "volume": 4,
+      "phase": "daily",
+      "shelfGroup": "act01-daily",
+      "sourceSection": "A1C4",
+      "requiresExplicitUnlock": true,
+      "premise": "囚禁生活在固定作息中继续，日复一日的规则逐渐使众人麻木。",
+      "nativeReaderURL": "/Manosaba-Library-3D-Beta/Manosaba-Library/reader.html?progress=4#story/act01/0104Adv01/read/Toast_104/timeline",
+      "nativeReplayURL": "/Manosaba-Library-3D-Beta/Manosaba-Library/replay.html?progress=4#story/act01/0104Adv01/read/Toast_104/timeline",
+      "sourceJSON": "https://qwqsakuya.github.io/Manosaba-Library/story/act01/04.json",
+      "sourceMediaJSON": "https://qwqsakuya.github.io/Manosaba-Library/story/act01/04.media.json",
+      "sourceJapaneseJSON": "https://qwqsakuya.github.io/Manosaba-Library/story/act01/04.ja.json",
+      "sourceArt": [
+        {
+          "id": "Background_006_001",
+          "image": "/Manosaba-Library-3D-Beta/Manosaba-Library/_astro/Background_006_001.Buh-s1H-.webp",
+          "thumb": "/Manosaba-Library-3D-Beta/Manosaba-Library/_astro/Background_006_001.bJt1TuME.webp"
+        },
+        {
+          "id": "Background_012_001",
+          "image": "/Manosaba-Library-3D-Beta/Manosaba-Library/_astro/Background_012_001.BBn7ymG6.webp",
+          "thumb": "/Manosaba-Library-3D-Beta/Manosaba-Library/_astro/Background_012_001.BgtStof2.webp"
+        },
+        {
+          "id": "Background_009_002",
+          "image": "/Manosaba-Library-3D-Beta/Manosaba-Library/_astro/Background_009_002.C4wCo1bd.webp",
+          "thumb": "/Manosaba-Library-3D-Beta/Manosaba-Library/_astro/Background_009_002.CTLroquI.webp"
+        },
+        {
+          "id": "Background_005_002",
+          "image": "/Manosaba-Library-3D-Beta/Manosaba-Library/_astro/Background_005_002.BDIi1wnw.webp",
+          "thumb": "/Manosaba-Library-3D-Beta/Manosaba-Library/_astro/Background_005_002.B1VXoRbY.webp"
+        },
+        {
+          "id": "Background_007_001",
+          "image": "/Manosaba-Library-3D-Beta/Manosaba-Library/_astro/Background_007_001.Bsql0RaT.webp",
+          "thumb": "/Manosaba-Library-3D-Beta/Manosaba-Library/_astro/Background_007_001.BRJWCGQd.webp"
+        },
+        {
+          "id": "Background_010_001",
+          "image": "/Manosaba-Library-3D-Beta/Manosaba-Library/_astro/Background_010_001.CjVWgilH.webp",
+          "thumb": "/Manosaba-Library-3D-Beta/Manosaba-Library/_astro/Background_010_001.Bac_gNY0.webp"
+        }
+      ]
+    },
+    "act01-trial04": {
+      "title": "一周目 · 第四案 · 审判",
+      "shortTitle": "第四案 · 审判",
+      "volume": 4,
+      "phase": "trial",
+      "shelfGroup": "act01-trial",
+      "sourceSection": "A1C4Trial",
+      "requiresExplicitUnlock": true,
+      "premise": "第四次魔女审判的开场。",
+      "act": "act01",
+      "chapter": "04",
+      "node": "0104Trial00",
+      "line": "0104Trial00_Ema001",
+      "progressRequired": 4,
+      "readerURL": "https://qwqsakuya.github.io/Manosaba-Library/#story/act01/0104Trial00/read/0104Trial00_Ema001/timeline",
+      "nativeReaderURL": "/Manosaba-Library-3D-Beta/Manosaba-Library/reader.html?progress=4#story/act01/0104Trial00/read/0104Trial00_Ema001/timeline",
+      "nativeReplayURL": "/Manosaba-Library-3D-Beta/Manosaba-Library/replay.html?progress=4#story/act01/0104Trial00/read/0104Trial00_Ema001/timeline",
+      "timelineURL": "https://qwqsakuya.github.io/Manosaba-Library/#story/act01/0104Trial00/timeline",
+      "sourceJSON": "https://qwqsakuya.github.io/Manosaba-Library/story/act01/04.json",
+      "sourceMediaJSON": "https://qwqsakuya.github.io/Manosaba-Library/story/act01/04.media.json",
+      "sourceJapaneseJSON": "https://qwqsakuya.github.io/Manosaba-Library/story/act01/04.ja.json",
+      "sourceArt": [],
+      "aftermath": {
+        "title": "第四案 · 审判后",
+        "sourceSection": "A1C4TrialAfter",
+        "requiresExplicitUnlock": true,
+        "premise": "审判结束后的剧情与后续发展。",
+        "act": "act01",
+        "chapter": "04",
+        "node": "0104Adv13",
+        "line": "0104Adv13_Narrative001",
+        "progressRequired": 4,
+        "readerURL": "https://qwqsakuya.github.io/Manosaba-Library/#story/act01/0104Adv13/read/0104Adv13_Narrative001/timeline",
+        "nativeReaderURL": "/Manosaba-Library-3D-Beta/Manosaba-Library/reader.html?progress=4#story/act01/0104Adv13/read/0104Adv13_Narrative001/timeline",
+        "nativeReplayURL": "/Manosaba-Library-3D-Beta/Manosaba-Library/replay.html?progress=4#story/act01/0104Adv13/read/0104Adv13_Narrative001/timeline",
+        "timelineURL": "https://qwqsakuya.github.io/Manosaba-Library/#story/act01/0104Adv13/timeline",
+        "sourceJSON": "https://qwqsakuya.github.io/Manosaba-Library/story/act01/04.json",
+        "sourceMediaJSON": "https://qwqsakuya.github.io/Manosaba-Library/story/act01/04.media.json",
+        "sourceJapaneseJSON": "https://qwqsakuya.github.io/Manosaba-Library/story/act01/04.ja.json",
+        "sourceArt": [
+          {
+            "id": "Background_013_001",
+            "image": "/Manosaba-Library-3D-Beta/Manosaba-Library/_astro/Background_013_001.CnoPy7c3.webp",
+            "thumb": "/Manosaba-Library-3D-Beta/Manosaba-Library/_astro/Background_013_001.CmWmlMt_.webp"
+          },
+          {
+            "id": "Background_014_001",
+            "image": "/Manosaba-Library-3D-Beta/Manosaba-Library/_astro/Background_014_001.C5Cg9i4W.webp",
+            "thumb": "/Manosaba-Library-3D-Beta/Manosaba-Library/_astro/Background_014_001.DcP-TfsQ.webp"
+          },
+          {
+            "id": "Background_022_004",
+            "image": "/Manosaba-Library-3D-Beta/Manosaba-Library/_astro/Background_022_004.B1r5NSyn.webp",
+            "thumb": "/Manosaba-Library-3D-Beta/Manosaba-Library/_astro/Background_022_004.CjmfyjCO.webp"
+          },
+          {
+            "id": "Still_310_001",
+            "image": "/Manosaba-Library-3D-Beta/Manosaba-Library/_astro/Still_310_001.BBO7HXl4.webp",
+            "thumb": "/Manosaba-Library-3D-Beta/Manosaba-Library/_astro/Still_310_001.BfLCimsI.webp"
+          }
+        ]
+      },
+      "preview": {
+        "kind": "actual-native-replay",
+        "spoilerGate": 4
+      },
+      "editorialArt": {
+        "id": "Background_013_001",
+        "image": "/Manosaba-Library-3D-Beta/Manosaba-Library/_astro/Background_013_001.CnoPy7c3.webp",
+        "thumb": "/Manosaba-Library-3D-Beta/Manosaba-Library/_astro/Background_013_001.CmWmlMt_.webp",
+        "provenance": "Original native atlas.illustrate: first matching Still/Background, otherwise exact featured[2] Tribunal fallback."
+      }
+    },
+    "act01-ch05": {
+      "title": "一周目 · 第五案 · 日常",
+      "act": "act01",
+      "chapter": "05",
+      "node": "0105Adv01",
+      "line": "Toast_105",
+      "progressRequired": 5,
+      "readerURL": "https://qwqsakuya.github.io/Manosaba-Library/#story/act01/0105Adv01/read/Toast_105/timeline",
+      "timelineURL": "https://qwqsakuya.github.io/Manosaba-Library/#story/act01/0105Adv01/timeline",
+      "preview": {
+        "kind": "scene",
+        "segments": [
+          {
+            "durationMs": 2000,
+            "background": "content/preview-assets/Background_009_001.webp",
+            "speaker": "Narrative",
+            "text": "第５章",
+            "cursor": 0,
+            "label": "Toast_105"
+          },
+          {
+            "durationMs": 2000,
+            "background": "content/preview-assets/Background_009_001.webp",
+            "speaker": "Narrative",
+            "text": "走出审判庭，\n艾玛长长地舒了一口气。",
+            "cursor": 1,
+            "label": "0105Adv01_Narrative001"
+          },
+          {
+            "durationMs": 2000,
+            "background": "content/preview-assets/Background_009_001.webp",
+            "speaker": "Narrative",
+            "text": "身旁的可可一脸沮丧。",
+            "cursor": 2,
+            "label": "0105Adv01_Narrative002"
+          },
+          {
+            "durationMs": 6264,
+            "background": "content/preview-assets/Background_009_001.webp",
+            "speaker": "Coco",
+            "text": "吓死人了……搞不懂奈叶香怎么就死了，\n还出现在那里……",
+            "cursor": 3,
+            "label": "0105Adv01_Coco001",
+            "voice": "content/preview-assets/0105Adv01_Coco001.ogg"
+          }
+        ],
+        "node": "0105Adv01",
+        "sceneImage": "content/preview-assets/Background_009_001.webp",
+        "sourceJSON": "https://qwqsakuya.github.io/Manosaba-Library/story/act01/05.json",
+        "sourceMediaJSON": "https://qwqsakuya.github.io/Manosaba-Library/story/act01/05.media.json",
+        "assets": [
+          {
+            "url": "content/preview-assets/Background_009_001.webp",
+            "sourceURL": "https://raw.githubusercontent.com/QwQSakuya/Manosaba-Library/main/assets/cg/background/Background_009_001.webp",
+            "sha256": "f0c56aec77f0910b7acf7ad9496116b608bcbf8544366f016a830867d2b1f6db",
+            "bytes": 566456
+          },
+          {
+            "url": "content/preview-assets/0105Adv01_Coco001.ogg",
+            "sourceURL": "https://raw.githubusercontent.com/QwQSakuya/Manosaba-Library/main/assets/audio/voice/Act01_Chapter05/0105Adv01_Coco001.ogg",
+            "sha256": "915a30405722b672dd64063dd6262179d646595caa137062f15be465741fe040",
+            "bytes": 298035,
+            "duration": 6.264021
+          }
+        ],
+        "spoilerGate": 5
+      },
+      "source": "https://qwqsakuya.github.io/Manosaba-Library/story/act01/05.json",
+      "previewStatus": "verified local authorized script excerpt; spoiler-gated",
+      "shortTitle": "第五案 · 日常",
+      "volume": 5,
+      "phase": "daily",
+      "shelfGroup": "act01-daily",
+      "sourceSection": "A1C5",
+      "requiresExplicitUnlock": true,
+      "premise": "审判告一段落，少女们走出审判庭，整理眼前的困惑。",
+      "nativeReaderURL": "/Manosaba-Library-3D-Beta/Manosaba-Library/reader.html?progress=5#story/act01/0105Adv01/read/Toast_105/timeline",
+      "nativeReplayURL": "/Manosaba-Library-3D-Beta/Manosaba-Library/replay.html?progress=5#story/act01/0105Adv01/read/Toast_105/timeline",
+      "sourceJSON": "https://qwqsakuya.github.io/Manosaba-Library/story/act01/05.json",
+      "sourceMediaJSON": "https://qwqsakuya.github.io/Manosaba-Library/story/act01/05.media.json",
+      "sourceJapaneseJSON": "https://qwqsakuya.github.io/Manosaba-Library/story/act01/05.ja.json",
+      "sourceArt": [
+        {
+          "id": "Background_009_001",
+          "image": "/Manosaba-Library-3D-Beta/Manosaba-Library/_astro/Background_009_001.Bt27mlXQ.webp",
+          "thumb": "/Manosaba-Library-3D-Beta/Manosaba-Library/_astro/Background_009_001.DVV76Q6R.webp"
+        }
+      ]
+    },
+    "act01-trial05": {
+      "title": "一周目 · 第五案 · 审判",
+      "shortTitle": "第五案 · 审判",
+      "volume": 5,
+      "phase": "trial",
+      "shelfGroup": "act01-trial",
+      "sourceSection": "A1C5Trial",
+      "requiresExplicitUnlock": true,
+      "premise": "第五次魔女审判的开场与讨论。",
+      "act": "act01",
+      "chapter": "05",
+      "node": "0105Trial00",
+      "line": "0105Trial00_Ema001",
+      "progressRequired": 5,
+      "readerURL": "https://qwqsakuya.github.io/Manosaba-Library/#story/act01/0105Trial00/read/0105Trial00_Ema001/timeline",
+      "nativeReaderURL": "/Manosaba-Library-3D-Beta/Manosaba-Library/reader.html?progress=5#story/act01/0105Trial00/read/0105Trial00_Ema001/timeline",
+      "nativeReplayURL": "/Manosaba-Library-3D-Beta/Manosaba-Library/replay.html?progress=5#story/act01/0105Trial00/read/0105Trial00_Ema001/timeline",
+      "timelineURL": "https://qwqsakuya.github.io/Manosaba-Library/#story/act01/0105Trial00/timeline",
+      "sourceJSON": "https://qwqsakuya.github.io/Manosaba-Library/story/act01/05.json",
+      "sourceMediaJSON": "https://qwqsakuya.github.io/Manosaba-Library/story/act01/05.media.json",
+      "sourceJapaneseJSON": "https://qwqsakuya.github.io/Manosaba-Library/story/act01/05.ja.json",
+      "sourceArt": [],
+      "aftermath": {
+        "title": "第五案 · 审判后",
+        "sourceSection": "A1C5TrialAfter",
+        "requiresExplicitUnlock": true,
+        "premise": "审判结束后的剧情与后续发展。",
+        "act": "act01",
+        "chapter": "05",
+        "node": "0105Adv06",
+        "line": "0105Adv06_Narrative001",
+        "progressRequired": 5,
+        "readerURL": "https://qwqsakuya.github.io/Manosaba-Library/#story/act01/0105Adv06/read/0105Adv06_Narrative001/timeline",
+        "nativeReaderURL": "/Manosaba-Library-3D-Beta/Manosaba-Library/reader.html?progress=5#story/act01/0105Adv06/read/0105Adv06_Narrative001/timeline",
+        "nativeReplayURL": "/Manosaba-Library-3D-Beta/Manosaba-Library/replay.html?progress=5#story/act01/0105Adv06/read/0105Adv06_Narrative001/timeline",
+        "timelineURL": "https://qwqsakuya.github.io/Manosaba-Library/#story/act01/0105Adv06/timeline",
+        "sourceJSON": "https://qwqsakuya.github.io/Manosaba-Library/story/act01/05.json",
+        "sourceMediaJSON": "https://qwqsakuya.github.io/Manosaba-Library/story/act01/05.media.json",
+        "sourceJapaneseJSON": "https://qwqsakuya.github.io/Manosaba-Library/story/act01/05.ja.json",
+        "sourceArt": [
+          {
+            "id": "Still_500_001",
+            "image": "/Manosaba-Library-3D-Beta/Manosaba-Library/_astro/Still_500_001.BSCKjEw1.webp",
+            "thumb": "/Manosaba-Library-3D-Beta/Manosaba-Library/_astro/Still_500_001.1aVCvNbF.webp"
+          },
+          {
+            "id": "Background_013_001",
+            "image": "/Manosaba-Library-3D-Beta/Manosaba-Library/_astro/Background_013_001.CnoPy7c3.webp",
+            "thumb": "/Manosaba-Library-3D-Beta/Manosaba-Library/_astro/Background_013_001.CmWmlMt_.webp"
+          },
+          {
+            "id": "Background_014_001",
+            "image": "/Manosaba-Library-3D-Beta/Manosaba-Library/_astro/Background_014_001.C5Cg9i4W.webp",
+            "thumb": "/Manosaba-Library-3D-Beta/Manosaba-Library/_astro/Background_014_001.DcP-TfsQ.webp"
+          },
+          {
+            "id": "Still_510_001",
+            "image": "/Manosaba-Library-3D-Beta/Manosaba-Library/_astro/Still_510_001.Do-r2UK1.webp",
+            "thumb": "/Manosaba-Library-3D-Beta/Manosaba-Library/_astro/Still_510_001.U3xG-Ai1.webp"
+          }
+        ]
+      },
+      "preview": {
+        "kind": "actual-native-replay",
+        "spoilerGate": 5
+      },
+      "editorialArt": {
+        "id": "Background_013_001",
+        "image": "/Manosaba-Library-3D-Beta/Manosaba-Library/_astro/Background_013_001.CnoPy7c3.webp",
+        "thumb": "/Manosaba-Library-3D-Beta/Manosaba-Library/_astro/Background_013_001.CmWmlMt_.webp",
+        "provenance": "Original native atlas.illustrate: first matching Still/Background, otherwise exact featured[2] Tribunal fallback."
+      }
+    },
+    "act02-ch01": {
+      "title": "二周目 · 第一案 · 日常",
+      "act": "act02",
+      "chapter": "01",
+      "node": "0201Adv01",
+      "line": "0201Adv01_Unknown001",
+      "progressRequired": 6,
+      "readerURL": "https://qwqsakuya.github.io/Manosaba-Library/#story/act02/0201Adv01/read/0201Adv01_Unknown001/timeline",
+      "timelineURL": "https://qwqsakuya.github.io/Manosaba-Library/#story/act02/0201Adv01/timeline",
+      "preview": {
+        "kind": "scene",
+        "segments": [
+          {
+            "durationMs": 3350,
+            "background": "content/preview-assets/Background_034_001.webp",
+            "speaker": "Unknown",
+            "text": "呜呜……呜呜呜……！",
+            "cursor": 0,
+            "label": "0201Adv01_Unknown001",
+            "voice": "content/preview-assets/0201Adv01_Unknown001.ogg"
+          },
+          {
+            "durationMs": 2420,
+            "background": "content/preview-assets/Background_034_001.webp",
+            "speaker": "Unknown",
+            "text": "拜托了……有没有人……\n有人可以帮帮忙吗……",
+            "cursor": 1,
+            "label": "0201Adv01_Unknown002"
+          },
+          {
+            "durationMs": 2000,
+            "background": "content/preview-assets/Background_034_001.webp",
+            "speaker": "Unknown",
+            "text": "救救她吧——！",
+            "cursor": 2,
+            "label": "0201Adv01_Unknown003"
+          }
+        ],
+        "node": "0201Adv01",
+        "sceneImage": "content/preview-assets/Background_034_001.webp",
+        "sourceJSON": "https://qwqsakuya.github.io/Manosaba-Library/story/act02/01.json",
+        "sourceMediaJSON": "https://qwqsakuya.github.io/Manosaba-Library/story/act02/01.media.json",
+        "assets": [
+          {
+            "url": "content/preview-assets/Background_034_001.webp",
+            "sourceURL": "https://raw.githubusercontent.com/QwQSakuya/Manosaba-Library/main/assets/cg/background/Background_034_001.webp",
+            "sha256": "78d216188d4a7e41eb336b563e85d9420e42e95576ad8a6de86601c0d096eb4f",
+            "bytes": 603216
+          },
+          {
+            "url": "content/preview-assets/0201Adv01_Unknown001.ogg",
+            "sourceURL": "https://raw.githubusercontent.com/QwQSakuya/Manosaba-Library/main/assets/audio/voice/Act02_Chapter01/0201Adv01_Unknown001.ogg",
+            "sha256": "fa61cbf3c5af1912ef18409c3bd13c0defc83bb47cfcf2c4547478723df9ef67",
+            "bytes": 103837,
+            "duration": 3.34975
+          }
+        ],
+        "spoilerGate": 6
+      },
+      "source": "https://qwqsakuya.github.io/Manosaba-Library/story/act02/01.json",
+      "previewStatus": "verified local authorized script excerpt; spoiler-gated",
+      "shortTitle": "第一案 · 日常",
+      "volume": 1,
+      "phase": "daily",
+      "shelfGroup": "act02-daily",
+      "sourceSection": "A2C1",
+      "requiresExplicitUnlock": true,
+      "premise": "一阵哭声与求救，揭开第二部的序幕。",
+      "nativeReaderURL": "/Manosaba-Library-3D-Beta/Manosaba-Library/reader.html?progress=6#story/act02/0201Adv01/read/0201Adv01_Unknown001/timeline",
+      "nativeReplayURL": "/Manosaba-Library-3D-Beta/Manosaba-Library/replay.html?progress=6#story/act02/0201Adv01/read/0201Adv01_Unknown001/timeline",
+      "sourceJSON": "https://qwqsakuya.github.io/Manosaba-Library/story/act02/01.json",
+      "sourceMediaJSON": "https://qwqsakuya.github.io/Manosaba-Library/story/act02/01.media.json",
+      "sourceJapaneseJSON": "https://qwqsakuya.github.io/Manosaba-Library/story/act02/01.ja.json",
+      "sourceArt": [
+        {
+          "id": "Background_034_001",
+          "image": "/Manosaba-Library-3D-Beta/Manosaba-Library/_astro/Background_034_001.53OHDeLB.webp",
+          "thumb": "/Manosaba-Library-3D-Beta/Manosaba-Library/_astro/Background_034_001.CHGfjYpJ.webp"
+        }
+      ]
+    },
+    "act02-trial01": {
+      "title": "二周目 · 第一案 · 审判",
+      "shortTitle": "第一案 · 审判",
+      "volume": 1,
+      "phase": "trial",
+      "shelfGroup": "act02-trial",
+      "sourceSection": "A2C1Trial",
+      "requiresExplicitUnlock": true,
+      "premise": "魔女审判正式开始，少女们着手讨论案件。",
+      "act": "act02",
+      "chapter": "01",
+      "node": "0201Trial00",
+      "line": "0201Trial00_Leia001",
+      "progressRequired": 6,
+      "readerURL": "https://qwqsakuya.github.io/Manosaba-Library/#story/act02/0201Trial00/read/0201Trial00_Leia001/timeline",
+      "nativeReaderURL": "/Manosaba-Library-3D-Beta/Manosaba-Library/reader.html?progress=6#story/act02/0201Trial00/read/0201Trial00_Leia001/timeline",
+      "nativeReplayURL": "/Manosaba-Library-3D-Beta/Manosaba-Library/replay.html?progress=6#story/act02/0201Trial00/read/0201Trial00_Leia001/timeline",
+      "timelineURL": "https://qwqsakuya.github.io/Manosaba-Library/#story/act02/0201Trial00/timeline",
+      "sourceJSON": "https://qwqsakuya.github.io/Manosaba-Library/story/act02/01.json",
+      "sourceMediaJSON": "https://qwqsakuya.github.io/Manosaba-Library/story/act02/01.media.json",
+      "sourceJapaneseJSON": "https://qwqsakuya.github.io/Manosaba-Library/story/act02/01.ja.json",
+      "sourceArt": [],
+      "aftermath": {
+        "title": "第一案 · 审判后",
+        "sourceSection": "A2C1TrialAfter",
+        "requiresExplicitUnlock": true,
+        "premise": "审判结束后的剧情与后续发展。",
+        "act": "act02",
+        "chapter": "01",
+        "node": "0201Adv26",
+        "line": "0201Adv26_Narrative001",
+        "progressRequired": 6,
+        "readerURL": "https://qwqsakuya.github.io/Manosaba-Library/#story/act02/0201Adv26/read/0201Adv26_Narrative001/timeline",
+        "nativeReaderURL": "/Manosaba-Library-3D-Beta/Manosaba-Library/reader.html?progress=6#story/act02/0201Adv26/read/0201Adv26_Narrative001/timeline",
+        "nativeReplayURL": "/Manosaba-Library-3D-Beta/Manosaba-Library/replay.html?progress=6#story/act02/0201Adv26/read/0201Adv26_Narrative001/timeline",
+        "timelineURL": "https://qwqsakuya.github.io/Manosaba-Library/#story/act02/0201Adv26/timeline",
+        "sourceJSON": "https://qwqsakuya.github.io/Manosaba-Library/story/act02/01.json",
+        "sourceMediaJSON": "https://qwqsakuya.github.io/Manosaba-Library/story/act02/01.media.json",
+        "sourceJapaneseJSON": "https://qwqsakuya.github.io/Manosaba-Library/story/act02/01.ja.json",
+        "sourceArt": [
+          {
+            "id": "Background_013_001",
+            "image": "/Manosaba-Library-3D-Beta/Manosaba-Library/_astro/Background_013_001.CnoPy7c3.webp",
+            "thumb": "/Manosaba-Library-3D-Beta/Manosaba-Library/_astro/Background_013_001.CmWmlMt_.webp"
+          },
+          {
+            "id": "Background_014_001",
+            "image": "/Manosaba-Library-3D-Beta/Manosaba-Library/_astro/Background_014_001.C5Cg9i4W.webp",
+            "thumb": "/Manosaba-Library-3D-Beta/Manosaba-Library/_astro/Background_014_001.DcP-TfsQ.webp"
+          },
+          {
+            "id": "Still_590_001",
+            "image": "/Manosaba-Library-3D-Beta/Manosaba-Library/_astro/Still_590_001.CBMmYHay.webp",
+            "thumb": "/Manosaba-Library-3D-Beta/Manosaba-Library/_astro/Still_590_001.BaO43iN5.webp"
+          },
+          {
+            "id": "Still_440_000",
+            "image": "/Manosaba-Library-3D-Beta/Manosaba-Library/_astro/Still_440_000.Ck9wR3oR.webp",
+            "thumb": "/Manosaba-Library-3D-Beta/Manosaba-Library/_astro/Still_440_000.BntNcDce.webp"
+          },
+          {
+            "id": "Still_440_001",
+            "image": "/Manosaba-Library-3D-Beta/Manosaba-Library/_astro/Still_440_001.CvPCVcf0.webp",
+            "thumb": "/Manosaba-Library-3D-Beta/Manosaba-Library/_astro/Still_440_001.fO9xIbNR.webp"
+          },
+          {
+            "id": "Still_440_002",
+            "image": "/Manosaba-Library-3D-Beta/Manosaba-Library/_astro/Still_440_002.BF87nJuA.webp",
+            "thumb": "/Manosaba-Library-3D-Beta/Manosaba-Library/_astro/Still_440_002.C1_gmQh6.webp"
+          },
+          {
+            "id": "Still_440_003",
+            "image": "/Manosaba-Library-3D-Beta/Manosaba-Library/_astro/Still_440_003.BUhmMxUl.webp",
+            "thumb": "/Manosaba-Library-3D-Beta/Manosaba-Library/_astro/Still_440_003.n2DXt-GF.webp"
+          },
+          {
+            "id": "Still_440_004",
+            "image": "/Manosaba-Library-3D-Beta/Manosaba-Library/_astro/Still_440_004.C1SxPNfk.webp",
+            "thumb": "/Manosaba-Library-3D-Beta/Manosaba-Library/_astro/Still_440_004.BvxyD3_Y.webp"
+          },
+          {
+            "id": "Still_440_005",
+            "image": "/Manosaba-Library-3D-Beta/Manosaba-Library/_astro/Still_440_005.JhgE0Vdx.webp",
+            "thumb": "/Manosaba-Library-3D-Beta/Manosaba-Library/_astro/Still_440_005.Bvym6S9X.webp"
+          },
+          {
+            "id": "Still_440_006",
+            "image": "/Manosaba-Library-3D-Beta/Manosaba-Library/_astro/Still_440_006.H162ROmK.webp",
+            "thumb": "/Manosaba-Library-3D-Beta/Manosaba-Library/_astro/Still_440_006.CPJPz5br.webp"
+          },
+          {
+            "id": "Still_440_007",
+            "image": "/Manosaba-Library-3D-Beta/Manosaba-Library/_astro/Still_440_007.DqzbQwLF.webp",
+            "thumb": "/Manosaba-Library-3D-Beta/Manosaba-Library/_astro/Still_440_007.D4F86GaN.webp"
+          },
+          {
+            "id": "Still_440_008",
+            "image": "/Manosaba-Library-3D-Beta/Manosaba-Library/_astro/Still_440_008.CUWUqWo1.webp",
+            "thumb": "/Manosaba-Library-3D-Beta/Manosaba-Library/_astro/Still_440_008.BEw-H-NH.webp"
+          },
+          {
+            "id": "Still_440_009",
+            "image": "/Manosaba-Library-3D-Beta/Manosaba-Library/_astro/Still_440_009.CbQOaes1.webp",
+            "thumb": "/Manosaba-Library-3D-Beta/Manosaba-Library/_astro/Still_440_009.BPoB0HHa.webp"
+          },
+          {
+            "id": "Still_440_010",
+            "image": "/Manosaba-Library-3D-Beta/Manosaba-Library/_astro/Still_440_010.BxgfN67N.webp",
+            "thumb": "/Manosaba-Library-3D-Beta/Manosaba-Library/_astro/Still_440_010.Dg-WaVld.webp"
+          },
+          {
+            "id": "Still_440_011",
+            "image": "/Manosaba-Library-3D-Beta/Manosaba-Library/_astro/Still_440_011.bTGi4hKm.webp",
+            "thumb": "/Manosaba-Library-3D-Beta/Manosaba-Library/_astro/Still_440_011.BLwJkjfI.webp"
+          },
+          {
+            "id": "Still_230_001",
+            "image": "/Manosaba-Library-3D-Beta/Manosaba-Library/_astro/Still_230_001.8OoAH3e9.webp",
+            "thumb": "/Manosaba-Library-3D-Beta/Manosaba-Library/_astro/Still_230_001.DlG600_t.webp"
+          },
+          {
+            "id": "Still_440_012",
+            "image": "/Manosaba-Library-3D-Beta/Manosaba-Library/_astro/Still_440_012.D0kqX5dd.webp",
+            "thumb": "/Manosaba-Library-3D-Beta/Manosaba-Library/_astro/Still_440_012.C1l5h9tx.webp"
+          }
+        ]
+      },
+      "preview": {
+        "kind": "actual-native-replay",
+        "spoilerGate": 6
+      },
+      "editorialArt": {
+        "id": "Background_013_001",
+        "image": "/Manosaba-Library-3D-Beta/Manosaba-Library/_astro/Background_013_001.CnoPy7c3.webp",
+        "thumb": "/Manosaba-Library-3D-Beta/Manosaba-Library/_astro/Background_013_001.CmWmlMt_.webp",
+        "provenance": "Original native atlas.illustrate: first matching Still/Background, otherwise exact featured[2] Tribunal fallback."
+      }
+    },
+    "act02-ch02": {
+      "title": "二周目 · 第二案 · 日常",
+      "act": "act02",
+      "chapter": "02",
+      "node": "0202Adv01",
+      "line": "Toast_107",
+      "progressRequired": 7,
+      "readerURL": "https://qwqsakuya.github.io/Manosaba-Library/#story/act02/0202Adv01/read/Toast_107/timeline",
+      "timelineURL": "https://qwqsakuya.github.io/Manosaba-Library/#story/act02/0202Adv01/timeline",
+      "preview": {
+        "kind": "scene",
+        "segments": [
+          {
+            "durationMs": 2000,
+            "background": "content/preview-assets/Background_006_001.webp",
+            "speaker": "Narrative",
+            "text": "第２部　第２章",
+            "cursor": 0,
+            "label": "Toast_107"
+          },
+          {
+            "durationMs": 2000,
+            "background": "content/preview-assets/Background_006_001.webp",
+            "speaker": "Narrative",
+            "text": "自从玛格被处刑后过了几天——",
+            "cursor": 1,
+            "label": "0202Adv01_Narrative001"
+          },
+          {
+            "durationMs": 2640,
+            "background": "content/preview-assets/Background_006_001.webp",
+            "speaker": "Narrative",
+            "text": "早上，我来到食堂吃早餐。\n其他少女也都在食堂里。",
+            "cursor": 2,
+            "label": "0202Adv01_Narrative002"
+          },
+          {
+            "durationMs": 2000,
+            "background": "content/preview-assets/Background_006_001.webp",
+            "speaker": "Narrative",
+            "text": "艾玛自然也在其中——",
+            "cursor": 3,
+            "label": "0202Adv01_Narrative003"
+          }
+        ],
+        "node": "0202Adv01",
+        "sceneImage": "content/preview-assets/Background_006_001.webp",
+        "sourceJSON": "https://qwqsakuya.github.io/Manosaba-Library/story/act02/02.json",
+        "sourceMediaJSON": "https://qwqsakuya.github.io/Manosaba-Library/story/act02/02.media.json",
+        "assets": [
+          {
+            "url": "content/preview-assets/Background_006_001.webp",
+            "sourceURL": "https://raw.githubusercontent.com/QwQSakuya/Manosaba-Library/main/assets/cg/background/Background_006_001.webp",
+            "sha256": "005b0eefb0aba759c2d26099dc72da5f20e45f60662bf384835ae2f456b5d901",
+            "bytes": 361812
+          }
+        ],
+        "spoilerGate": 7
+      },
+      "source": "https://qwqsakuya.github.io/Manosaba-Library/story/act02/02.json",
+      "previewStatus": "verified local authorized script excerpt; spoiler-gated",
+      "shortTitle": "第二案 · 日常",
+      "volume": 2,
+      "phase": "daily",
+      "shelfGroup": "act02-daily",
+      "sourceSection": "A2C2",
+      "requiresExplicitUnlock": true,
+      "premise": "清晨，少女们在食堂相聚，故事从日常早餐展开。",
+      "nativeReaderURL": "/Manosaba-Library-3D-Beta/Manosaba-Library/reader.html?progress=7#story/act02/0202Adv01/read/Toast_107/timeline",
+      "nativeReplayURL": "/Manosaba-Library-3D-Beta/Manosaba-Library/replay.html?progress=7#story/act02/0202Adv01/read/Toast_107/timeline",
+      "sourceJSON": "https://qwqsakuya.github.io/Manosaba-Library/story/act02/02.json",
+      "sourceMediaJSON": "https://qwqsakuya.github.io/Manosaba-Library/story/act02/02.media.json",
+      "sourceJapaneseJSON": "https://qwqsakuya.github.io/Manosaba-Library/story/act02/02.ja.json",
+      "sourceArt": [
+        {
+          "id": "Background_025_001",
+          "image": "/Manosaba-Library-3D-Beta/Manosaba-Library/_astro/Background_025_001.UtQ7QQzf.webp",
+          "thumb": "/Manosaba-Library-3D-Beta/Manosaba-Library/_astro/Background_025_001.Cz-hYY64.webp"
+        },
+        {
+          "id": "Background_006_001",
+          "image": "/Manosaba-Library-3D-Beta/Manosaba-Library/_astro/Background_006_001.Buh-s1H-.webp",
+          "thumb": "/Manosaba-Library-3D-Beta/Manosaba-Library/_astro/Background_006_001.bJt1TuME.webp"
+        },
+        {
+          "id": "Background_022_001",
+          "image": "/Manosaba-Library-3D-Beta/Manosaba-Library/_astro/Background_022_001.BaGChtdM.webp",
+          "thumb": "/Manosaba-Library-3D-Beta/Manosaba-Library/_astro/Background_022_001.BsxgPqGk.webp"
+        },
+        {
+          "id": "Background_024_001",
+          "image": "/Manosaba-Library-3D-Beta/Manosaba-Library/_astro/Background_024_001.BT3LMT5J.webp",
+          "thumb": "/Manosaba-Library-3D-Beta/Manosaba-Library/_astro/Background_024_001.-JxE02n1.webp"
+        },
+        {
+          "id": "Background_031_001",
+          "image": "/Manosaba-Library-3D-Beta/Manosaba-Library/_astro/Background_031_001.BPXLfhxH.webp",
+          "thumb": "/Manosaba-Library-3D-Beta/Manosaba-Library/_astro/Background_031_001.C0Cq3-Sc.webp"
+        },
+        {
+          "id": "Background_026_001",
+          "image": "/Manosaba-Library-3D-Beta/Manosaba-Library/_astro/Background_026_001.IPnDZNvD.webp",
+          "thumb": "/Manosaba-Library-3D-Beta/Manosaba-Library/_astro/Background_026_001.Dq7Rhdfa.webp"
+        },
+        {
+          "id": "Still_320_001",
+          "image": "/Manosaba-Library-3D-Beta/Manosaba-Library/_astro/Still_320_001.CKjMsYsT.webp",
+          "thumb": "/Manosaba-Library-3D-Beta/Manosaba-Library/_astro/Still_320_001.6hQrkmZH.webp"
+        },
+        {
+          "id": "Background_023_004",
+          "image": "/Manosaba-Library-3D-Beta/Manosaba-Library/_astro/Background_023_004.q1tCA38f.webp",
+          "thumb": "/Manosaba-Library-3D-Beta/Manosaba-Library/_astro/Background_023_004.Bwr2C9Dz.webp"
+        }
+      ]
+    },
+    "act02-trial02": {
+      "title": "二周目 · 第二案 · 审判",
+      "shortTitle": "第二案 · 审判",
+      "volume": 2,
+      "phase": "trial",
+      "shelfGroup": "act02-trial",
+      "sourceSection": "A2C2Trial",
+      "requiresExplicitUnlock": true,
+      "premise": "第二部的第二次魔女审判开庭。",
+      "act": "act02",
+      "chapter": "02",
+      "node": "0202Trial00",
+      "line": "0202Trial00_Hiro001",
+      "progressRequired": 7,
+      "readerURL": "https://qwqsakuya.github.io/Manosaba-Library/#story/act02/0202Trial00/read/0202Trial00_Hiro001/timeline",
+      "nativeReaderURL": "/Manosaba-Library-3D-Beta/Manosaba-Library/reader.html?progress=7#story/act02/0202Trial00/read/0202Trial00_Hiro001/timeline",
+      "nativeReplayURL": "/Manosaba-Library-3D-Beta/Manosaba-Library/replay.html?progress=7#story/act02/0202Trial00/read/0202Trial00_Hiro001/timeline",
+      "timelineURL": "https://qwqsakuya.github.io/Manosaba-Library/#story/act02/0202Trial00/timeline",
+      "sourceJSON": "https://qwqsakuya.github.io/Manosaba-Library/story/act02/02.json",
+      "sourceMediaJSON": "https://qwqsakuya.github.io/Manosaba-Library/story/act02/02.media.json",
+      "sourceJapaneseJSON": "https://qwqsakuya.github.io/Manosaba-Library/story/act02/02.ja.json",
+      "sourceArt": [],
+      "aftermath": {
+        "title": "第二案 · 审判后",
+        "sourceSection": "A2C2TrialAfter",
+        "requiresExplicitUnlock": true,
+        "premise": "审判结束后的剧情与后续发展。",
+        "act": "act02",
+        "chapter": "02",
+        "node": "0202Adv19",
+        "line": "0202Adv19_Narrative001",
+        "progressRequired": 7,
+        "readerURL": "https://qwqsakuya.github.io/Manosaba-Library/#story/act02/0202Adv19/read/0202Adv19_Narrative001/timeline",
+        "nativeReaderURL": "/Manosaba-Library-3D-Beta/Manosaba-Library/reader.html?progress=7#story/act02/0202Adv19/read/0202Adv19_Narrative001/timeline",
+        "nativeReplayURL": "/Manosaba-Library-3D-Beta/Manosaba-Library/replay.html?progress=7#story/act02/0202Adv19/read/0202Adv19_Narrative001/timeline",
+        "timelineURL": "https://qwqsakuya.github.io/Manosaba-Library/#story/act02/0202Adv19/timeline",
+        "sourceJSON": "https://qwqsakuya.github.io/Manosaba-Library/story/act02/02.json",
+        "sourceMediaJSON": "https://qwqsakuya.github.io/Manosaba-Library/story/act02/02.media.json",
+        "sourceJapaneseJSON": "https://qwqsakuya.github.io/Manosaba-Library/story/act02/02.ja.json",
+        "sourceArt": [
+          {
+            "id": "Background_001_001",
+            "image": "/Manosaba-Library-3D-Beta/Manosaba-Library/_astro/Background_001_001.CAH2mFnn.webp",
+            "thumb": "/Manosaba-Library-3D-Beta/Manosaba-Library/_astro/Background_001_001.BlB7n8sJ.webp"
+          },
+          {
+            "id": "Background_019_001",
+            "image": "/Manosaba-Library-3D-Beta/Manosaba-Library/_astro/Background_019_001.DNW1wBzq.webp",
+            "thumb": "/Manosaba-Library-3D-Beta/Manosaba-Library/_astro/Background_019_001.D47R_dUs.webp"
+          },
+          {
+            "id": "Background_013_001",
+            "image": "/Manosaba-Library-3D-Beta/Manosaba-Library/_astro/Background_013_001.CnoPy7c3.webp",
+            "thumb": "/Manosaba-Library-3D-Beta/Manosaba-Library/_astro/Background_013_001.CmWmlMt_.webp"
+          },
+          {
+            "id": "Background_014_001",
+            "image": "/Manosaba-Library-3D-Beta/Manosaba-Library/_astro/Background_014_001.C5Cg9i4W.webp",
+            "thumb": "/Manosaba-Library-3D-Beta/Manosaba-Library/_astro/Background_014_001.DcP-TfsQ.webp"
+          },
+          {
+            "id": "Background_030_002",
+            "image": "/Manosaba-Library-3D-Beta/Manosaba-Library/_astro/Background_030_002.--haxzg8.webp",
+            "thumb": "/Manosaba-Library-3D-Beta/Manosaba-Library/_astro/Background_030_002.DmtkXZuA.webp"
+          },
+          {
+            "id": "Still_590_002",
+            "image": "/Manosaba-Library-3D-Beta/Manosaba-Library/_astro/Still_590_002.BYmIVSrz.webp",
+            "thumb": "/Manosaba-Library-3D-Beta/Manosaba-Library/_astro/Still_590_002.C4Yv2yQc.webp"
+          },
+          {
+            "id": "Still_450_001",
+            "image": "/Manosaba-Library-3D-Beta/Manosaba-Library/_astro/Still_450_001.NylzeZ86.webp",
+            "thumb": "/Manosaba-Library-3D-Beta/Manosaba-Library/_astro/Still_450_001.B30yQQ6b.webp"
+          },
+          {
+            "id": "Still_450_002",
+            "image": "/Manosaba-Library-3D-Beta/Manosaba-Library/_astro/Still_450_002.BFMBzIiW.webp",
+            "thumb": "/Manosaba-Library-3D-Beta/Manosaba-Library/_astro/Still_450_002.Dxu6zXfl.webp"
+          },
+          {
+            "id": "Still_451_001",
+            "image": "/Manosaba-Library-3D-Beta/Manosaba-Library/_astro/Still_451_001.i11lB373.webp",
+            "thumb": "/Manosaba-Library-3D-Beta/Manosaba-Library/_astro/Still_451_001.DSSfaObJ.webp"
+          },
+          {
+            "id": "Still_451_002",
+            "image": "/Manosaba-Library-3D-Beta/Manosaba-Library/_astro/Still_451_002.DMHqbTwk.webp",
+            "thumb": "/Manosaba-Library-3D-Beta/Manosaba-Library/_astro/Still_451_002.c_TQxG22.webp"
+          },
+          {
+            "id": "Still_451_003",
+            "image": "/Manosaba-Library-3D-Beta/Manosaba-Library/_astro/Still_451_003.DCTRJjTr.webp",
+            "thumb": "/Manosaba-Library-3D-Beta/Manosaba-Library/_astro/Still_451_003.DCsEUYFX.webp"
+          },
+          {
+            "id": "Still_451_004",
+            "image": "/Manosaba-Library-3D-Beta/Manosaba-Library/_astro/Still_451_004.Jw20Cjcr.webp",
+            "thumb": "/Manosaba-Library-3D-Beta/Manosaba-Library/_astro/Still_451_004.B6VxW-mk.webp"
+          },
+          {
+            "id": "Still_451_005",
+            "image": "/Manosaba-Library-3D-Beta/Manosaba-Library/_astro/Still_451_005.Dsktqmo3.webp",
+            "thumb": "/Manosaba-Library-3D-Beta/Manosaba-Library/_astro/Still_451_005.DyrrOj9V.webp"
+          },
+          {
+            "id": "Still_451_006",
+            "image": "/Manosaba-Library-3D-Beta/Manosaba-Library/_astro/Still_451_006.4CgheDgU.webp",
+            "thumb": "/Manosaba-Library-3D-Beta/Manosaba-Library/_astro/Still_451_006.C6mfGlz_.webp"
+          },
+          {
+            "id": "Still_451_007",
+            "image": "/Manosaba-Library-3D-Beta/Manosaba-Library/_astro/Still_451_007.DgoCRDfS.webp",
+            "thumb": "/Manosaba-Library-3D-Beta/Manosaba-Library/_astro/Still_451_007.DWFOfWNT.webp"
+          },
+          {
+            "id": "Still_250_001",
+            "image": "/Manosaba-Library-3D-Beta/Manosaba-Library/_astro/Still_250_001.DvLezNzt.webp",
+            "thumb": "/Manosaba-Library-3D-Beta/Manosaba-Library/_astro/Still_250_001.Cfvo9OSi.webp"
+          },
+          {
+            "id": "Still_450_003",
+            "image": "/Manosaba-Library-3D-Beta/Manosaba-Library/_astro/Still_450_003.lrBsF23J.webp",
+            "thumb": "/Manosaba-Library-3D-Beta/Manosaba-Library/_astro/Still_450_003.C-KrShTt.webp"
+          },
+          {
+            "id": "Still_450_004",
+            "image": "/Manosaba-Library-3D-Beta/Manosaba-Library/_astro/Still_450_004.D1d4HC8g.webp",
+            "thumb": "/Manosaba-Library-3D-Beta/Manosaba-Library/_astro/Still_450_004.DhnSa67s.webp"
+          },
+          {
+            "id": "Still_450_005",
+            "image": "/Manosaba-Library-3D-Beta/Manosaba-Library/_astro/Still_450_005.C7AAStfd.webp",
+            "thumb": "/Manosaba-Library-3D-Beta/Manosaba-Library/_astro/Still_450_005.Di1qbErx.webp"
+          }
+        ]
+      },
+      "preview": {
+        "kind": "actual-native-replay",
+        "spoilerGate": 7
+      },
+      "editorialArt": {
+        "id": "Background_013_001",
+        "image": "/Manosaba-Library-3D-Beta/Manosaba-Library/_astro/Background_013_001.CnoPy7c3.webp",
+        "thumb": "/Manosaba-Library-3D-Beta/Manosaba-Library/_astro/Background_013_001.CmWmlMt_.webp",
+        "provenance": "Original native atlas.illustrate: first matching Still/Background, otherwise exact featured[2] Tribunal fallback."
+      }
+    },
+    "act02-ch03": {
+      "title": "二周目 · 第三案 · 日常",
+      "act": "act02",
+      "chapter": "03",
+      "node": "0203Adv01",
+      "line": "Toast_108",
+      "progressRequired": 8,
+      "readerURL": "https://qwqsakuya.github.io/Manosaba-Library/#story/act02/0203Adv01/read/Toast_108/timeline",
+      "timelineURL": "https://qwqsakuya.github.io/Manosaba-Library/#story/act02/0203Adv01/timeline",
+      "preview": {
+        "kind": "scene",
+        "segments": [
+          {
+            "durationMs": 2000,
+            "background": "content/preview-assets/Background_026_001.webp",
+            "speaker": "Narrative",
+            "text": "第２部　第３章",
+            "cursor": 0,
+            "label": "Toast_108"
+          },
+          {
+            "durationMs": 2000,
+            "background": "content/preview-assets/Background_026_001.webp",
+            "speaker": "Narrative",
+            "text": "那一天，我独自来到冷冻室。",
+            "cursor": 1,
+            "label": "0203Adv01_Narrative001"
+          },
+          {
+            "durationMs": 3960,
+            "background": "content/preview-assets/Background_026_001.webp",
+            "speaker": "Narrative",
+            "text": "这几天我东奔西走，循着奈叶香托付给我的情报，\n重新对监牢进行了一番调查。",
+            "cursor": 2,
+            "label": "0203Adv01_Narrative002"
+          },
+          {
+            "durationMs": 3080,
+            "background": "content/preview-assets/Background_026_001.webp",
+            "speaker": "Narrative",
+            "text": "为的就是找出关于这一切的罪魁祸首——\n【大魔女】的线索。",
+            "cursor": 3,
+            "label": "0203Adv01_Narrative003"
+          }
+        ],
+        "node": "0203Adv01",
+        "sceneImage": "content/preview-assets/Background_026_001.webp",
+        "sourceJSON": "https://qwqsakuya.github.io/Manosaba-Library/story/act02/03.json",
+        "sourceMediaJSON": "https://qwqsakuya.github.io/Manosaba-Library/story/act02/03.media.json",
+        "assets": [
+          {
+            "url": "content/preview-assets/Background_026_001.webp",
+            "sourceURL": "https://raw.githubusercontent.com/QwQSakuya/Manosaba-Library/main/assets/cg/background/Background_026_001.webp",
+            "sha256": "cc37fe3e42d922ba53d1ce51dc0d161bf91a2f55ec2b32296ad936de134049c1",
+            "bytes": 191696
+          }
+        ],
+        "spoilerGate": 8
+      },
+      "source": "https://qwqsakuya.github.io/Manosaba-Library/story/act02/03.json",
+      "previewStatus": "verified local authorized script excerpt; spoiler-gated",
+      "shortTitle": "第三案 · 日常",
+      "volume": 3,
+      "phase": "daily",
+      "shelfGroup": "act02-daily",
+      "sourceSection": "A2C3",
+      "requiresExplicitUnlock": true,
+      "premise": "一次独自的调查从冷冻室开始，试图寻找隐藏的线索。",
+      "nativeReaderURL": "/Manosaba-Library-3D-Beta/Manosaba-Library/reader.html?progress=8#story/act02/0203Adv01/read/Toast_108/timeline",
+      "nativeReplayURL": "/Manosaba-Library-3D-Beta/Manosaba-Library/replay.html?progress=8#story/act02/0203Adv01/read/Toast_108/timeline",
+      "sourceJSON": "https://qwqsakuya.github.io/Manosaba-Library/story/act02/03.json",
+      "sourceMediaJSON": "https://qwqsakuya.github.io/Manosaba-Library/story/act02/03.media.json",
+      "sourceJapaneseJSON": "https://qwqsakuya.github.io/Manosaba-Library/story/act02/03.ja.json",
+      "sourceArt": [
+        {
+          "id": "Background_025_001",
+          "image": "/Manosaba-Library-3D-Beta/Manosaba-Library/_astro/Background_025_001.UtQ7QQzf.webp",
+          "thumb": "/Manosaba-Library-3D-Beta/Manosaba-Library/_astro/Background_025_001.Cz-hYY64.webp"
+        },
+        {
+          "id": "Background_005_001",
+          "image": "/Manosaba-Library-3D-Beta/Manosaba-Library/_astro/Background_005_001.DFJ3ROUf.webp",
+          "thumb": "/Manosaba-Library-3D-Beta/Manosaba-Library/_astro/Background_005_001.BdayCoU2.webp"
+        },
+        {
+          "id": "Background_024_001",
+          "image": "/Manosaba-Library-3D-Beta/Manosaba-Library/_astro/Background_024_001.BT3LMT5J.webp",
+          "thumb": "/Manosaba-Library-3D-Beta/Manosaba-Library/_astro/Background_024_001.-JxE02n1.webp"
+        },
+        {
+          "id": "Background_026_001",
+          "image": "/Manosaba-Library-3D-Beta/Manosaba-Library/_astro/Background_026_001.IPnDZNvD.webp",
+          "thumb": "/Manosaba-Library-3D-Beta/Manosaba-Library/_astro/Background_026_001.Dq7Rhdfa.webp"
+        },
+        {
+          "id": "Still_330_001",
+          "image": "/Manosaba-Library-3D-Beta/Manosaba-Library/_astro/Still_330_001.Eo7sBzFj.webp",
+          "thumb": "/Manosaba-Library-3D-Beta/Manosaba-Library/_astro/Still_330_001.B-65CT-3.webp"
+        }
+      ]
+    },
+    "act02-trial03": {
+      "title": "二周目 · 第三案 · 审判",
+      "shortTitle": "第三案 · 审判",
+      "volume": 3,
+      "phase": "trial",
+      "shelfGroup": "act02-trial",
+      "sourceSection": "A2C3Trial",
+      "requiresExplicitUnlock": true,
+      "premise": "审判庭在沉默中迎来第三次审判。",
+      "act": "act02",
+      "chapter": "03",
+      "node": "0203Trial00",
+      "line": "0203Trial00_Hiro001",
+      "progressRequired": 8,
+      "readerURL": "https://qwqsakuya.github.io/Manosaba-Library/#story/act02/0203Trial00/read/0203Trial00_Hiro001/timeline",
+      "nativeReaderURL": "/Manosaba-Library-3D-Beta/Manosaba-Library/reader.html?progress=8#story/act02/0203Trial00/read/0203Trial00_Hiro001/timeline",
+      "nativeReplayURL": "/Manosaba-Library-3D-Beta/Manosaba-Library/replay.html?progress=8#story/act02/0203Trial00/read/0203Trial00_Hiro001/timeline",
+      "timelineURL": "https://qwqsakuya.github.io/Manosaba-Library/#story/act02/0203Trial00/timeline",
+      "sourceJSON": "https://qwqsakuya.github.io/Manosaba-Library/story/act02/03.json",
+      "sourceMediaJSON": "https://qwqsakuya.github.io/Manosaba-Library/story/act02/03.media.json",
+      "sourceJapaneseJSON": "https://qwqsakuya.github.io/Manosaba-Library/story/act02/03.ja.json",
+      "sourceArt": [],
+      "aftermath": {
+        "title": "第三案 · 审判后",
+        "sourceSection": "A2C3TrialAfter",
+        "requiresExplicitUnlock": true,
+        "premise": "审判结束后的剧情与后续发展。",
+        "act": "act02",
+        "chapter": "03",
+        "node": "0203Adv14",
+        "line": "0203Adv14_Narrative001",
+        "progressRequired": 8,
+        "readerURL": "https://qwqsakuya.github.io/Manosaba-Library/#story/act02/0203Adv14/read/0203Adv14_Narrative001/timeline",
+        "nativeReaderURL": "/Manosaba-Library-3D-Beta/Manosaba-Library/reader.html?progress=8#story/act02/0203Adv14/read/0203Adv14_Narrative001/timeline",
+        "nativeReplayURL": "/Manosaba-Library-3D-Beta/Manosaba-Library/replay.html?progress=8#story/act02/0203Adv14/read/0203Adv14_Narrative001/timeline",
+        "timelineURL": "https://qwqsakuya.github.io/Manosaba-Library/#story/act02/0203Adv14/timeline",
+        "sourceJSON": "https://qwqsakuya.github.io/Manosaba-Library/story/act02/03.json",
+        "sourceMediaJSON": "https://qwqsakuya.github.io/Manosaba-Library/story/act02/03.media.json",
+        "sourceJapaneseJSON": "https://qwqsakuya.github.io/Manosaba-Library/story/act02/03.ja.json",
+        "sourceArt": [
+          {
+            "id": "Background_001_001",
+            "image": "/Manosaba-Library-3D-Beta/Manosaba-Library/_astro/Background_001_001.CAH2mFnn.webp",
+            "thumb": "/Manosaba-Library-3D-Beta/Manosaba-Library/_astro/Background_001_001.BlB7n8sJ.webp"
+          },
+          {
+            "id": "Background_007_001",
+            "image": "/Manosaba-Library-3D-Beta/Manosaba-Library/_astro/Background_007_001.Bsql0RaT.webp",
+            "thumb": "/Manosaba-Library-3D-Beta/Manosaba-Library/_astro/Background_007_001.BRJWCGQd.webp"
+          },
+          {
+            "id": "Background_013_001",
+            "image": "/Manosaba-Library-3D-Beta/Manosaba-Library/_astro/Background_013_001.CnoPy7c3.webp",
+            "thumb": "/Manosaba-Library-3D-Beta/Manosaba-Library/_astro/Background_013_001.CmWmlMt_.webp"
+          },
+          {
+            "id": "Background_014_001",
+            "image": "/Manosaba-Library-3D-Beta/Manosaba-Library/_astro/Background_014_001.C5Cg9i4W.webp",
+            "thumb": "/Manosaba-Library-3D-Beta/Manosaba-Library/_astro/Background_014_001.DcP-TfsQ.webp"
+          },
+          {
+            "id": "Background_009_001",
+            "image": "/Manosaba-Library-3D-Beta/Manosaba-Library/_astro/Background_009_001.Bt27mlXQ.webp",
+            "thumb": "/Manosaba-Library-3D-Beta/Manosaba-Library/_astro/Background_009_001.DVV76Q6R.webp"
+          },
+          {
+            "id": "Still_240_001",
+            "image": "/Manosaba-Library-3D-Beta/Manosaba-Library/_astro/Still_240_001.Bw6FdbGc.webp",
+            "thumb": "/Manosaba-Library-3D-Beta/Manosaba-Library/_astro/Still_240_001.DvWIdHC9.webp"
+          },
+          {
+            "id": "Still_590_003",
+            "image": "/Manosaba-Library-3D-Beta/Manosaba-Library/_astro/Still_590_003.AbLTvRXY.webp",
+            "thumb": "/Manosaba-Library-3D-Beta/Manosaba-Library/_astro/Still_590_003.ByL2JoPW.webp"
+          },
+          {
+            "id": "Still_460_001",
+            "image": "/Manosaba-Library-3D-Beta/Manosaba-Library/_astro/Still_460_001.DcL5we8I.webp",
+            "thumb": "/Manosaba-Library-3D-Beta/Manosaba-Library/_astro/Still_460_001.nF56T0yJ.webp"
+          },
+          {
+            "id": "Still_460_002",
+            "image": "/Manosaba-Library-3D-Beta/Manosaba-Library/_astro/Still_460_002.BsULyyOe.webp",
+            "thumb": "/Manosaba-Library-3D-Beta/Manosaba-Library/_astro/Still_460_002.DKESsrsH.webp"
+          },
+          {
+            "id": "Still_460_003",
+            "image": "/Manosaba-Library-3D-Beta/Manosaba-Library/_astro/Still_460_003.CKE8MLqK.webp",
+            "thumb": "/Manosaba-Library-3D-Beta/Manosaba-Library/_astro/Still_460_003.DYjRxKmz.webp"
+          },
+          {
+            "id": "Still_460_004",
+            "image": "/Manosaba-Library-3D-Beta/Manosaba-Library/_astro/Still_460_004.DrisInk0.webp",
+            "thumb": "/Manosaba-Library-3D-Beta/Manosaba-Library/_astro/Still_460_004.Cu1GK_db.webp"
+          },
+          {
+            "id": "Still_460_005",
+            "image": "/Manosaba-Library-3D-Beta/Manosaba-Library/_astro/Still_460_005.BzWiW85Q.webp",
+            "thumb": "/Manosaba-Library-3D-Beta/Manosaba-Library/_astro/Still_460_005.DDk_fE7e.webp"
+          },
+          {
+            "id": "Still_460_006",
+            "image": "/Manosaba-Library-3D-Beta/Manosaba-Library/_astro/Still_460_006.B5VFfGqN.webp",
+            "thumb": "/Manosaba-Library-3D-Beta/Manosaba-Library/_astro/Still_460_006.Cm8lNjpD.webp"
+          },
+          {
+            "id": "Still_460_007",
+            "image": "/Manosaba-Library-3D-Beta/Manosaba-Library/_astro/Still_460_007.9p6DAx8A.webp",
+            "thumb": "/Manosaba-Library-3D-Beta/Manosaba-Library/_astro/Still_460_007.2eh-ShTq.webp"
+          },
+          {
+            "id": "Still_460_008",
+            "image": "/Manosaba-Library-3D-Beta/Manosaba-Library/_astro/Still_460_008.6gegdLpC.webp",
+            "thumb": "/Manosaba-Library-3D-Beta/Manosaba-Library/_astro/Still_460_008.1U-iIrqF.webp"
+          },
+          {
+            "id": "Still_460_009",
+            "image": "/Manosaba-Library-3D-Beta/Manosaba-Library/_astro/Still_460_009.wixIImDS.webp",
+            "thumb": "/Manosaba-Library-3D-Beta/Manosaba-Library/_astro/Still_460_009.D-g10dcD.webp"
+          },
+          {
+            "id": "Still_460_010",
+            "image": "/Manosaba-Library-3D-Beta/Manosaba-Library/_astro/Still_460_010.B6mtUzEB.webp",
+            "thumb": "/Manosaba-Library-3D-Beta/Manosaba-Library/_astro/Still_460_010.Ctcl9sJv.webp"
+          },
+          {
+            "id": "Still_460_011",
+            "image": "/Manosaba-Library-3D-Beta/Manosaba-Library/_astro/Still_460_011.Bt3MHhCH.webp",
+            "thumb": "/Manosaba-Library-3D-Beta/Manosaba-Library/_astro/Still_460_011.xZ7ckcvL.webp"
+          }
+        ]
+      },
+      "preview": {
+        "kind": "actual-native-replay",
+        "spoilerGate": 8
+      },
+      "editorialArt": {
+        "id": "Background_013_001",
+        "image": "/Manosaba-Library-3D-Beta/Manosaba-Library/_astro/Background_013_001.CnoPy7c3.webp",
+        "thumb": "/Manosaba-Library-3D-Beta/Manosaba-Library/_astro/Background_013_001.CmWmlMt_.webp",
+        "provenance": "Original native atlas.illustrate: first matching Still/Background, otherwise exact featured[2] Tribunal fallback."
+      }
+    },
+    "act02-ch04": {
+      "title": "二周目 · 第四案 · 日常",
+      "act": "act02",
+      "chapter": "04",
+      "node": "0204Adv01",
+      "line": "Toast_109",
+      "progressRequired": 9,
+      "readerURL": "https://qwqsakuya.github.io/Manosaba-Library/#story/act02/0204Adv01/read/Toast_109/timeline",
+      "timelineURL": "https://qwqsakuya.github.io/Manosaba-Library/#story/act02/0204Adv01/timeline",
+      "preview": {
+        "kind": "scene",
+        "segments": [
+          {
+            "durationMs": 2000,
+            "background": "content/preview-assets/Background_011_001.webp",
+            "speaker": "Narrative",
+            "text": "第２部　第４章",
+            "cursor": 0,
+            "label": "Toast_109"
+          },
+          {
+            "durationMs": 4433,
+            "background": "content/preview-assets/Background_011_001.webp",
+            "speaker": "Sherry",
+            "text": "好沉闷啊！！\n各位，气氛太沉闷了哦！！",
+            "cursor": 1,
+            "label": "0204Adv01_Sherry001",
+            "voice": "content/preview-assets/0204Adv01_Sherry001.ogg"
+          },
+          {
+            "durationMs": 2640,
+            "background": "content/preview-assets/Background_011_001.webp",
+            "speaker": "Narrative",
+            "text": "那天早餐后，\n我们应雪莉的召集，聚集到了娱乐室。",
+            "cursor": 2,
+            "label": "0204Adv01_Narrative001"
+          },
+          {
+            "durationMs": 3410,
+            "background": "content/preview-assets/Background_011_001.webp",
+            "speaker": "Narrative",
+            "text": "雪莉、汉娜、蕾雅、米莉亚、\n亚里沙、艾玛，还有——我，共七人。",
+            "cursor": 3,
+            "label": "0204Adv01_Narrative002"
+          }
+        ],
+        "node": "0204Adv01",
+        "sceneImage": "content/preview-assets/Background_011_001.webp",
+        "sourceJSON": "https://qwqsakuya.github.io/Manosaba-Library/story/act02/04.json",
+        "sourceMediaJSON": "https://qwqsakuya.github.io/Manosaba-Library/story/act02/04.media.json",
+        "assets": [
+          {
+            "url": "content/preview-assets/Background_011_001.webp",
+            "sourceURL": "https://raw.githubusercontent.com/QwQSakuya/Manosaba-Library/main/assets/cg/background/Background_011_001.webp",
+            "sha256": "7f25a8530301fa17e8740ec951f36a35bd0a4c321142d24c755cbca9ece153a4",
+            "bytes": 568076
+          },
+          {
+            "url": "content/preview-assets/0204Adv01_Sherry001.ogg",
+            "sourceURL": "https://raw.githubusercontent.com/QwQSakuya/Manosaba-Library/main/assets/audio/voice/Act02_Chapter04/0204Adv01_Sherry001.ogg",
+            "sha256": "3048b0839d51b09d2d20e0d9de31df07f92748e9b85f0a6f48a5e559e4774609",
+            "bytes": 164955,
+            "duration": 4.432542
+          }
+        ],
+        "spoilerGate": 9
+      },
+      "source": "https://qwqsakuya.github.io/Manosaba-Library/story/act02/04.json",
+      "previewStatus": "verified local authorized script excerpt; spoiler-gated",
+      "shortTitle": "第四案 · 日常",
+      "volume": 4,
+      "phase": "daily",
+      "shelfGroup": "act02-daily",
+      "sourceSection": "A2C4",
+      "requiresExplicitUnlock": true,
+      "premise": "早餐之后，少女们在娱乐室集合，试图打破沉闷的气氛。",
+      "nativeReaderURL": "/Manosaba-Library-3D-Beta/Manosaba-Library/reader.html?progress=9#story/act02/0204Adv01/read/Toast_109/timeline",
+      "nativeReplayURL": "/Manosaba-Library-3D-Beta/Manosaba-Library/replay.html?progress=9#story/act02/0204Adv01/read/Toast_109/timeline",
+      "sourceJSON": "https://qwqsakuya.github.io/Manosaba-Library/story/act02/04.json",
+      "sourceMediaJSON": "https://qwqsakuya.github.io/Manosaba-Library/story/act02/04.media.json",
+      "sourceJapaneseJSON": "https://qwqsakuya.github.io/Manosaba-Library/story/act02/04.ja.json",
+      "sourceArt": [
+        {
+          "id": "Background_011_001",
+          "image": "/Manosaba-Library-3D-Beta/Manosaba-Library/_astro/Background_011_001.BeGraDm8.webp",
+          "thumb": "/Manosaba-Library-3D-Beta/Manosaba-Library/_astro/Background_011_001.CgWN8pIa.webp"
+        },
+        {
+          "id": "Background_009_001",
+          "image": "/Manosaba-Library-3D-Beta/Manosaba-Library/_astro/Background_009_001.Bt27mlXQ.webp",
+          "thumb": "/Manosaba-Library-3D-Beta/Manosaba-Library/_astro/Background_009_001.DVV76Q6R.webp"
+        }
+      ]
+    },
+    "act02-trial04": {
+      "title": "二周目 · 第四案 · 审判",
+      "shortTitle": "第四案 · 审判",
+      "volume": 4,
+      "phase": "trial",
+      "shelfGroup": "act02-trial",
+      "sourceSection": "A2C4Trial",
+      "requiresExplicitUnlock": true,
+      "premise": "第四次审判开始，少女们必须面对新的裁决。",
+      "act": "act02",
+      "chapter": "04",
+      "node": "0204Trial00",
+      "line": "0204Trial00_Hiro001",
+      "progressRequired": 9,
+      "readerURL": "https://qwqsakuya.github.io/Manosaba-Library/#story/act02/0204Trial00/read/0204Trial00_Hiro001/timeline",
+      "nativeReaderURL": "/Manosaba-Library-3D-Beta/Manosaba-Library/reader.html?progress=9#story/act02/0204Trial00/read/0204Trial00_Hiro001/timeline",
+      "nativeReplayURL": "/Manosaba-Library-3D-Beta/Manosaba-Library/replay.html?progress=9#story/act02/0204Trial00/read/0204Trial00_Hiro001/timeline",
+      "timelineURL": "https://qwqsakuya.github.io/Manosaba-Library/#story/act02/0204Trial00/timeline",
+      "sourceJSON": "https://qwqsakuya.github.io/Manosaba-Library/story/act02/04.json",
+      "sourceMediaJSON": "https://qwqsakuya.github.io/Manosaba-Library/story/act02/04.media.json",
+      "sourceJapaneseJSON": "https://qwqsakuya.github.io/Manosaba-Library/story/act02/04.ja.json",
+      "sourceArt": [
+        {
+          "id": "Background_031_005",
+          "image": "/Manosaba-Library-3D-Beta/Manosaba-Library/_astro/Background_031_005.ClcOpvDv.webp",
+          "thumb": "/Manosaba-Library-3D-Beta/Manosaba-Library/_astro/Background_031_005.Courr6qC.webp"
+        }
+      ],
+      "aftermath": {
+        "title": "第四案 · 审判后",
+        "sourceSection": "A2C4TrialAfter",
+        "requiresExplicitUnlock": true,
+        "premise": "审判结束后的剧情与后续发展。",
+        "act": "act02",
+        "chapter": "04",
+        "node": "0204Adv14",
+        "line": "0204Adv14_Hanna001",
+        "progressRequired": 9,
+        "readerURL": "https://qwqsakuya.github.io/Manosaba-Library/#story/act02/0204Adv14/read/0204Adv14_Hanna001/timeline",
+        "nativeReaderURL": "/Manosaba-Library-3D-Beta/Manosaba-Library/reader.html?progress=9#story/act02/0204Adv14/read/0204Adv14_Hanna001/timeline",
+        "nativeReplayURL": "/Manosaba-Library-3D-Beta/Manosaba-Library/replay.html?progress=9#story/act02/0204Adv14/read/0204Adv14_Hanna001/timeline",
+        "timelineURL": "https://qwqsakuya.github.io/Manosaba-Library/#story/act02/0204Adv14/timeline",
+        "sourceJSON": "https://qwqsakuya.github.io/Manosaba-Library/story/act02/04.json",
+        "sourceMediaJSON": "https://qwqsakuya.github.io/Manosaba-Library/story/act02/04.media.json",
+        "sourceJapaneseJSON": "https://qwqsakuya.github.io/Manosaba-Library/story/act02/04.ja.json",
+        "sourceArt": [
+          {
+            "id": "Background_013_001",
+            "image": "/Manosaba-Library-3D-Beta/Manosaba-Library/_astro/Background_013_001.CnoPy7c3.webp",
+            "thumb": "/Manosaba-Library-3D-Beta/Manosaba-Library/_astro/Background_013_001.CmWmlMt_.webp"
+          },
+          {
+            "id": "Background_014_001",
+            "image": "/Manosaba-Library-3D-Beta/Manosaba-Library/_astro/Background_014_001.C5Cg9i4W.webp",
+            "thumb": "/Manosaba-Library-3D-Beta/Manosaba-Library/_astro/Background_014_001.DcP-TfsQ.webp"
+          },
+          {
+            "id": "Background_031_003",
+            "image": "/Manosaba-Library-3D-Beta/Manosaba-Library/_astro/Background_031_003.UWPN5Iqn.webp",
+            "thumb": "/Manosaba-Library-3D-Beta/Manosaba-Library/_astro/Background_031_003.B2xOJf2K.webp"
+          },
+          {
+            "id": "Still_590_004",
+            "image": "/Manosaba-Library-3D-Beta/Manosaba-Library/_astro/Still_590_004.CvNqqv-C.webp",
+            "thumb": "/Manosaba-Library-3D-Beta/Manosaba-Library/_astro/Still_590_004.DocQ33RV.webp"
+          },
+          {
+            "id": "Still_470_001",
+            "image": "/Manosaba-Library-3D-Beta/Manosaba-Library/_astro/Still_470_001.Cy0kO1qV.webp",
+            "thumb": "/Manosaba-Library-3D-Beta/Manosaba-Library/_astro/Still_470_001.B8WVzNZG.webp"
+          },
+          {
+            "id": "Still_470_002",
+            "image": "/Manosaba-Library-3D-Beta/Manosaba-Library/_astro/Still_470_002.D0roO2xW.webp",
+            "thumb": "/Manosaba-Library-3D-Beta/Manosaba-Library/_astro/Still_470_002.CZ3wWxFr.webp"
+          },
+          {
+            "id": "Still_470_003",
+            "image": "/Manosaba-Library-3D-Beta/Manosaba-Library/_astro/Still_470_003.moW4-6Rf.webp",
+            "thumb": "/Manosaba-Library-3D-Beta/Manosaba-Library/_astro/Still_470_003.BfU47aZn.webp"
+          },
+          {
+            "id": "Still_470_004",
+            "image": "/Manosaba-Library-3D-Beta/Manosaba-Library/_astro/Still_470_004.B9vZmmzv.webp",
+            "thumb": "/Manosaba-Library-3D-Beta/Manosaba-Library/_astro/Still_470_004.CpaW9yCn.webp"
+          },
+          {
+            "id": "Still_470_005",
+            "image": "/Manosaba-Library-3D-Beta/Manosaba-Library/_astro/Still_470_005.NWBozNOd.webp",
+            "thumb": "/Manosaba-Library-3D-Beta/Manosaba-Library/_astro/Still_470_005.APJXT4Lp.webp"
+          },
+          {
+            "id": "Still_470_006",
+            "image": "/Manosaba-Library-3D-Beta/Manosaba-Library/_astro/Still_470_006.DMVj9_xW.webp",
+            "thumb": "/Manosaba-Library-3D-Beta/Manosaba-Library/_astro/Still_470_006.D5wkR1gE.webp"
+          },
+          {
+            "id": "Still_170_001",
+            "image": "/Manosaba-Library-3D-Beta/Manosaba-Library/_astro/Still_170_001.BHoCGMbZ.webp",
+            "thumb": "/Manosaba-Library-3D-Beta/Manosaba-Library/_astro/Still_170_001.DBRpRsfb.webp"
+          },
+          {
+            "id": "Still_470_007",
+            "image": "/Manosaba-Library-3D-Beta/Manosaba-Library/_astro/Still_470_007.BFoFiOu8.webp",
+            "thumb": "/Manosaba-Library-3D-Beta/Manosaba-Library/_astro/Still_470_007.LX-WnTr0.webp"
+          },
+          {
+            "id": "Still_470_008",
+            "image": "/Manosaba-Library-3D-Beta/Manosaba-Library/_astro/Still_470_008.B41d4joq.webp",
+            "thumb": "/Manosaba-Library-3D-Beta/Manosaba-Library/_astro/Still_470_008.DTtM96Fz.webp"
+          },
+          {
+            "id": "Still_470_009",
+            "image": "/Manosaba-Library-3D-Beta/Manosaba-Library/_astro/Still_470_009.Bb8AEle-.webp",
+            "thumb": "/Manosaba-Library-3D-Beta/Manosaba-Library/_astro/Still_470_009.D793SM4g.webp"
+          },
+          {
+            "id": "Still_470_010",
+            "image": "/Manosaba-Library-3D-Beta/Manosaba-Library/_astro/Still_470_010.D8t3kpae.webp",
+            "thumb": "/Manosaba-Library-3D-Beta/Manosaba-Library/_astro/Still_470_010.BqftGPCB.webp"
+          }
+        ]
+      },
+      "preview": {
+        "kind": "actual-native-replay",
+        "spoilerGate": 9
+      },
+      "editorialArt": {
+        "id": "Background_031_005",
+        "image": "/Manosaba-Library-3D-Beta/Manosaba-Library/_astro/Background_031_005.ClcOpvDv.webp",
+        "thumb": "/Manosaba-Library-3D-Beta/Manosaba-Library/_astro/Background_031_005.Courr6qC.webp",
+        "provenance": "Original native atlas.illustrate: first matching Still/Background, otherwise exact featured[2] Tribunal fallback."
+      }
+    },
+    "act02-ch05": {
+      "title": "二周目 · 第五案 · 日常",
+      "act": "act02",
+      "chapter": "05",
+      "node": "0205Adv01",
+      "line": "0205Adv01_Unknown001",
+      "progressRequired": 10,
+      "readerURL": "https://qwqsakuya.github.io/Manosaba-Library/#story/act02/0205Adv01/read/0205Adv01_Unknown001/timeline",
+      "timelineURL": "https://qwqsakuya.github.io/Manosaba-Library/#story/act02/0205Adv01/timeline",
+      "preview": {
+        "kind": "scene",
+        "segments": [
+          {
+            "durationMs": 3410,
+            "background": "content/preview-assets/Background_034_001.webp",
+            "speaker": "Unknown",
+            "text": "你不但曾经目睹了少女们引发的悲剧，\n还拥有干涉这个世界的力量。",
+            "cursor": 1,
+            "label": "0205Adv01_Unknown002"
+          },
+          {
+            "durationMs": 2000,
+            "background": "content/preview-assets/Background_034_001.webp",
+            "speaker": "Unknown",
+            "text": "拜托了……\n请你，救救她吧。",
+            "cursor": 2,
+            "label": "0205Adv01_Unknown003"
+          },
+          {
+            "durationMs": 3850,
+            "background": "content/preview-assets/Background_034_001.webp",
+            "speaker": "Unknown",
+            "text": "我的声音已经，连她也无法听到……\n更不用说那些被聚集到宅邸的少女们了。",
+            "cursor": 3,
+            "label": "0205Adv01_Unknown004"
+          },
+          {
+            "durationMs": 3300,
+            "background": "content/preview-assets/Background_034_001.webp",
+            "speaker": "Unknown",
+            "text": "希望你能帮我转告她，\n我们这些人……\n事到如今已经不重要了。",
+            "cursor": 4,
+            "label": "0205Adv01_Unknown005"
+          }
+        ],
+        "node": "0205Adv01",
+        "sceneImage": "content/preview-assets/Background_034_001.webp",
+        "sourceJSON": "https://qwqsakuya.github.io/Manosaba-Library/story/act02/05.json",
+        "sourceMediaJSON": "https://qwqsakuya.github.io/Manosaba-Library/story/act02/05.media.json",
+        "assets": [
+          {
+            "url": "content/preview-assets/Background_034_001.webp",
+            "sourceURL": "https://raw.githubusercontent.com/QwQSakuya/Manosaba-Library/main/assets/cg/background/Background_034_001.webp",
+            "sha256": "78d216188d4a7e41eb336b563e85d9420e42e95576ad8a6de86601c0d096eb4f",
+            "bytes": 603216
+          }
+        ],
+        "spoilerGate": 10
+      },
+      "source": "https://qwqsakuya.github.io/Manosaba-Library/story/act02/05.json",
+      "previewStatus": "verified local authorized script excerpt; spoiler-gated",
+      "shortTitle": "第五案 · 日常",
+      "volume": 5,
+      "phase": "daily",
+      "shelfGroup": "act02-daily",
+      "sourceSection": "A2C5",
+      "requiresExplicitUnlock": true,
+      "premise": "一段无法直接传达的请求，引出对少女们命运的追问。",
+      "nativeReaderURL": "/Manosaba-Library-3D-Beta/Manosaba-Library/reader.html?progress=10#story/act02/0205Adv01/read/0205Adv01_Unknown001/timeline",
+      "nativeReplayURL": "/Manosaba-Library-3D-Beta/Manosaba-Library/replay.html?progress=10#story/act02/0205Adv01/read/0205Adv01_Unknown001/timeline",
+      "sourceJSON": "https://qwqsakuya.github.io/Manosaba-Library/story/act02/05.json",
+      "sourceMediaJSON": "https://qwqsakuya.github.io/Manosaba-Library/story/act02/05.media.json",
+      "sourceJapaneseJSON": "https://qwqsakuya.github.io/Manosaba-Library/story/act02/05.ja.json",
+      "sourceArt": [
+        {
+          "id": "Background_034_001",
+          "image": "/Manosaba-Library-3D-Beta/Manosaba-Library/_astro/Background_034_001.53OHDeLB.webp",
+          "thumb": "/Manosaba-Library-3D-Beta/Manosaba-Library/_astro/Background_034_001.CHGfjYpJ.webp"
+        }
+      ]
+    },
+    "act02-trial05": {
+      "title": "二周目 · 第五案 · 审判",
+      "shortTitle": "第五案 · 审判",
+      "volume": 5,
+      "phase": "trial",
+      "shelfGroup": "act02-trial",
+      "sourceSection": "A2C5Trial",
+      "requiresExplicitUnlock": true,
+      "premise": "魔女审判即将开庭。",
+      "act": "act02",
+      "chapter": "05",
+      "node": "0205Trial00",
+      "line": "0205Trial00_Hiro001",
+      "progressRequired": 10,
+      "readerURL": "https://qwqsakuya.github.io/Manosaba-Library/#story/act02/0205Trial00/read/0205Trial00_Hiro001/timeline",
+      "nativeReaderURL": "/Manosaba-Library-3D-Beta/Manosaba-Library/reader.html?progress=10#story/act02/0205Trial00/read/0205Trial00_Hiro001/timeline",
+      "nativeReplayURL": "/Manosaba-Library-3D-Beta/Manosaba-Library/replay.html?progress=10#story/act02/0205Trial00/read/0205Trial00_Hiro001/timeline",
+      "timelineURL": "https://qwqsakuya.github.io/Manosaba-Library/#story/act02/0205Trial00/timeline",
+      "sourceJSON": "https://qwqsakuya.github.io/Manosaba-Library/story/act02/05.json",
+      "sourceMediaJSON": "https://qwqsakuya.github.io/Manosaba-Library/story/act02/05.media.json",
+      "sourceJapaneseJSON": "https://qwqsakuya.github.io/Manosaba-Library/story/act02/05.ja.json",
+      "sourceArt": [
+        {
+          "id": "Background_024_001",
+          "image": "/Manosaba-Library-3D-Beta/Manosaba-Library/_astro/Background_024_001.BT3LMT5J.webp",
+          "thumb": "/Manosaba-Library-3D-Beta/Manosaba-Library/_astro/Background_024_001.-JxE02n1.webp"
+        }
+      ],
+      "aftermath": {
+        "title": "第五案 · 审判后",
+        "sourceSection": "A2C5TrialAfter",
+        "requiresExplicitUnlock": true,
+        "premise": "审判结束后的剧情与后续发展。",
+        "act": "act02",
+        "chapter": "05",
+        "node": "0205Adv05",
+        "line": "0205Adv05_Narrative001",
+        "progressRequired": 10,
+        "readerURL": "https://qwqsakuya.github.io/Manosaba-Library/#story/act02/0205Adv05/read/0205Adv05_Narrative001/timeline",
+        "nativeReaderURL": "/Manosaba-Library-3D-Beta/Manosaba-Library/reader.html?progress=10#story/act02/0205Adv05/read/0205Adv05_Narrative001/timeline",
+        "nativeReplayURL": "/Manosaba-Library-3D-Beta/Manosaba-Library/replay.html?progress=10#story/act02/0205Adv05/read/0205Adv05_Narrative001/timeline",
+        "timelineURL": "https://qwqsakuya.github.io/Manosaba-Library/#story/act02/0205Adv05/timeline",
+        "sourceJSON": "https://qwqsakuya.github.io/Manosaba-Library/story/act02/05.json",
+        "sourceMediaJSON": "https://qwqsakuya.github.io/Manosaba-Library/story/act02/05.media.json",
+        "sourceJapaneseJSON": "https://qwqsakuya.github.io/Manosaba-Library/story/act02/05.ja.json",
+        "sourceArt": [
+          {
+            "id": "Still_700_001",
+            "image": "/Manosaba-Library-3D-Beta/Manosaba-Library/_astro/Still_700_001.BAUIY5O7.webp",
+            "thumb": "/Manosaba-Library-3D-Beta/Manosaba-Library/_astro/Still_700_001.BJxSuVEL.webp"
+          },
+          {
+            "id": "Still_700_002",
+            "image": "/Manosaba-Library-3D-Beta/Manosaba-Library/_astro/Still_700_002.wTWOIaUS.webp",
+            "thumb": "/Manosaba-Library-3D-Beta/Manosaba-Library/_astro/Still_700_002.BgN0KD5T.webp"
+          },
+          {
+            "id": "Still_700_003",
+            "image": "/Manosaba-Library-3D-Beta/Manosaba-Library/_astro/Still_700_003.Doxx-oRL.webp",
+            "thumb": "/Manosaba-Library-3D-Beta/Manosaba-Library/_astro/Still_700_003.DYYHyFS1.webp"
+          },
+          {
+            "id": "Still_700_004",
+            "image": "/Manosaba-Library-3D-Beta/Manosaba-Library/_astro/Still_700_004.DxynAkVr.webp",
+            "thumb": "/Manosaba-Library-3D-Beta/Manosaba-Library/_astro/Still_700_004.BRcdpQd3.webp"
+          },
+          {
+            "id": "Still_700_006",
+            "image": "/Manosaba-Library-3D-Beta/Manosaba-Library/_astro/Still_700_006.c5dYO5Id.webp",
+            "thumb": "/Manosaba-Library-3D-Beta/Manosaba-Library/_astro/Still_700_006.QgezG6U8.webp"
+          }
+        ]
+      },
+      "preview": {
+        "kind": "actual-native-replay",
+        "spoilerGate": 10
+      },
+      "editorialArt": {
+        "id": "Background_024_001",
+        "image": "/Manosaba-Library-3D-Beta/Manosaba-Library/_astro/Background_024_001.BT3LMT5J.webp",
+        "thumb": "/Manosaba-Library-3D-Beta/Manosaba-Library/_astro/Background_024_001.-JxE02n1.webp",
+        "provenance": "Original native atlas.illustrate: first matching Still/Background, otherwise exact featured[2] Tribunal fallback."
+      }
+    },
+    "act02-trial06": {
+      "title": "二周目 · 第六案 · 审判",
+      "shortTitle": "第六案 · 审判",
+      "volume": 6,
+      "phase": "trial",
+      "shelfGroup": "act02-trial",
+      "sourceSection": "A2C6Trial",
+      "requiresExplicitUnlock": true,
+      "premise": "沉默过后，进入第六次审判。",
+      "act": "act02",
+      "chapter": "06",
+      "node": "0206Trial00",
+      "line": "0206Trial00_Yuki001",
+      "progressRequired": 11,
+      "readerURL": "https://qwqsakuya.github.io/Manosaba-Library/#story/act02/0206Trial00/read/0206Trial00_Yuki001/timeline",
+      "nativeReaderURL": "/Manosaba-Library-3D-Beta/Manosaba-Library/reader.html?progress=11#story/act02/0206Trial00/read/0206Trial00_Yuki001/timeline",
+      "nativeReplayURL": "/Manosaba-Library-3D-Beta/Manosaba-Library/replay.html?progress=11#story/act02/0206Trial00/read/0206Trial00_Yuki001/timeline",
+      "timelineURL": "https://qwqsakuya.github.io/Manosaba-Library/#story/act02/0206Trial00/timeline",
+      "sourceJSON": "https://qwqsakuya.github.io/Manosaba-Library/story/act02/06.json",
+      "sourceMediaJSON": "https://qwqsakuya.github.io/Manosaba-Library/story/act02/06.media.json",
+      "sourceJapaneseJSON": "https://qwqsakuya.github.io/Manosaba-Library/story/act02/06.ja.json",
+      "sourceArt": [],
+      "directBadEndRoutes": [
+        {
+          "act": "act02",
+          "chapter": "06",
+          "node": "CommonBad12",
+          "line": "CommonBad12_Yuki001",
+          "progressRequired": 11,
+          "readerURL": "https://qwqsakuya.github.io/Manosaba-Library/#story/act02/CommonBad12/read/CommonBad12_Yuki001/timeline",
+          "nativeReaderURL": "/Manosaba-Library-3D-Beta/Manosaba-Library/reader.html?progress=11#story/act02/CommonBad12/read/CommonBad12_Yuki001/timeline",
+          "nativeReplayURL": "/Manosaba-Library-3D-Beta/Manosaba-Library/replay.html?progress=11#story/act02/CommonBad12/read/CommonBad12_Yuki001/timeline",
+          "timelineURL": "https://qwqsakuya.github.io/Manosaba-Library/#story/act02/CommonBad12/timeline",
+          "sourceJSON": "https://qwqsakuya.github.io/Manosaba-Library/story/act02/06.json",
+          "sourceMediaJSON": "https://qwqsakuya.github.io/Manosaba-Library/story/act02/06.media.json",
+          "sourceJapaneseJSON": "https://qwqsakuya.github.io/Manosaba-Library/story/act02/06.ja.json",
+          "sourceArt": [
+            {
+              "id": "Background_014_001",
+              "image": "/Manosaba-Library-3D-Beta/Manosaba-Library/_astro/Background_014_001.C5Cg9i4W.webp",
+              "thumb": "/Manosaba-Library-3D-Beta/Manosaba-Library/_astro/Background_014_001.DcP-TfsQ.webp"
+            }
+          ],
+          "requiresExplicitUnlock": true,
+          "type": "directTrialBadEnd",
+          "sourceParent": "A2C6Trial"
+        },
+        {
+          "act": "act02",
+          "chapter": "06",
+          "node": "CommonBad13",
+          "line": "CommonBad13_Yuki001",
+          "progressRequired": 11,
+          "readerURL": "https://qwqsakuya.github.io/Manosaba-Library/#story/act02/CommonBad13/read/CommonBad13_Yuki001/timeline",
+          "nativeReaderURL": "/Manosaba-Library-3D-Beta/Manosaba-Library/reader.html?progress=11#story/act02/CommonBad13/read/CommonBad13_Yuki001/timeline",
+          "nativeReplayURL": "/Manosaba-Library-3D-Beta/Manosaba-Library/replay.html?progress=11#story/act02/CommonBad13/read/CommonBad13_Yuki001/timeline",
+          "timelineURL": "https://qwqsakuya.github.io/Manosaba-Library/#story/act02/CommonBad13/timeline",
+          "sourceJSON": "https://qwqsakuya.github.io/Manosaba-Library/story/act02/06.json",
+          "sourceMediaJSON": "https://qwqsakuya.github.io/Manosaba-Library/story/act02/06.media.json",
+          "sourceJapaneseJSON": "https://qwqsakuya.github.io/Manosaba-Library/story/act02/06.ja.json",
+          "sourceArt": [
+            {
+              "id": "Background_014_001",
+              "image": "/Manosaba-Library-3D-Beta/Manosaba-Library/_astro/Background_014_001.C5Cg9i4W.webp",
+              "thumb": "/Manosaba-Library-3D-Beta/Manosaba-Library/_astro/Background_014_001.DcP-TfsQ.webp"
+            }
+          ],
+          "requiresExplicitUnlock": true,
+          "type": "directTrialBadEnd",
+          "sourceParent": "A2C6Trial"
+        }
+      ],
+      "aftermath": {
+        "title": "第六案 · 审判后",
+        "sourceSection": "A2C6TrialAfter",
+        "requiresExplicitUnlock": true,
+        "premise": "审判结束后的剧情与后续发展。",
+        "act": "act02",
+        "chapter": "06",
+        "node": "0205Adv06",
+        "line": "0205Adv06_Ema001",
+        "progressRequired": 11,
+        "readerURL": "https://qwqsakuya.github.io/Manosaba-Library/#story/act02/0205Adv06/read/0205Adv06_Ema001/timeline",
+        "nativeReaderURL": "/Manosaba-Library-3D-Beta/Manosaba-Library/reader.html?progress=11#story/act02/0205Adv06/read/0205Adv06_Ema001/timeline",
+        "nativeReplayURL": "/Manosaba-Library-3D-Beta/Manosaba-Library/replay.html?progress=11#story/act02/0205Adv06/read/0205Adv06_Ema001/timeline",
+        "timelineURL": "https://qwqsakuya.github.io/Manosaba-Library/#story/act02/0205Adv06/timeline",
+        "sourceJSON": "https://qwqsakuya.github.io/Manosaba-Library/story/act02/06.json",
+        "sourceMediaJSON": "https://qwqsakuya.github.io/Manosaba-Library/story/act02/06.media.json",
+        "sourceJapaneseJSON": "https://qwqsakuya.github.io/Manosaba-Library/story/act02/06.ja.json",
+        "sourceArt": [
+          {
+            "id": "Background_013_001",
+            "image": "/Manosaba-Library-3D-Beta/Manosaba-Library/_astro/Background_013_001.CnoPy7c3.webp",
+            "thumb": "/Manosaba-Library-3D-Beta/Manosaba-Library/_astro/Background_013_001.CmWmlMt_.webp"
+          },
+          {
+            "id": "Background_014_001",
+            "image": "/Manosaba-Library-3D-Beta/Manosaba-Library/_astro/Background_014_001.C5Cg9i4W.webp",
+            "thumb": "/Manosaba-Library-3D-Beta/Manosaba-Library/_astro/Background_014_001.DcP-TfsQ.webp"
+          },
+          {
+            "id": "Still_400_001",
+            "image": "/Manosaba-Library-3D-Beta/Manosaba-Library/_astro/Still_400_001.D5x6MA_9.webp",
+            "thumb": "/Manosaba-Library-3D-Beta/Manosaba-Library/_astro/Still_400_001.NZizK8ls.webp"
+          },
+          {
+            "id": "Still_400_002",
+            "image": "/Manosaba-Library-3D-Beta/Manosaba-Library/_astro/Still_400_002.DOLBNM-H.webp",
+            "thumb": "/Manosaba-Library-3D-Beta/Manosaba-Library/_astro/Still_400_002.DigU9Cjz.webp"
+          },
+          {
+            "id": "Still_480_001",
+            "image": "/Manosaba-Library-3D-Beta/Manosaba-Library/_astro/Still_480_001.CsfCPvFh.webp",
+            "thumb": "/Manosaba-Library-3D-Beta/Manosaba-Library/_astro/Still_480_001.Yr6HguFD.webp"
+          },
+          {
+            "id": "Still_480_002",
+            "image": "/Manosaba-Library-3D-Beta/Manosaba-Library/_astro/Still_480_002.CGhTq6eG.webp",
+            "thumb": "/Manosaba-Library-3D-Beta/Manosaba-Library/_astro/Still_480_002.Bgst5B0K.webp"
+          },
+          {
+            "id": "Still_480_003",
+            "image": "/Manosaba-Library-3D-Beta/Manosaba-Library/_astro/Still_480_003.BBZrofdK.webp",
+            "thumb": "/Manosaba-Library-3D-Beta/Manosaba-Library/_astro/Still_480_003.wJH-nuWg.webp"
+          },
+          {
+            "id": "Still_480_004",
+            "image": "/Manosaba-Library-3D-Beta/Manosaba-Library/_astro/Still_480_004.B1IEayiN.webp",
+            "thumb": "/Manosaba-Library-3D-Beta/Manosaba-Library/_astro/Still_480_004.C31xteX1.webp"
+          },
+          {
+            "id": "Still_480_005",
+            "image": "/Manosaba-Library-3D-Beta/Manosaba-Library/_astro/Still_480_005.CiiJvZMR.webp",
+            "thumb": "/Manosaba-Library-3D-Beta/Manosaba-Library/_astro/Still_480_005.Cis0T2zr.webp"
+          }
+        ]
+      },
+      "preview": {
+        "kind": "actual-native-replay",
+        "spoilerGate": 11
+      },
+      "editorialArt": {
+        "id": "Background_013_001",
+        "image": "/Manosaba-Library-3D-Beta/Manosaba-Library/_astro/Background_013_001.CnoPy7c3.webp",
+        "thumb": "/Manosaba-Library-3D-Beta/Manosaba-Library/_astro/Background_013_001.CmWmlMt_.webp",
+        "provenance": "Original native atlas.illustrate: first matching Still/Background, otherwise exact featured[2] Tribunal fallback."
+      }
+    },
+    "act01-chex": {
+      "title": "一周目 · 共通坏结局",
+      "act": "act01",
+      "chapter": "common",
+      "node": "CommonBad01",
+      "line": "CommonBad01_Narrative001",
+      "progressRequired": 12,
+      "readerURL": "https://qwqsakuya.github.io/Manosaba-Library/#story/act01/CommonBad01/read/CommonBad01_Narrative001/timeline",
+      "timelineURL": "https://qwqsakuya.github.io/Manosaba-Library/#story/act01/CommonBad01/timeline",
+      "preview": {
+        "kind": "actual-native-replay",
+        "spoilerGate": 12
+      },
+      "source": "https://qwqsakuya.github.io/Manosaba-Library/story/act01/common.json",
+      "previewStatus": "locked extras: verified reader route; no autoplay excerpt packaged",
+      "shortTitle": "共通坏结局",
+      "type": "commonBad",
+      "shelfGroup": "act01-daily",
+      "requiresExplicitUnlock": true,
+      "premise": "与主线不同的选择及共通坏结局记录，建议通关后阅读。",
+      "sourceSection": "Common",
+      "nativeReaderURL": "/Manosaba-Library-3D-Beta/Manosaba-Library/reader.html?progress=12#story/act01/CommonBad01/read/CommonBad01_Narrative001/timeline",
+      "nativeReplayURL": "/Manosaba-Library-3D-Beta/Manosaba-Library/replay.html?progress=12#story/act01/CommonBad01/read/CommonBad01_Narrative001/timeline",
+      "sourceJSON": "https://qwqsakuya.github.io/Manosaba-Library/story/act01/common.json",
+      "sourceMediaJSON": "https://qwqsakuya.github.io/Manosaba-Library/story/act01/common.media.json",
+      "sourceJapaneseJSON": "https://qwqsakuya.github.io/Manosaba-Library/story/act01/common.ja.json",
+      "sourceArt": [
+        {
+          "id": "Background_013_001",
+          "image": "/Manosaba-Library-3D-Beta/Manosaba-Library/_astro/Background_013_001.CnoPy7c3.webp",
+          "thumb": "/Manosaba-Library-3D-Beta/Manosaba-Library/_astro/Background_013_001.CmWmlMt_.webp"
+        },
+        {
+          "id": "Still_520_001",
+          "image": "/Manosaba-Library-3D-Beta/Manosaba-Library/_astro/Still_520_001.rKGcJMIs.webp",
+          "thumb": "/Manosaba-Library-3D-Beta/Manosaba-Library/_astro/Still_520_001.Dmlsm8Ws.webp"
+        }
+      ],
+      "alternateRoutes": [
+        {
+          "act": "act01",
+          "chapter": "common",
+          "node": "CommonBad01",
+          "line": "CommonBad01_Narrative001",
+          "progressRequired": 12,
+          "readerURL": "https://qwqsakuya.github.io/Manosaba-Library/#story/act01/CommonBad01/read/CommonBad01_Narrative001/timeline",
+          "nativeReaderURL": "/Manosaba-Library-3D-Beta/Manosaba-Library/reader.html?progress=12#story/act01/CommonBad01/read/CommonBad01_Narrative001/timeline",
+          "nativeReplayURL": "/Manosaba-Library-3D-Beta/Manosaba-Library/replay.html?progress=12#story/act01/CommonBad01/read/CommonBad01_Narrative001/timeline",
+          "timelineURL": "https://qwqsakuya.github.io/Manosaba-Library/#story/act01/CommonBad01/timeline",
+          "sourceJSON": "https://qwqsakuya.github.io/Manosaba-Library/story/act01/common.json",
+          "sourceMediaJSON": "https://qwqsakuya.github.io/Manosaba-Library/story/act01/common.media.json",
+          "sourceJapaneseJSON": "https://qwqsakuya.github.io/Manosaba-Library/story/act01/common.ja.json",
+          "sourceArt": [
+            {
+              "id": "Background_013_001",
+              "image": "/Manosaba-Library-3D-Beta/Manosaba-Library/_astro/Background_013_001.CnoPy7c3.webp",
+              "thumb": "/Manosaba-Library-3D-Beta/Manosaba-Library/_astro/Background_013_001.CmWmlMt_.webp"
+            },
+            {
+              "id": "Still_520_001",
+              "image": "/Manosaba-Library-3D-Beta/Manosaba-Library/_astro/Still_520_001.rKGcJMIs.webp",
+              "thumb": "/Manosaba-Library-3D-Beta/Manosaba-Library/_astro/Still_520_001.Dmlsm8Ws.webp"
+            }
+          ]
+        },
+        {
+          "act": "act01",
+          "chapter": "common",
+          "node": "CommonBad02",
+          "line": "CommonBad02_Narrative001",
+          "progressRequired": 12,
+          "readerURL": "https://qwqsakuya.github.io/Manosaba-Library/#story/act01/CommonBad02/read/CommonBad02_Narrative001/timeline",
+          "nativeReaderURL": "/Manosaba-Library-3D-Beta/Manosaba-Library/reader.html?progress=12#story/act01/CommonBad02/read/CommonBad02_Narrative001/timeline",
+          "nativeReplayURL": "/Manosaba-Library-3D-Beta/Manosaba-Library/replay.html?progress=12#story/act01/CommonBad02/read/CommonBad02_Narrative001/timeline",
+          "timelineURL": "https://qwqsakuya.github.io/Manosaba-Library/#story/act01/CommonBad02/timeline",
+          "sourceJSON": "https://qwqsakuya.github.io/Manosaba-Library/story/act01/common.json",
+          "sourceMediaJSON": "https://qwqsakuya.github.io/Manosaba-Library/story/act01/common.media.json",
+          "sourceJapaneseJSON": "https://qwqsakuya.github.io/Manosaba-Library/story/act01/common.ja.json",
+          "sourceArt": [
+            {
+              "id": "Background_002_001",
+              "image": "/Manosaba-Library-3D-Beta/Manosaba-Library/_astro/Background_002_001.BxudgLej.webp",
+              "thumb": "/Manosaba-Library-3D-Beta/Manosaba-Library/_astro/Background_002_001.BlEg0Osc.webp"
+            },
+            {
+              "id": "Background_013_001",
+              "image": "/Manosaba-Library-3D-Beta/Manosaba-Library/_astro/Background_013_001.CnoPy7c3.webp",
+              "thumb": "/Manosaba-Library-3D-Beta/Manosaba-Library/_astro/Background_013_001.CmWmlMt_.webp"
+            }
+          ]
+        },
+        {
+          "act": "act01",
+          "chapter": "common",
+          "node": "CommonBad03",
+          "line": "CommonBad03_Narrative001",
+          "progressRequired": 12,
+          "readerURL": "https://qwqsakuya.github.io/Manosaba-Library/#story/act01/CommonBad03/read/CommonBad03_Narrative001/timeline",
+          "nativeReaderURL": "/Manosaba-Library-3D-Beta/Manosaba-Library/reader.html?progress=12#story/act01/CommonBad03/read/CommonBad03_Narrative001/timeline",
+          "nativeReplayURL": "/Manosaba-Library-3D-Beta/Manosaba-Library/replay.html?progress=12#story/act01/CommonBad03/read/CommonBad03_Narrative001/timeline",
+          "timelineURL": "https://qwqsakuya.github.io/Manosaba-Library/#story/act01/CommonBad03/timeline",
+          "sourceJSON": "https://qwqsakuya.github.io/Manosaba-Library/story/act01/common.json",
+          "sourceMediaJSON": "https://qwqsakuya.github.io/Manosaba-Library/story/act01/common.media.json",
+          "sourceJapaneseJSON": "https://qwqsakuya.github.io/Manosaba-Library/story/act01/common.ja.json",
+          "sourceArt": [
+            {
+              "id": "Background_001_001",
+              "image": "/Manosaba-Library-3D-Beta/Manosaba-Library/_astro/Background_001_001.CAH2mFnn.webp",
+              "thumb": "/Manosaba-Library-3D-Beta/Manosaba-Library/_astro/Background_001_001.BlB7n8sJ.webp"
+            },
+            {
+              "id": "Background_002_001",
+              "image": "/Manosaba-Library-3D-Beta/Manosaba-Library/_astro/Background_002_001.BxudgLej.webp",
+              "thumb": "/Manosaba-Library-3D-Beta/Manosaba-Library/_astro/Background_002_001.BlEg0Osc.webp"
+            },
+            {
+              "id": "Background_013_001",
+              "image": "/Manosaba-Library-3D-Beta/Manosaba-Library/_astro/Background_013_001.CnoPy7c3.webp",
+              "thumb": "/Manosaba-Library-3D-Beta/Manosaba-Library/_astro/Background_013_001.CmWmlMt_.webp"
+            }
+          ]
+        },
+        {
+          "act": "act01",
+          "chapter": "common",
+          "node": "CommonBad04",
+          "line": "CommonBad04_Narrative001",
+          "progressRequired": 12,
+          "readerURL": "https://qwqsakuya.github.io/Manosaba-Library/#story/act01/CommonBad04/read/CommonBad04_Narrative001/timeline",
+          "nativeReaderURL": "/Manosaba-Library-3D-Beta/Manosaba-Library/reader.html?progress=12#story/act01/CommonBad04/read/CommonBad04_Narrative001/timeline",
+          "nativeReplayURL": "/Manosaba-Library-3D-Beta/Manosaba-Library/replay.html?progress=12#story/act01/CommonBad04/read/CommonBad04_Narrative001/timeline",
+          "timelineURL": "https://qwqsakuya.github.io/Manosaba-Library/#story/act01/CommonBad04/timeline",
+          "sourceJSON": "https://qwqsakuya.github.io/Manosaba-Library/story/act01/common.json",
+          "sourceMediaJSON": "https://qwqsakuya.github.io/Manosaba-Library/story/act01/common.media.json",
+          "sourceJapaneseJSON": "https://qwqsakuya.github.io/Manosaba-Library/story/act01/common.ja.json",
+          "sourceArt": [
+            {
+              "id": "Background_001_001",
+              "image": "/Manosaba-Library-3D-Beta/Manosaba-Library/_astro/Background_001_001.CAH2mFnn.webp",
+              "thumb": "/Manosaba-Library-3D-Beta/Manosaba-Library/_astro/Background_001_001.BlB7n8sJ.webp"
+            },
+            {
+              "id": "Background_013_001",
+              "image": "/Manosaba-Library-3D-Beta/Manosaba-Library/_astro/Background_013_001.CnoPy7c3.webp",
+              "thumb": "/Manosaba-Library-3D-Beta/Manosaba-Library/_astro/Background_013_001.CmWmlMt_.webp"
+            },
+            {
+              "id": "Still_560_001",
+              "image": "/Manosaba-Library-3D-Beta/Manosaba-Library/_astro/Still_560_001.DhlvLUFd.webp",
+              "thumb": "/Manosaba-Library-3D-Beta/Manosaba-Library/_astro/Still_560_001.n2MNh8Al.webp"
+            }
+          ]
+        },
+        {
+          "act": "act01",
+          "chapter": "common",
+          "node": "CommonBad05",
+          "line": "CommonBad05_Warden001",
+          "progressRequired": 12,
+          "readerURL": "https://qwqsakuya.github.io/Manosaba-Library/#story/act01/CommonBad05/read/CommonBad05_Warden001/timeline",
+          "nativeReaderURL": "/Manosaba-Library-3D-Beta/Manosaba-Library/reader.html?progress=12#story/act01/CommonBad05/read/CommonBad05_Warden001/timeline",
+          "nativeReplayURL": "/Manosaba-Library-3D-Beta/Manosaba-Library/replay.html?progress=12#story/act01/CommonBad05/read/CommonBad05_Warden001/timeline",
+          "timelineURL": "https://qwqsakuya.github.io/Manosaba-Library/#story/act01/CommonBad05/timeline",
+          "sourceJSON": "https://qwqsakuya.github.io/Manosaba-Library/story/act01/common.json",
+          "sourceMediaJSON": "https://qwqsakuya.github.io/Manosaba-Library/story/act01/common.media.json",
+          "sourceJapaneseJSON": "https://qwqsakuya.github.io/Manosaba-Library/story/act01/common.ja.json",
+          "sourceArt": [
+            {
+              "id": "Background_001_001",
+              "image": "/Manosaba-Library-3D-Beta/Manosaba-Library/_astro/Background_001_001.CAH2mFnn.webp",
+              "thumb": "/Manosaba-Library-3D-Beta/Manosaba-Library/_astro/Background_001_001.BlB7n8sJ.webp"
+            },
+            {
+              "id": "Background_013_001",
+              "image": "/Manosaba-Library-3D-Beta/Manosaba-Library/_astro/Background_013_001.CnoPy7c3.webp",
+              "thumb": "/Manosaba-Library-3D-Beta/Manosaba-Library/_astro/Background_013_001.CmWmlMt_.webp"
+            },
+            {
+              "id": "Still_550_001",
+              "image": "/Manosaba-Library-3D-Beta/Manosaba-Library/_astro/Still_550_001.Chag_b4k.webp",
+              "thumb": "/Manosaba-Library-3D-Beta/Manosaba-Library/_astro/Still_550_001.CnGxGLv7.webp"
+            },
+            {
+              "id": "Still_550_002",
+              "image": "/Manosaba-Library-3D-Beta/Manosaba-Library/_astro/Still_550_002.BhOXJOoB.webp",
+              "thumb": "/Manosaba-Library-3D-Beta/Manosaba-Library/_astro/Still_550_002.MZPGBuAp.webp"
+            }
+          ]
+        },
+        {
+          "act": "act01",
+          "chapter": "common",
+          "node": "CommonBad06",
+          "line": "CommonBad06_Narrative001",
+          "progressRequired": 12,
+          "readerURL": "https://qwqsakuya.github.io/Manosaba-Library/#story/act01/CommonBad06/read/CommonBad06_Narrative001/timeline",
+          "nativeReaderURL": "/Manosaba-Library-3D-Beta/Manosaba-Library/reader.html?progress=12#story/act01/CommonBad06/read/CommonBad06_Narrative001/timeline",
+          "nativeReplayURL": "/Manosaba-Library-3D-Beta/Manosaba-Library/replay.html?progress=12#story/act01/CommonBad06/read/CommonBad06_Narrative001/timeline",
+          "timelineURL": "https://qwqsakuya.github.io/Manosaba-Library/#story/act01/CommonBad06/timeline",
+          "sourceJSON": "https://qwqsakuya.github.io/Manosaba-Library/story/act01/common.json",
+          "sourceMediaJSON": "https://qwqsakuya.github.io/Manosaba-Library/story/act01/common.media.json",
+          "sourceJapaneseJSON": "https://qwqsakuya.github.io/Manosaba-Library/story/act01/common.ja.json",
+          "sourceArt": [
+            {
+              "id": "Background_013_001",
+              "image": "/Manosaba-Library-3D-Beta/Manosaba-Library/_astro/Background_013_001.CnoPy7c3.webp",
+              "thumb": "/Manosaba-Library-3D-Beta/Manosaba-Library/_astro/Background_013_001.CmWmlMt_.webp"
+            }
+          ]
+        },
+        {
+          "act": "act01",
+          "chapter": "common",
+          "node": "CommonBad07",
+          "line": "CommonBad07_Warden001",
+          "progressRequired": 12,
+          "readerURL": "https://qwqsakuya.github.io/Manosaba-Library/#story/act01/CommonBad07/read/CommonBad07_Warden001/timeline",
+          "nativeReaderURL": "/Manosaba-Library-3D-Beta/Manosaba-Library/reader.html?progress=12#story/act01/CommonBad07/read/CommonBad07_Warden001/timeline",
+          "nativeReplayURL": "/Manosaba-Library-3D-Beta/Manosaba-Library/replay.html?progress=12#story/act01/CommonBad07/read/CommonBad07_Warden001/timeline",
+          "timelineURL": "https://qwqsakuya.github.io/Manosaba-Library/#story/act01/CommonBad07/timeline",
+          "sourceJSON": "https://qwqsakuya.github.io/Manosaba-Library/story/act01/common.json",
+          "sourceMediaJSON": "https://qwqsakuya.github.io/Manosaba-Library/story/act01/common.media.json",
+          "sourceJapaneseJSON": "https://qwqsakuya.github.io/Manosaba-Library/story/act01/common.ja.json",
+          "sourceArt": [
+            {
+              "id": "Background_013_001",
+              "image": "/Manosaba-Library-3D-Beta/Manosaba-Library/_astro/Background_013_001.CnoPy7c3.webp",
+              "thumb": "/Manosaba-Library-3D-Beta/Manosaba-Library/_astro/Background_013_001.CmWmlMt_.webp"
+            },
+            {
+              "id": "Still_530_001",
+              "image": "/Manosaba-Library-3D-Beta/Manosaba-Library/_astro/Still_530_001.h0boaWxB.webp",
+              "thumb": "/Manosaba-Library-3D-Beta/Manosaba-Library/_astro/Still_530_001.DFuKrHDQ.webp"
+            }
+          ]
+        },
+        {
+          "act": "act01",
+          "chapter": "common",
+          "node": "CommonBad08",
+          "line": "CommonBad08_Warden001",
+          "progressRequired": 12,
+          "readerURL": "https://qwqsakuya.github.io/Manosaba-Library/#story/act01/CommonBad08/read/CommonBad08_Warden001/timeline",
+          "nativeReaderURL": "/Manosaba-Library-3D-Beta/Manosaba-Library/reader.html?progress=12#story/act01/CommonBad08/read/CommonBad08_Warden001/timeline",
+          "nativeReplayURL": "/Manosaba-Library-3D-Beta/Manosaba-Library/replay.html?progress=12#story/act01/CommonBad08/read/CommonBad08_Warden001/timeline",
+          "timelineURL": "https://qwqsakuya.github.io/Manosaba-Library/#story/act01/CommonBad08/timeline",
+          "sourceJSON": "https://qwqsakuya.github.io/Manosaba-Library/story/act01/common.json",
+          "sourceMediaJSON": "https://qwqsakuya.github.io/Manosaba-Library/story/act01/common.media.json",
+          "sourceJapaneseJSON": "https://qwqsakuya.github.io/Manosaba-Library/story/act01/common.ja.json",
+          "sourceArt": [
+            {
+              "id": "Background_028_001",
+              "image": "/Manosaba-Library-3D-Beta/Manosaba-Library/_astro/Background_028_001.BYSwALD9.webp",
+              "thumb": "/Manosaba-Library-3D-Beta/Manosaba-Library/_astro/Background_028_001.D_Kp2kA1.webp"
+            },
+            {
+              "id": "Background_013_001",
+              "image": "/Manosaba-Library-3D-Beta/Manosaba-Library/_astro/Background_013_001.CnoPy7c3.webp",
+              "thumb": "/Manosaba-Library-3D-Beta/Manosaba-Library/_astro/Background_013_001.CmWmlMt_.webp"
+            },
+            {
+              "id": "Still_540_001",
+              "image": "/Manosaba-Library-3D-Beta/Manosaba-Library/_astro/Still_540_001.LSCK1-RN.webp",
+              "thumb": "/Manosaba-Library-3D-Beta/Manosaba-Library/_astro/Still_540_001.Be9E7wX_.webp"
+            }
+          ]
+        },
+        {
+          "act": "act01",
+          "chapter": "common",
+          "node": "CommonBad09",
+          "line": "CommonBad09_Narrative001",
+          "progressRequired": 12,
+          "readerURL": "https://qwqsakuya.github.io/Manosaba-Library/#story/act01/CommonBad09/read/CommonBad09_Narrative001/timeline",
+          "nativeReaderURL": "/Manosaba-Library-3D-Beta/Manosaba-Library/reader.html?progress=12#story/act01/CommonBad09/read/CommonBad09_Narrative001/timeline",
+          "nativeReplayURL": "/Manosaba-Library-3D-Beta/Manosaba-Library/replay.html?progress=12#story/act01/CommonBad09/read/CommonBad09_Narrative001/timeline",
+          "timelineURL": "https://qwqsakuya.github.io/Manosaba-Library/#story/act01/CommonBad09/timeline",
+          "sourceJSON": "https://qwqsakuya.github.io/Manosaba-Library/story/act01/common.json",
+          "sourceMediaJSON": "https://qwqsakuya.github.io/Manosaba-Library/story/act01/common.media.json",
+          "sourceJapaneseJSON": "https://qwqsakuya.github.io/Manosaba-Library/story/act01/common.ja.json",
+          "sourceArt": [
+            {
+              "id": "Background_028_001",
+              "image": "/Manosaba-Library-3D-Beta/Manosaba-Library/_astro/Background_028_001.BYSwALD9.webp",
+              "thumb": "/Manosaba-Library-3D-Beta/Manosaba-Library/_astro/Background_028_001.D_Kp2kA1.webp"
+            },
+            {
+              "id": "Background_013_001",
+              "image": "/Manosaba-Library-3D-Beta/Manosaba-Library/_astro/Background_013_001.CnoPy7c3.webp",
+              "thumb": "/Manosaba-Library-3D-Beta/Manosaba-Library/_astro/Background_013_001.CmWmlMt_.webp"
+            }
+          ]
+        }
+      ],
+      "phase": "extra"
+    },
+    "act02-chex": {
+      "title": "二周目 · 共通坏结局",
+      "act": "act02",
+      "chapter": "common",
+      "node": "CommonBad01",
+      "line": "CommonBad01_Narrative001",
+      "progressRequired": 12,
+      "readerURL": "https://qwqsakuya.github.io/Manosaba-Library/#story/act02/CommonBad01/read/CommonBad01_Narrative001/timeline",
+      "timelineURL": "https://qwqsakuya.github.io/Manosaba-Library/#story/act02/CommonBad01/timeline",
+      "preview": {
+        "kind": "actual-native-replay",
+        "spoilerGate": 12
+      },
+      "source": "https://qwqsakuya.github.io/Manosaba-Library/story/act02/common.json",
+      "previewStatus": "locked extras: verified reader route; no autoplay excerpt packaged",
+      "shortTitle": "共通坏结局",
+      "type": "commonBad",
+      "shelfGroup": "act02-daily",
+      "requiresExplicitUnlock": true,
+      "premise": "与主线不同的选择及共通坏结局记录，建议通关后阅读。",
+      "sourceSection": "Common",
+      "nativeReaderURL": "/Manosaba-Library-3D-Beta/Manosaba-Library/reader.html?progress=12#story/act02/CommonBad01/read/CommonBad01_Narrative001/timeline",
+      "nativeReplayURL": "/Manosaba-Library-3D-Beta/Manosaba-Library/replay.html?progress=12#story/act02/CommonBad01/read/CommonBad01_Narrative001/timeline",
+      "sourceJSON": "https://qwqsakuya.github.io/Manosaba-Library/story/act02/common.json",
+      "sourceMediaJSON": "https://qwqsakuya.github.io/Manosaba-Library/story/act02/common.media.json",
+      "sourceJapaneseJSON": "https://qwqsakuya.github.io/Manosaba-Library/story/act02/common.ja.json",
+      "sourceArt": [
+        {
+          "id": "Background_013_001",
+          "image": "/Manosaba-Library-3D-Beta/Manosaba-Library/_astro/Background_013_001.CnoPy7c3.webp",
+          "thumb": "/Manosaba-Library-3D-Beta/Manosaba-Library/_astro/Background_013_001.CmWmlMt_.webp"
+        },
+        {
+          "id": "Still_520_001",
+          "image": "/Manosaba-Library-3D-Beta/Manosaba-Library/_astro/Still_520_001.rKGcJMIs.webp",
+          "thumb": "/Manosaba-Library-3D-Beta/Manosaba-Library/_astro/Still_520_001.Dmlsm8Ws.webp"
+        }
+      ],
+      "alternateRoutes": [
+        {
+          "act": "act02",
+          "chapter": "common",
+          "node": "CommonBad01",
+          "line": "CommonBad01_Narrative001",
+          "progressRequired": 12,
+          "readerURL": "https://qwqsakuya.github.io/Manosaba-Library/#story/act02/CommonBad01/read/CommonBad01_Narrative001/timeline",
+          "nativeReaderURL": "/Manosaba-Library-3D-Beta/Manosaba-Library/reader.html?progress=12#story/act02/CommonBad01/read/CommonBad01_Narrative001/timeline",
+          "nativeReplayURL": "/Manosaba-Library-3D-Beta/Manosaba-Library/replay.html?progress=12#story/act02/CommonBad01/read/CommonBad01_Narrative001/timeline",
+          "timelineURL": "https://qwqsakuya.github.io/Manosaba-Library/#story/act02/CommonBad01/timeline",
+          "sourceJSON": "https://qwqsakuya.github.io/Manosaba-Library/story/act02/common.json",
+          "sourceMediaJSON": "https://qwqsakuya.github.io/Manosaba-Library/story/act02/common.media.json",
+          "sourceJapaneseJSON": "https://qwqsakuya.github.io/Manosaba-Library/story/act02/common.ja.json",
+          "sourceArt": [
+            {
+              "id": "Background_013_001",
+              "image": "/Manosaba-Library-3D-Beta/Manosaba-Library/_astro/Background_013_001.CnoPy7c3.webp",
+              "thumb": "/Manosaba-Library-3D-Beta/Manosaba-Library/_astro/Background_013_001.CmWmlMt_.webp"
+            },
+            {
+              "id": "Still_520_001",
+              "image": "/Manosaba-Library-3D-Beta/Manosaba-Library/_astro/Still_520_001.rKGcJMIs.webp",
+              "thumb": "/Manosaba-Library-3D-Beta/Manosaba-Library/_astro/Still_520_001.Dmlsm8Ws.webp"
+            }
+          ]
+        },
+        {
+          "act": "act02",
+          "chapter": "common",
+          "node": "CommonBad02",
+          "line": "CommonBad02_Narrative001",
+          "progressRequired": 12,
+          "readerURL": "https://qwqsakuya.github.io/Manosaba-Library/#story/act02/CommonBad02/read/CommonBad02_Narrative001/timeline",
+          "nativeReaderURL": "/Manosaba-Library-3D-Beta/Manosaba-Library/reader.html?progress=12#story/act02/CommonBad02/read/CommonBad02_Narrative001/timeline",
+          "nativeReplayURL": "/Manosaba-Library-3D-Beta/Manosaba-Library/replay.html?progress=12#story/act02/CommonBad02/read/CommonBad02_Narrative001/timeline",
+          "timelineURL": "https://qwqsakuya.github.io/Manosaba-Library/#story/act02/CommonBad02/timeline",
+          "sourceJSON": "https://qwqsakuya.github.io/Manosaba-Library/story/act02/common.json",
+          "sourceMediaJSON": "https://qwqsakuya.github.io/Manosaba-Library/story/act02/common.media.json",
+          "sourceJapaneseJSON": "https://qwqsakuya.github.io/Manosaba-Library/story/act02/common.ja.json",
+          "sourceArt": [
+            {
+              "id": "Background_002_001",
+              "image": "/Manosaba-Library-3D-Beta/Manosaba-Library/_astro/Background_002_001.BxudgLej.webp",
+              "thumb": "/Manosaba-Library-3D-Beta/Manosaba-Library/_astro/Background_002_001.BlEg0Osc.webp"
+            },
+            {
+              "id": "Background_013_001",
+              "image": "/Manosaba-Library-3D-Beta/Manosaba-Library/_astro/Background_013_001.CnoPy7c3.webp",
+              "thumb": "/Manosaba-Library-3D-Beta/Manosaba-Library/_astro/Background_013_001.CmWmlMt_.webp"
+            }
+          ]
+        },
+        {
+          "act": "act02",
+          "chapter": "common",
+          "node": "CommonBad03",
+          "line": "CommonBad03_Narrative001",
+          "progressRequired": 12,
+          "readerURL": "https://qwqsakuya.github.io/Manosaba-Library/#story/act02/CommonBad03/read/CommonBad03_Narrative001/timeline",
+          "nativeReaderURL": "/Manosaba-Library-3D-Beta/Manosaba-Library/reader.html?progress=12#story/act02/CommonBad03/read/CommonBad03_Narrative001/timeline",
+          "nativeReplayURL": "/Manosaba-Library-3D-Beta/Manosaba-Library/replay.html?progress=12#story/act02/CommonBad03/read/CommonBad03_Narrative001/timeline",
+          "timelineURL": "https://qwqsakuya.github.io/Manosaba-Library/#story/act02/CommonBad03/timeline",
+          "sourceJSON": "https://qwqsakuya.github.io/Manosaba-Library/story/act02/common.json",
+          "sourceMediaJSON": "https://qwqsakuya.github.io/Manosaba-Library/story/act02/common.media.json",
+          "sourceJapaneseJSON": "https://qwqsakuya.github.io/Manosaba-Library/story/act02/common.ja.json",
+          "sourceArt": [
+            {
+              "id": "Background_001_001",
+              "image": "/Manosaba-Library-3D-Beta/Manosaba-Library/_astro/Background_001_001.CAH2mFnn.webp",
+              "thumb": "/Manosaba-Library-3D-Beta/Manosaba-Library/_astro/Background_001_001.BlB7n8sJ.webp"
+            },
+            {
+              "id": "Background_002_001",
+              "image": "/Manosaba-Library-3D-Beta/Manosaba-Library/_astro/Background_002_001.BxudgLej.webp",
+              "thumb": "/Manosaba-Library-3D-Beta/Manosaba-Library/_astro/Background_002_001.BlEg0Osc.webp"
+            },
+            {
+              "id": "Background_013_001",
+              "image": "/Manosaba-Library-3D-Beta/Manosaba-Library/_astro/Background_013_001.CnoPy7c3.webp",
+              "thumb": "/Manosaba-Library-3D-Beta/Manosaba-Library/_astro/Background_013_001.CmWmlMt_.webp"
+            }
+          ]
+        },
+        {
+          "act": "act02",
+          "chapter": "common",
+          "node": "CommonBad04",
+          "line": "CommonBad04_Narrative001",
+          "progressRequired": 12,
+          "readerURL": "https://qwqsakuya.github.io/Manosaba-Library/#story/act02/CommonBad04/read/CommonBad04_Narrative001/timeline",
+          "nativeReaderURL": "/Manosaba-Library-3D-Beta/Manosaba-Library/reader.html?progress=12#story/act02/CommonBad04/read/CommonBad04_Narrative001/timeline",
+          "nativeReplayURL": "/Manosaba-Library-3D-Beta/Manosaba-Library/replay.html?progress=12#story/act02/CommonBad04/read/CommonBad04_Narrative001/timeline",
+          "timelineURL": "https://qwqsakuya.github.io/Manosaba-Library/#story/act02/CommonBad04/timeline",
+          "sourceJSON": "https://qwqsakuya.github.io/Manosaba-Library/story/act02/common.json",
+          "sourceMediaJSON": "https://qwqsakuya.github.io/Manosaba-Library/story/act02/common.media.json",
+          "sourceJapaneseJSON": "https://qwqsakuya.github.io/Manosaba-Library/story/act02/common.ja.json",
+          "sourceArt": [
+            {
+              "id": "Background_001_001",
+              "image": "/Manosaba-Library-3D-Beta/Manosaba-Library/_astro/Background_001_001.CAH2mFnn.webp",
+              "thumb": "/Manosaba-Library-3D-Beta/Manosaba-Library/_astro/Background_001_001.BlB7n8sJ.webp"
+            },
+            {
+              "id": "Background_013_001",
+              "image": "/Manosaba-Library-3D-Beta/Manosaba-Library/_astro/Background_013_001.CnoPy7c3.webp",
+              "thumb": "/Manosaba-Library-3D-Beta/Manosaba-Library/_astro/Background_013_001.CmWmlMt_.webp"
+            },
+            {
+              "id": "Still_560_001",
+              "image": "/Manosaba-Library-3D-Beta/Manosaba-Library/_astro/Still_560_001.DhlvLUFd.webp",
+              "thumb": "/Manosaba-Library-3D-Beta/Manosaba-Library/_astro/Still_560_001.n2MNh8Al.webp"
+            }
+          ]
+        },
+        {
+          "act": "act02",
+          "chapter": "common",
+          "node": "CommonBad05",
+          "line": "CommonBad05_Warden001",
+          "progressRequired": 12,
+          "readerURL": "https://qwqsakuya.github.io/Manosaba-Library/#story/act02/CommonBad05/read/CommonBad05_Warden001/timeline",
+          "nativeReaderURL": "/Manosaba-Library-3D-Beta/Manosaba-Library/reader.html?progress=12#story/act02/CommonBad05/read/CommonBad05_Warden001/timeline",
+          "nativeReplayURL": "/Manosaba-Library-3D-Beta/Manosaba-Library/replay.html?progress=12#story/act02/CommonBad05/read/CommonBad05_Warden001/timeline",
+          "timelineURL": "https://qwqsakuya.github.io/Manosaba-Library/#story/act02/CommonBad05/timeline",
+          "sourceJSON": "https://qwqsakuya.github.io/Manosaba-Library/story/act02/common.json",
+          "sourceMediaJSON": "https://qwqsakuya.github.io/Manosaba-Library/story/act02/common.media.json",
+          "sourceJapaneseJSON": "https://qwqsakuya.github.io/Manosaba-Library/story/act02/common.ja.json",
+          "sourceArt": [
+            {
+              "id": "Background_001_001",
+              "image": "/Manosaba-Library-3D-Beta/Manosaba-Library/_astro/Background_001_001.CAH2mFnn.webp",
+              "thumb": "/Manosaba-Library-3D-Beta/Manosaba-Library/_astro/Background_001_001.BlB7n8sJ.webp"
+            },
+            {
+              "id": "Background_013_001",
+              "image": "/Manosaba-Library-3D-Beta/Manosaba-Library/_astro/Background_013_001.CnoPy7c3.webp",
+              "thumb": "/Manosaba-Library-3D-Beta/Manosaba-Library/_astro/Background_013_001.CmWmlMt_.webp"
+            },
+            {
+              "id": "Still_550_001",
+              "image": "/Manosaba-Library-3D-Beta/Manosaba-Library/_astro/Still_550_001.Chag_b4k.webp",
+              "thumb": "/Manosaba-Library-3D-Beta/Manosaba-Library/_astro/Still_550_001.CnGxGLv7.webp"
+            },
+            {
+              "id": "Still_550_002",
+              "image": "/Manosaba-Library-3D-Beta/Manosaba-Library/_astro/Still_550_002.BhOXJOoB.webp",
+              "thumb": "/Manosaba-Library-3D-Beta/Manosaba-Library/_astro/Still_550_002.MZPGBuAp.webp"
+            }
+          ]
+        },
+        {
+          "act": "act02",
+          "chapter": "common",
+          "node": "CommonBad06",
+          "line": "CommonBad06_Narrative001",
+          "progressRequired": 12,
+          "readerURL": "https://qwqsakuya.github.io/Manosaba-Library/#story/act02/CommonBad06/read/CommonBad06_Narrative001/timeline",
+          "nativeReaderURL": "/Manosaba-Library-3D-Beta/Manosaba-Library/reader.html?progress=12#story/act02/CommonBad06/read/CommonBad06_Narrative001/timeline",
+          "nativeReplayURL": "/Manosaba-Library-3D-Beta/Manosaba-Library/replay.html?progress=12#story/act02/CommonBad06/read/CommonBad06_Narrative001/timeline",
+          "timelineURL": "https://qwqsakuya.github.io/Manosaba-Library/#story/act02/CommonBad06/timeline",
+          "sourceJSON": "https://qwqsakuya.github.io/Manosaba-Library/story/act02/common.json",
+          "sourceMediaJSON": "https://qwqsakuya.github.io/Manosaba-Library/story/act02/common.media.json",
+          "sourceJapaneseJSON": "https://qwqsakuya.github.io/Manosaba-Library/story/act02/common.ja.json",
+          "sourceArt": [
+            {
+              "id": "Background_013_001",
+              "image": "/Manosaba-Library-3D-Beta/Manosaba-Library/_astro/Background_013_001.CnoPy7c3.webp",
+              "thumb": "/Manosaba-Library-3D-Beta/Manosaba-Library/_astro/Background_013_001.CmWmlMt_.webp"
+            }
+          ]
+        },
+        {
+          "act": "act02",
+          "chapter": "common",
+          "node": "CommonBad07",
+          "line": "CommonBad07_Warden001",
+          "progressRequired": 12,
+          "readerURL": "https://qwqsakuya.github.io/Manosaba-Library/#story/act02/CommonBad07/read/CommonBad07_Warden001/timeline",
+          "nativeReaderURL": "/Manosaba-Library-3D-Beta/Manosaba-Library/reader.html?progress=12#story/act02/CommonBad07/read/CommonBad07_Warden001/timeline",
+          "nativeReplayURL": "/Manosaba-Library-3D-Beta/Manosaba-Library/replay.html?progress=12#story/act02/CommonBad07/read/CommonBad07_Warden001/timeline",
+          "timelineURL": "https://qwqsakuya.github.io/Manosaba-Library/#story/act02/CommonBad07/timeline",
+          "sourceJSON": "https://qwqsakuya.github.io/Manosaba-Library/story/act02/common.json",
+          "sourceMediaJSON": "https://qwqsakuya.github.io/Manosaba-Library/story/act02/common.media.json",
+          "sourceJapaneseJSON": "https://qwqsakuya.github.io/Manosaba-Library/story/act02/common.ja.json",
+          "sourceArt": [
+            {
+              "id": "Background_013_001",
+              "image": "/Manosaba-Library-3D-Beta/Manosaba-Library/_astro/Background_013_001.CnoPy7c3.webp",
+              "thumb": "/Manosaba-Library-3D-Beta/Manosaba-Library/_astro/Background_013_001.CmWmlMt_.webp"
+            },
+            {
+              "id": "Still_530_001",
+              "image": "/Manosaba-Library-3D-Beta/Manosaba-Library/_astro/Still_530_001.h0boaWxB.webp",
+              "thumb": "/Manosaba-Library-3D-Beta/Manosaba-Library/_astro/Still_530_001.DFuKrHDQ.webp"
+            }
+          ]
+        },
+        {
+          "act": "act02",
+          "chapter": "common",
+          "node": "CommonBad08",
+          "line": "CommonBad08_Warden001",
+          "progressRequired": 12,
+          "readerURL": "https://qwqsakuya.github.io/Manosaba-Library/#story/act02/CommonBad08/read/CommonBad08_Warden001/timeline",
+          "nativeReaderURL": "/Manosaba-Library-3D-Beta/Manosaba-Library/reader.html?progress=12#story/act02/CommonBad08/read/CommonBad08_Warden001/timeline",
+          "nativeReplayURL": "/Manosaba-Library-3D-Beta/Manosaba-Library/replay.html?progress=12#story/act02/CommonBad08/read/CommonBad08_Warden001/timeline",
+          "timelineURL": "https://qwqsakuya.github.io/Manosaba-Library/#story/act02/CommonBad08/timeline",
+          "sourceJSON": "https://qwqsakuya.github.io/Manosaba-Library/story/act02/common.json",
+          "sourceMediaJSON": "https://qwqsakuya.github.io/Manosaba-Library/story/act02/common.media.json",
+          "sourceJapaneseJSON": "https://qwqsakuya.github.io/Manosaba-Library/story/act02/common.ja.json",
+          "sourceArt": [
+            {
+              "id": "Background_028_001",
+              "image": "/Manosaba-Library-3D-Beta/Manosaba-Library/_astro/Background_028_001.BYSwALD9.webp",
+              "thumb": "/Manosaba-Library-3D-Beta/Manosaba-Library/_astro/Background_028_001.D_Kp2kA1.webp"
+            },
+            {
+              "id": "Background_013_001",
+              "image": "/Manosaba-Library-3D-Beta/Manosaba-Library/_astro/Background_013_001.CnoPy7c3.webp",
+              "thumb": "/Manosaba-Library-3D-Beta/Manosaba-Library/_astro/Background_013_001.CmWmlMt_.webp"
+            },
+            {
+              "id": "Still_540_001",
+              "image": "/Manosaba-Library-3D-Beta/Manosaba-Library/_astro/Still_540_001.LSCK1-RN.webp",
+              "thumb": "/Manosaba-Library-3D-Beta/Manosaba-Library/_astro/Still_540_001.Be9E7wX_.webp"
+            }
+          ]
+        },
+        {
+          "act": "act02",
+          "chapter": "common",
+          "node": "CommonBad09",
+          "line": "CommonBad09_Narrative001",
+          "progressRequired": 12,
+          "readerURL": "https://qwqsakuya.github.io/Manosaba-Library/#story/act02/CommonBad09/read/CommonBad09_Narrative001/timeline",
+          "nativeReaderURL": "/Manosaba-Library-3D-Beta/Manosaba-Library/reader.html?progress=12#story/act02/CommonBad09/read/CommonBad09_Narrative001/timeline",
+          "nativeReplayURL": "/Manosaba-Library-3D-Beta/Manosaba-Library/replay.html?progress=12#story/act02/CommonBad09/read/CommonBad09_Narrative001/timeline",
+          "timelineURL": "https://qwqsakuya.github.io/Manosaba-Library/#story/act02/CommonBad09/timeline",
+          "sourceJSON": "https://qwqsakuya.github.io/Manosaba-Library/story/act02/common.json",
+          "sourceMediaJSON": "https://qwqsakuya.github.io/Manosaba-Library/story/act02/common.media.json",
+          "sourceJapaneseJSON": "https://qwqsakuya.github.io/Manosaba-Library/story/act02/common.ja.json",
+          "sourceArt": [
+            {
+              "id": "Background_028_001",
+              "image": "/Manosaba-Library-3D-Beta/Manosaba-Library/_astro/Background_028_001.BYSwALD9.webp",
+              "thumb": "/Manosaba-Library-3D-Beta/Manosaba-Library/_astro/Background_028_001.D_Kp2kA1.webp"
+            },
+            {
+              "id": "Background_013_001",
+              "image": "/Manosaba-Library-3D-Beta/Manosaba-Library/_astro/Background_013_001.CnoPy7c3.webp",
+              "thumb": "/Manosaba-Library-3D-Beta/Manosaba-Library/_astro/Background_013_001.CmWmlMt_.webp"
+            }
+          ]
+        }
+      ],
+      "phase": "extra"
+    }
+  },
+  "sourceAtlasSHA256": "2aa4bf560650b82f2853a5c5a2a3d24bd07cd350f8a8726e5fec463aeaf15ee9",
+  "omittedEmptySections": [
+    "A2C6"
+  ],
+  "spoilerRules": {
+    "defaultPreview": "act01-daily-ch01 approvedAwakeningAlternative or canonical original opening; no trials or endings by default",
+    "completedChapterRequired": "All other daily/trial sections require explicit completed-chapter progress; each trial aftermath and direct bad ending remains gated. Common extras require cleared state 12."
+  }
+}

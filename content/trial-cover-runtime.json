@@ -1,0 +1,346 @@
+{
+  "scope": "Actual selected source-derived lossless title-correct cover tile only; one at a time. Original accepted room and all daily materials unmodified.",
+  "routes": {
+    "chapter-a1-trial01": {
+      "roomMaterialName": "Trial Cover physical • chapter-a1-trial01",
+      "donorRoomMaterialName": "V16 • special collection | Chapter cover • 06",
+      "uvTransformGLTF": [
+        0.9765625,
+        0.9765625,
+        0.01171875,
+        0.01171875
+      ],
+      "maps": {
+        "color": {
+          "raw": "./content/trial-covers/chapter-a1-trial01-color.png"
+        },
+        "normal": {
+          "raw": "./content/trial-covers/chapter-a1-trial01-normal.png"
+        },
+        "orm": {
+          "raw": "./content/trial-covers/chapter-a1-trial01-orm.png"
+        }
+      },
+      "sourceSHA256": {
+        "color": "8584bedd483dc45bc4baff3886d77560dc78ffffa327ee5b680d4fa5e2fb5b0b",
+        "normal": "ec62d6d890b41f0d0df3b981c1ff1af0e20f44930c8e1a86b7c388645434d0ca",
+        "orm": "e980ecc7156862df82256d3ff34878ecb2e3f855b80662ff54c6f3c1f57ea03f"
+      },
+      "text": {
+        "act": "一周目",
+        "title": "第一案",
+        "english": "Trial 01"
+      }
+    },
+    "chapter-a1-trial02": {
+      "roomMaterialName": "Trial Cover physical • chapter-a1-trial02",
+      "donorRoomMaterialName": "V16 • special collection | Chapter cover • 01",
+      "uvTransformGLTF": [
+        0.9765625,
+        0.9765625,
+        0.01171875,
+        0.01171875
+      ],
+      "maps": {
+        "color": {
+          "raw": "./content/trial-covers/chapter-a1-trial02-color.png"
+        },
+        "normal": {
+          "raw": "./content/trial-covers/chapter-a1-trial02-normal.png"
+        },
+        "orm": {
+          "raw": "./content/trial-covers/chapter-a1-trial02-orm.png"
+        }
+      },
+      "sourceSHA256": {
+        "color": "4d2e7fe544248ccd7e9e051195339df7c93babac11cfc1c452c5a0712a09f0ea",
+        "normal": "cfe42f75e3473fb60e3faaecd8cf078ae57e236118e51ec444435c32f8fa4b65",
+        "orm": "57ef138eb15a894176238d26be79b61bde5d8392c469a21089bf0f7f97033a62"
+      },
+      "text": {
+        "act": "一周目",
+        "title": "第二案",
+        "english": "Trial 02"
+      }
+    },
+    "chapter-a1-trial03": {
+      "roomMaterialName": "Trial Cover physical • chapter-a1-trial03",
+      "donorRoomMaterialName": "V16 • special collection | Chapter cover • 02",
+      "uvTransformGLTF": [
+        0.9765625,
+        0.9765625,
+        0.01171875,
+        0.01171875
+      ],
+      "maps": {
+        "color": {
+          "raw": "./content/trial-covers/chapter-a1-trial03-color.png"
+        },
+        "normal": {
+          "raw": "./content/trial-covers/chapter-a1-trial03-normal.png"
+        },
+        "orm": {
+          "raw": "./content/trial-covers/chapter-a1-trial03-orm.png"
+        }
+      },
+      "sourceSHA256": {
+        "color": "9a66eda6d9843aff79a3d4d4e40db7b376c79bb5a0ce5f77c8ad9b0ce517f705",
+        "normal": "963f49ab1ab0e933b454203f364231a85f9364ddf44e970a3373ca5e49746944",
+        "orm": "4b500675948dea4cdfcd95f039a920be5556f1011b2a436d5071343941a7ce75"
+      },
+      "text": {
+        "act": "一周目",
+        "title": "第三案",
+        "english": "Trial 03"
+      }
+    },
+    "chapter-a1-trial04": {
+      "roomMaterialName": "Trial Cover physical • chapter-a1-trial04",
+      "donorRoomMaterialName": "V16 • special collection | Chapter cover • 03",
+      "uvTransformGLTF": [
+        0.9765625,
+        0.9765625,
+        0.01171875,
+        0.01171875
+      ],
+      "maps": {
+        "color": {
+          "raw": "./content/trial-covers/chapter-a1-trial04-color.png"
+        },
+        "normal": {
+          "raw": "./content/trial-covers/chapter-a1-trial04-normal.png"
+        },
+        "orm": {
+          "raw": "./content/trial-covers/chapter-a1-trial04-orm.png"
+        }
+      },
+      "sourceSHA256": {
+        "color": "8016c930784a77e66a5aaf3501499a2e19cf19e2b699cadb58933d9327980167",
+        "normal": "dcbffbb00a7dbaaee8187c9a7cf6768705bfc827a0f1323d482134b857ba702d",
+        "orm": "30142ea777d60d91037e774938a504350cb8d8f044b0608c126e3d53f84b3f3a"
+      },
+      "text": {
+        "act": "一周目",
+        "title": "第四案",
+        "english": "Trial 04"
+      }
+    },
+    "chapter-a1-trial05": {
+      "roomMaterialName": "Trial Cover physical • chapter-a1-trial05",
+      "donorRoomMaterialName": "V16 • special collection | Chapter cover • 04",
+      "uvTransformGLTF": [
+        0.9765625,
+        0.9765625,
+        0.01171875,
+        0.01171875
+      ],
+      "maps": {
+        "color": {
+          "raw": "./content/trial-covers/chapter-a1-trial05-color.png"
+        },
+        "normal": {
+          "raw": "./content/trial-covers/chapter-a1-trial05-normal.png"
+        },
+        "orm": {
+          "raw": "./content/trial-covers/chapter-a1-trial05-orm.png"
+        }
+      },
+      "sourceSHA256": {
+        "color": "4a103587a589b7768ffd33537f3f4bfe6474a24d71e20bc5f50a2fc296ae6729",
+        "normal": "c146b423a6336846e6cc86cd6f70d0d1a63c19a7c1e60eb48f3fe15f24e4acfb",
+        "orm": "093f4a69fb4ef226c1f4e76db98bb2fa9d6134151f1543b5eff931e8563c48a4"
+      },
+      "text": {
+        "act": "一周目",
+        "title": "第五案",
+        "english": "Trial 05"
+      }
+    },
+    "chapter-a2-trial01": {
+      "roomMaterialName": "Trial Cover physical • chapter-a2-trial01",
+      "donorRoomMaterialName": "V16 • special collection | Chapter cover • 06",
+      "uvTransformGLTF": [
+        0.9765625,
+        0.9765625,
+        0.01171875,
+        0.01171875
+      ],
+      "maps": {
+        "color": {
+          "raw": "./content/trial-covers/chapter-a2-trial01-color.png"
+        },
+        "normal": {
+          "raw": "./content/trial-covers/chapter-a2-trial01-normal.png"
+        },
+        "orm": {
+          "raw": "./content/trial-covers/chapter-a2-trial01-orm.png"
+        }
+      },
+      "sourceSHA256": {
+        "color": "24512f516ef194609d428141319f656a6cf937e627f54f29825c570323658df8",
+        "normal": "d19899e2f2e493bc12b34d98e57ca69d4bc92e8efa53fde11104f2bc88799022",
+        "orm": "4b24b3836817bbc7a08320b484f3796eb348fc404d7469fbae0715f1f0edffea"
+      },
+      "text": {
+        "act": "二周目",
+        "title": "第一案",
+        "english": "Trial 01"
+      }
+    },
+    "chapter-a2-trial02": {
+      "roomMaterialName": "Trial Cover physical • chapter-a2-trial02",
+      "donorRoomMaterialName": "V16 • special collection | Chapter cover • 07",
+      "uvTransformGLTF": [
+        0.9765625,
+        0.9765625,
+        0.01171875,
+        0.01171875
+      ],
+      "maps": {
+        "color": {
+          "raw": "./content/trial-covers/chapter-a2-trial02-color.png"
+        },
+        "normal": {
+          "raw": "./content/trial-covers/chapter-a2-trial02-normal.png"
+        },
+        "orm": {
+          "raw": "./content/trial-covers/chapter-a2-trial02-orm.png"
+        }
+      },
+      "sourceSHA256": {
+        "color": "ab695ab5a792b8fc10e1afacae7128f873149cc1e8e631f8bfdbe52a847a301b",
+        "normal": "0be0cceee9fc4d3f937cec23e951fd5f275759160487c9d5eaf7e73a75de4207",
+        "orm": "0b553455c0a82ac45b2c25b95202ada7fc787da483881f625dd523a94d575e12"
+      },
+      "text": {
+        "act": "二周目",
+        "title": "第二案",
+        "english": "Trial 02"
+      }
+    },
+    "chapter-a2-trial03": {
+      "roomMaterialName": "Trial Cover physical • chapter-a2-trial03",
+      "donorRoomMaterialName": "V16 • special collection | Chapter cover • 08",
+      "uvTransformGLTF": [
+        0.9765625,
+        0.9765625,
+        0.01171875,
+        0.01171875
+      ],
+      "maps": {
+        "color": {
+          "raw": "./content/trial-covers/chapter-a2-trial03-color.png"
+        },
+        "normal": {
+          "raw": "./content/trial-covers/chapter-a2-trial03-normal.png"
+        },
+        "orm": {
+          "raw": "./content/trial-covers/chapter-a2-trial03-orm.png"
+        }
+      },
+      "sourceSHA256": {
+        "color": "982105317c1c04eae0e56fceac1d42fa85261d6cf87a07fba80c322567d8ef89",
+        "normal": "793cea4e2b9721bc024f02332ef09eb342b9bcb2c8e3bcce1c79011d5239fcc1",
+        "orm": "07d1b3af4d3a405db06fdd4ebc9a57f3a474846d06915ea8bcbd7beb47d9f5d9"
+      },
+      "text": {
+        "act": "二周目",
+        "title": "第三案",
+        "english": "Trial 03"
+      }
+    },
+    "chapter-a2-trial04": {
+      "roomMaterialName": "Trial Cover physical • chapter-a2-trial04",
+      "donorRoomMaterialName": "V16 • special collection | Chapter cover • 09",
+      "uvTransformGLTF": [
+        0.9765625,
+        0.9765625,
+        0.01171875,
+        0.01171875
+      ],
+      "maps": {
+        "color": {
+          "raw": "./content/trial-covers/chapter-a2-trial04-color.png"
+        },
+        "normal": {
+          "raw": "./content/trial-covers/chapter-a2-trial04-normal.png"
+        },
+        "orm": {
+          "raw": "./content/trial-covers/chapter-a2-trial04-orm.png"
+        }
+      },
+      "sourceSHA256": {
+        "color": "b7316828ca1044e4ef8baa6072784f2b847958a2669a658ee7f9f01e2260a4b8",
+        "normal": "963c86ec21a84dab666e8cb78ba76c021acc43f15a811bc484d3077b594399f2",
+        "orm": "a3ee347319e79b3b06846713b6042861cd1d8e42a96462996d8c76bdb741f2fb"
+      },
+      "text": {
+        "act": "二周目",
+        "title": "第四案",
+        "english": "Trial 04"
+      }
+    },
+    "chapter-a2-trial05": {
+      "roomMaterialName": "Trial Cover physical • chapter-a2-trial05",
+      "donorRoomMaterialName": "V16 • special collection | Chapter cover • 10",
+      "uvTransformGLTF": [
+        0.9765625,
+        0.9765625,
+        0.01171875,
+        0.01171875
+      ],
+      "maps": {
+        "color": {
+          "raw": "./content/trial-covers/chapter-a2-trial05-color.png"
+        },
+        "normal": {
+          "raw": "./content/trial-covers/chapter-a2-trial05-normal.png"
+        },
+        "orm": {
+          "raw": "./content/trial-covers/chapter-a2-trial05-orm.png"
+        }
+      },
+      "sourceSHA256": {
+        "color": "2f9f1711fd1684cf6c314562983d8e056a1127acc8cfa8ce16655927cc933332",
+        "normal": "bec6a3b707d3054a8e435ed9b6d024dce48dc0e9e3676035a1a0c63912646431",
+        "orm": "f13b90e3e9cc814bc4f5f4aeee1c3610059c1fa44f9b4353fc5af015d974cdbd"
+      },
+      "text": {
+        "act": "二周目",
+        "title": "第五案",
+        "english": "Trial 05"
+      }
+    },
+    "chapter-a2-trial06": {
+      "roomMaterialName": "Trial Cover physical • chapter-a2-trial06",
+      "donorRoomMaterialName": "V16 • special collection | Chapter cover • 11",
+      "uvTransformGLTF": [
+        0.9765625,
+        0.9765625,
+        0.01171875,
+        0.01171875
+      ],
+      "maps": {
+        "color": {
+          "raw": "./content/trial-covers/chapter-a2-trial06-color.png"
+        },
+        "normal": {
+          "raw": "./content/trial-covers/chapter-a2-trial06-normal.png"
+        },
+        "orm": {
+          "raw": "./content/trial-covers/chapter-a2-trial06-orm.png"
+        }
+      },
+      "sourceSHA256": {
+        "color": "88b0905c5ff25b5a84f5d039f3b35e81fcf31a9351654c967c2cae23910b13e4",
+        "normal": "19442f8e297656f091539cc497e00edae33cb2cfe7519a04306640eb9d1797aa",
+        "orm": "dbad52fa0da3a19ac9d18101eb18f1596eb9417c50ec3db1ef1ab26b8fc060fe"
+      },
+      "text": {
+        "act": "二周目",
+        "title": "第六案",
+        "english": "Trial 06"
+      }
+    }
+  }
+}

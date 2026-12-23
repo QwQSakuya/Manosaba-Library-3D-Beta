@@ -1,0 +1,117 @@
+{
+  "engine": "Blender installed OpenColorIO config; Linear Rec.709 \u2192 AgX Base sRGB; output converted to display-linear RGB so renderer sRGB transfer is applied once",
+  "ocioVersion": "2.4.2",
+  "ocConfigSha256": "6a072a5e34fb520a35ee858b3b46271504ddd325fc112d2a78a8be75ea333f56",
+  "nativeCubeSha256": "e707a36f3e90ee79bc342332febf91334c02ce3974cac700ece00ca9d4507491",
+  "size": 65,
+  "maxSceneLinear": 256.0,
+  "gain": 4096.0,
+  "logRange": 20.000001375860553,
+  "format": "RGBA16F little-endian, x=R/y=G/z=B",
+  "byteLength": 2197000,
+  "sha256": "82b5f47b9792418c356ce3a87f5597b1bbd2ae175d4184b77ca41606afd6a21d",
+  "validation": {
+    "samples": 30000,
+    "mean8bitAbsolute": 0.09178341180086136,
+    "p95Error8bit": 0.33436721563339233,
+    "max8bitError": 8.841626167297363
+  },
+  "neutralDisplaySamples": [
+    {
+      "sceneLinear": 0.0001,
+      "nativeDisplaySRGB": [
+        1.0810547039326259e-15,
+        0.0,
+        2.1087148140922635e-13
+      ]
+    },
+    {
+      "sceneLinear": 0.001,
+      "nativeDisplaySRGB": [
+        0.0032999389804899693,
+        0.003298833267763257,
+        0.003298585070297122
+      ]
+    },
+    {
+      "sceneLinear": 0.003,
+      "nativeDisplaySRGB": [
+        0.01782321371138096,
+        0.017818430438637733,
+        0.017817335203289986
+      ]
+    },
+    {
+      "sceneLinear": 0.01,
+      "nativeDisplaySRGB": [
+        0.07250840216875076,
+        0.07249528914690018,
+        0.07249202579259872
+      ]
+    },
+    {
+      "sceneLinear": 0.03,
+      "nativeDisplaySRGB": [
+        0.1647557020187378,
+        0.1647355556488037,
+        0.16473180055618286
+      ]
+    },
+    {
+      "sceneLinear": 0.09,
+      "nativeDisplaySRGB": [
+        0.320442795753479,
+        0.32040655612945557,
+        0.32039862871170044
+      ]
+    },
+    {
+      "sceneLinear": 0.18,
+      "nativeDisplaySRGB": [
+        0.461351215839386,
+        0.4613085389137268,
+        0.46130096912384033
+      ]
+    },
+    {
+      "sceneLinear": 0.5,
+      "nativeDisplaySRGB": [
+        0.665177047252655,
+        0.6651431322097778,
+        0.6651372313499451
+      ]
+    },
+    {
+      "sceneLinear": 1,
+      "nativeDisplaySRGB": [
+        0.7709787487983704,
+        0.7709516286849976,
+        0.7709463238716125
+      ]
+    },
+    {
+      "sceneLinear": 4,
+      "nativeDisplaySRGB": [
+        0.9136828780174255,
+        0.9136669039726257,
+        0.9136654734611511
+      ]
+    },
+    {
+      "sceneLinear": 16,
+      "nativeDisplaySRGB": [
+        0.9985508322715759,
+        0.9985464215278625,
+        0.9985381960868835
+      ]
+    },
+    {
+      "sceneLinear": 64,
+      "nativeDisplaySRGB": [
+        1.0000174045562744,
+        1.0000174045562744,
+        1.0000174045562744
+      ]
+    }
+  ]
+}

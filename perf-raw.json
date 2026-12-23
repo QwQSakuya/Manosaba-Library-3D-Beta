@@ -1,0 +1,374 @@
+{
+  "manifest": "manosaba-library-web-runtime-next.json",
+  "pixelRatioCap": 1.5,
+  "anisotropy": 8,
+  "nativeColorLUT": true,
+  "sourceLinkedLights": true,
+  "sourceAreaScale": 1.0,
+  "sourcePointScale": 1.0,
+  "materialSpecularScale": {
+    "stone": 0.68,
+    "inlay": 0.36,
+    "wood": 0.61,
+    "desk": 0.26,
+    "book": 0.79,
+    "other": 0.82,
+    "metal": 1.0,
+    "canopy": 0.35,
+    "ceiling": 0.2,
+    "recess": 0.42,
+    "underdesk": 0.32,
+    "ordinaryBook": 0.64,
+    "wall": 0.46,
+    "treeWood": 0.55,
+    "carpet": 0.25,
+    "cloth": 0.48,
+    "fallenPetal": 0.55,
+    "plinthOak": 0.57,
+    "lampPanel": 0.4,
+    "underdeskApron": 0.28,
+    "sconceBronze": 0.67,
+    "chairWood": 0.45
+  },
+  "materialNormalScale": {
+    "ceiling": 0.78,
+    "wood": 0.85,
+    "desk": 0.55,
+    "recess": 0.75,
+    "underdesk": 0.65,
+    "ordinaryBook": 0.9,
+    "wall": 0.85,
+    "stone": 0.62,
+    "inlay": 0.48,
+    "treeWood": 0.85,
+    "carpet": 0.55,
+    "cloth": 0.85,
+    "plinthOak": 0.83,
+    "lampPanel": 0.76,
+    "underdeskApron": 0.63,
+    "sconceBronze": 0.84,
+    "chairWood": 0.72
+  },
+  "materialColorResponse": {
+    "wood": [
+      1.04,
+      1.16,
+      1.28
+    ],
+    "ceiling": [
+      1.03,
+      1.11,
+      1.22
+    ],
+    "recess": [
+      1.02,
+      1.18,
+      1.38
+    ],
+    "ordinaryBook": [
+      1.015,
+      1.12,
+      1.25
+    ],
+    "desk": [
+      1.0,
+      1.35,
+      2.3
+    ],
+    "underdesk": [
+      1.03,
+      1.2,
+      1.4
+    ],
+    "wall": [
+      1.04,
+      1.12,
+      1.25
+    ],
+    "stone": [
+      1.02,
+      1.07,
+      1.18
+    ],
+    "treeWood": [
+      1.02,
+      1.12,
+      1.2
+    ],
+    "carpet": [
+      1.0,
+      1.22,
+      1.38
+    ],
+    "cloth": [
+      1.08,
+      1.06,
+      0.97
+    ],
+    "plinthOak": [
+      1.04,
+      1.16,
+      1.28
+    ],
+    "lampPanel": [
+      1.04,
+      1.42,
+      1.78
+    ],
+    "underdeskApron": [
+      1.0,
+      1.25,
+      2.0
+    ],
+    "sconceBronze": [
+      0.94,
+      0.94,
+      0.94
+    ],
+    "chairWood": [
+      1.03,
+      1.16,
+      1.27
+    ]
+  },
+  "physicalVolumes": {
+    "enabled": true,
+    "includeActualAreaSources": true,
+    "sourceRadianceScale": 1.0,
+    "scatterScale": 0.5,
+    "motionScatterScale": 0.25,
+    "cacheFixedCamera": true
+  },
+  "localCalibration": true,
+  "materialDiffuseResponse": {
+    "wood": 1.12,
+    "ceiling": 1.14,
+    "recess": 1.18,
+    "ordinaryBook": 1.12,
+    "desk": 1.12,
+    "underdesk": 1.18,
+    "wall": 1.1,
+    "stone": 1.08,
+    "inlay": 1.03,
+    "treeWood": 1.12,
+    "carpet": 1.08,
+    "cloth": 1.03,
+    "plinthOak": 1.12,
+    "lampPanel": 1.2,
+    "underdeskApron": 1.2,
+    "sconceBronze": 0.94,
+    "chairWood": 1.22
+  },
+  "canopyDiffuseResponse": {
+    "upper": 1.19,
+    "middle": 1.22,
+    "lower": 1.25,
+    "crest": 1.18
+  },
+  "taggedNativeAmbientResponse": {},
+  "materialSpecularShadow": {
+    "ceiling": [
+      0.16,
+      0.025,
+      0.2
+    ],
+    "wood": [
+      0.42,
+      0.025,
+      0.2
+    ],
+    "desk": [
+      0.4,
+      0.025,
+      0.2
+    ],
+    "recess": [
+      0.25,
+      0.025,
+      0.2
+    ],
+    "underdesk": [
+      0.35,
+      0.025,
+      0.2
+    ],
+    "ordinaryBook": [
+      0.55,
+      0.025,
+      0.2
+    ],
+    "stone": [
+      0.55,
+      0.025,
+      0.2
+    ],
+    "inlay": [
+      0.5,
+      0.025,
+      0.2
+    ],
+    "treeWood": [
+      0.45,
+      0.025,
+      0.2
+    ],
+    "carpet": [
+      0.4,
+      0.025,
+      0.2
+    ],
+    "wall": [
+      0.4,
+      0.025,
+      0.2
+    ],
+    "plinthOak": [
+      0.42,
+      0.025,
+      0.2
+    ],
+    "lampPanel": [
+      0.4,
+      0.025,
+      0.2
+    ],
+    "underdeskApron": [
+      0.35,
+      0.025,
+      0.2
+    ],
+    "chairWood": [
+      0.4,
+      0.025,
+      0.2
+    ]
+  },
+  "cal2Targeted": true,
+  "materialLocalBounce": {},
+  "materialMipBias": {
+    "stone": {
+      "map": 0.36,
+      "normal": 0.45
+    },
+    "inlay": {
+      "map": 0.4,
+      "normal": 0.55
+    },
+    "carpet": {
+      "map": 0.55,
+      "normal": 0.6
+    }
+  },
+  "asset": "split-exact/room-overview-mobile.gltf",
+  "nearTextureStageManifest": "split-exact/stage-textures-mobile.json",
+  "nearTextureRadius": 4.0,
+  "nearTextureFrustum": true,
+  "bookSelectionQA": true,
+  "nearTextureVisibleRays": true,
+  "physicalVolumeMulti": true,
+  "mechanics": true,
+  "mechanicsNearNarrow": true,
+  "mechanicsAdaptiveMotion": true,
+  "performanceMode": true,
+  "motionPixelRatio": 0.58,
+  "provenOccludedDirectLights": {
+    "Room_FrontLeftBooks_01": [
+      "Fore sconce -1 actual warm point",
+      "Fore sconce -1 local amber timber graze",
+      "Fore sconce 1 actual warm point",
+      "Fore sconce 1 local amber timber graze"
+    ],
+    "Room_FrontRightBooks_01": [
+      "Fore sconce -1 actual warm point",
+      "Fore sconce -1 local amber timber graze",
+      "Fore sconce 1 actual warm point",
+      "Fore sconce 1 local amber timber graze"
+    ],
+    "chapter-a1-01": [
+      "Fore sconce -1 actual warm point",
+      "Fore sconce -1 local amber timber graze",
+      "Fore sconce 1 actual warm point",
+      "Fore sconce 1 local amber timber graze"
+    ],
+    "chapter-a1-02": [
+      "Fore sconce -1 actual warm point",
+      "Fore sconce -1 local amber timber graze",
+      "Fore sconce 1 actual warm point",
+      "Fore sconce 1 local amber timber graze"
+    ],
+    "chapter-a1-03": [
+      "Fore sconce -1 actual warm point",
+      "Fore sconce -1 local amber timber graze",
+      "Fore sconce 1 actual warm point",
+      "Fore sconce 1 local amber timber graze"
+    ],
+    "chapter-a1-04": [
+      "Fore sconce -1 actual warm point",
+      "Fore sconce -1 local amber timber graze",
+      "Fore sconce 1 actual warm point",
+      "Fore sconce 1 local amber timber graze"
+    ],
+    "chapter-a1-05": [
+      "Fore sconce -1 actual warm point",
+      "Fore sconce -1 local amber timber graze",
+      "Fore sconce 1 actual warm point",
+      "Fore sconce 1 local amber timber graze"
+    ],
+    "chapter-a1-ex": [
+      "Fore sconce -1 actual warm point",
+      "Fore sconce -1 local amber timber graze",
+      "Fore sconce 1 actual warm point",
+      "Fore sconce 1 local amber timber graze"
+    ],
+    "chapter-a2-01": [
+      "Fore sconce -1 actual warm point",
+      "Fore sconce -1 local amber timber graze",
+      "Fore sconce 1 actual warm point",
+      "Fore sconce 1 local amber timber graze"
+    ],
+    "chapter-a2-02": [
+      "Fore sconce -1 actual warm point",
+      "Fore sconce -1 local amber timber graze",
+      "Fore sconce 1 actual warm point",
+      "Fore sconce 1 local amber timber graze"
+    ],
+    "chapter-a2-03": [
+      "Fore sconce -1 actual warm point",
+      "Fore sconce -1 local amber timber graze",
+      "Fore sconce 1 actual warm point",
+      "Fore sconce 1 local amber timber graze"
+    ],
+    "chapter-a2-04": [
+      "Fore sconce -1 actual warm point",
+      "Fore sconce -1 local amber timber graze",
+      "Fore sconce 1 actual warm point",
+      "Fore sconce 1 local amber timber graze"
+    ],
+    "chapter-a2-05": [
+      "Fore sconce -1 actual warm point",
+      "Fore sconce -1 local amber timber graze",
+      "Fore sconce 1 actual warm point",
+      "Fore sconce 1 local amber timber graze"
+    ],
+    "chapter-a2-06": [
+      "Fore sconce -1 actual warm point",
+      "Fore sconce -1 local amber timber graze",
+      "Fore sconce 1 actual warm point",
+      "Fore sconce 1 local amber timber graze"
+    ],
+    "chapter-a2-ex": [
+      "Fore sconce -1 actual warm point",
+      "Fore sconce -1 local amber timber graze",
+      "Fore sconce 1 actual warm point",
+      "Fore sconce 1 local amber timber graze"
+    ]
+  },
+  "treeLODOptions": {
+    "farDistance": 9.5,
+    "nearDistance": 7.5,
+    "motionDistance": 6.5,
+    "blossomTriangles": 10,
+    "twigErrorMeters": 0.005
+  },
+  "expandedTrials": true
+}

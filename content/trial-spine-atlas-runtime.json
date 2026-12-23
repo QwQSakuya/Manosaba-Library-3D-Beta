@@ -1,0 +1,43 @@
+{
+  "trial": {
+    "color": {
+      "raw": "./content/trial-atlas/Trial-Spines-color-4096x2048.png",
+      "ktx": "./content/trial-atlas/Trial-Spines-color-4096x2048-uastc.ktx2"
+    },
+    "normal": {
+      "raw": "./content/trial-atlas/Trial-Spines-normal-4096x2048.png",
+      "ktx": "./content/trial-atlas/Trial-Spines-normal-4096x2048-uastc.ktx2"
+    },
+    "orm": {
+      "raw": "./content/trial-atlas/Trial-Spines-orm-4096x2048.png",
+      "ktx": "./content/trial-atlas/Trial-Spines-orm-4096x2048-uastc.ktx2"
+    }
+  },
+  "neutral": {
+    "color": {
+      "raw": "./content/trial-atlas/Archive-neutral-color-496x1008.png"
+    },
+    "normal": {
+      "raw": "./content/trial-atlas/Archive-neutral-normal-496x1008.png"
+    },
+    "orm": {
+      "raw": "./content/trial-atlas/Archive-neutral-orm-496x1008.png"
+    }
+  },
+  "sourceExactTrialAtlasSHA256": {
+    "color": "5cf5b559c30ab81e526b22bae00c8a20a74c318c2f3b002b32bb1c3791b8451a",
+    "normal": "dd4d58c1d9257ec079375afc47e089456ca61871e6dcd6311fb3c6bfdcfe7a46",
+    "orm": "bd96a5046b371b148ad0902d7f25e0c95ba1904db7aee96a10cd830813156608"
+  },
+  "atlasDimensions": [
+    4096,
+    2048
+  ],
+  "sourceNeutralCell": 13,
+  "neutralExactCropAtlasPixelBox": [
+    2568,
+    1032,
+    3064,
+    2040
+  ]
+}

@@ -1,0 +1,1508 @@
+{
+  "source": "room-meshopt.gltf",
+  "overview": "room-overview-v32-ktx.gltf",
+  "protectedExactImages": [
+    76,
+    85
+  ],
+  "actualChapterImageIndices": [
+    55,
+    56,
+    58,
+    67,
+    68,
+    69,
+    70,
+    71,
+    72,
+    73,
+    74,
+    75,
+    76,
+    77,
+    78,
+    79,
+    80,
+    81,
+    82,
+    83,
+    84,
+    85,
+    86,
+    87
+  ],
+  "allActualChapterTitleBaseImagesProtected": true,
+  "actualFullTierBeforeNearCamera": true,
+  "fullImageBytes": 156637371,
+  "overviewImageBytes": 40261995,
+  "initialImageTransferBytesSaved": 116375376,
+  "fullRGBA8MipChainEstimatedBytes": 1645456030,
+  "overviewRGBA8MipChainEstimatedBytes": 295482697,
+  "upgrade": [
+    {
+      "imageName": "walnut-aged-red-color-d3f8d5406ebd-4096-90.jpg",
+      "textureNames": [
+        "walnut-aged-red-color-d3f8d5406ebd-4096-90.jpg"
+      ],
+      "highURI": "images/old-000-walnut-aged-red-color-d3f8d5406ebd-4096-90.jpg",
+      "overviewURI": "overview-mobile/000-84810e04c002-overview.jpg",
+      "fullSHA256": "84810e04c002dffc4fdf85eb78d547ec34da2d233063218a908b1f5c5a2854b7",
+      "fullBytes": 1062681,
+      "overviewBytes": 251374,
+      "fullDimensions": [
+        2048,
+        2048
+      ],
+      "overviewDimensions": [
+        1024,
+        1024
+      ],
+      "actualKinds": [
+        "baseColorTexture",
+        "emissiveTexture"
+      ],
+      "usedByActualChapter": false,
+      "actualImageIndex": 0
+    },
+    {
+      "imageName": "aged-oak-horizontal-orm-18f980b88bec-2048-85.jpg",
+      "textureNames": [
+        "aged-oak-horizontal-orm-18f980b88bec-2048-85.jpg"
+      ],
+      "highURI": "images/old-001-aged-oak-horizontal-orm-18f980b88bec-2048-85.jpg",
+      "overviewURI": "overview-mobile/001-01087f56182c-overview.jpg",
+      "fullSHA256": "01087f56182cced8fe17fa8326c534fc1aecf186d5522b3d12938e51445d2469",
+      "fullBytes": 116377,
+      "overviewBytes": 15012,
+      "fullDimensions": [
+        2048,
+        2048
+      ],
+      "overviewDimensions": [
+        512,
+        512
+      ],
+      "actualKinds": [
+        "metallicRoughnessTexture"
+      ],
+      "usedByActualChapter": false,
+      "actualImageIndex": 1
+    },
+    {
+      "imageName": "aged-oak-horizontal-normal-4073ffd949e3-2048-89.jpg",
+      "textureNames": [
+        "aged-oak-horizontal-normal-4073ffd949e3-2048-89.jpg"
+      ],
+      "highURI": "images/old-002-aged-oak-horizontal-normal-4073ffd949e3-2048-89.jpg",
+      "overviewURI": "overview-mobile/002-126b8e3903f4-overview.jpg",
+      "fullSHA256": "126b8e3903f4d704bf1afb67440767bac34ad719a9f091c2ed9e6b97c8879da9",
+      "fullBytes": 480826,
+      "overviewBytes": 27531,
+      "fullDimensions": [
+        2048,
+        2048
+      ],
+      "overviewDimensions": [
+        512,
+        512
+      ],
+      "actualKinds": [
+        "normalTexture"
+      ],
+      "usedByActualChapter": false,
+      "actualImageIndex": 2
+    },
+    {
+      "imageName": "wall-source-crimson-damask-color-0dcf102f14d3-4096-93.jpg",
+      "textureNames": [
+        "wall-source-crimson-damask-color-0dcf102f14d3-4096-93.jpg"
+      ],
+      "highURI": "images/old-003-wall-source-crimson-damask-color-0dcf102f14d3-4096-93.jpg",
+      "overviewURI": "overview-mobile/003-4e82fd9c694b-overview.jpg",
+      "fullSHA256": "4e82fd9c694bde285d29a416265e7bc01e218026801bf9dfc4cc6cb843892b6f",
+      "fullBytes": 463816,
+      "overviewBytes": 203881,
+      "fullDimensions": [
+        1120,
+        1568
+      ],
+      "overviewDimensions": [
+        731,
+        1024
+      ],
+      "actualKinds": [
+        "baseColorTexture"
+      ],
+      "usedByActualChapter": false,
+      "actualImageIndex": 3
+    },
+    {
+      "imageName": "wall-source-crimson-damask-normal-02990d164d2e-2048-89.jpg",
+      "textureNames": [
+        "wall-source-crimson-damask-normal-02990d164d2e-2048-89.jpg"
+      ],
+      "highURI": "images/old-004-wall-source-crimson-damask-normal-02990d164d2e-2048-89.jpg",
+      "overviewURI": "overview-mobile/004-746cf7d266ca-overview.jpg",
+      "fullSHA256": "746cf7d266ca0df3b4cc06edad92c5614e2ccb7438cea505b885792085efe9d5",
+      "fullBytes": 464695,
+      "overviewBytes": 86289,
+      "fullDimensions": [
+        1120,
+        1568
+      ],
+      "overviewDimensions": [
+        366,
+        512
+      ],
+      "actualKinds": [
+        "normalTexture"
+      ],
+      "usedByActualChapter": false,
+      "actualImageIndex": 4
+    },
+    {
+      "imageName": "aged-oak-horizontal-color-bd5db065127a-4096-90.jpg",
+      "textureNames": [
+        "aged-oak-horizontal-color-bd5db065127a-4096-90.jpg"
+      ],
+      "highURI": "images/old-006-aged-oak-horizontal-color-bd5db065127a-4096-90.jpg",
+      "overviewURI": "overview-mobile/006-450caa5b02ac-overview.jpg",
+      "fullSHA256": "450caa5b02ac60e3b670da86640a1945562898bc264dea51ba775cebd8df2244",
+      "fullBytes": 1103293,
+      "overviewBytes": 251015,
+      "fullDimensions": [
+        2048,
+        2048
+      ],
+      "overviewDimensions": [
+        1024,
+        1024
+      ],
+      "actualKinds": [
+        "baseColorTexture",
+        "emissiveTexture"
+      ],
+      "usedByActualChapter": false,
+      "actualImageIndex": 6
+    },
+    {
+      "imageName": "carpet-source-orm-81159c5053ca-2048-85.jpg",
+      "textureNames": [
+        "carpet-source-orm-81159c5053ca-2048-85.jpg"
+      ],
+      "highURI": "images/old-008-carpet-source-orm-81159c5053ca-2048-85.jpg",
+      "overviewURI": "overview-mobile/008-18d7d4d93b0b-overview.jpg",
+      "fullSHA256": "18d7d4d93b0b78f9388b0cccdf5107df081bc90228d05301f3ac8e8f6588f25b",
+      "fullBytes": 779543,
+      "overviewBytes": 72159,
+      "fullDimensions": [
+        1920,
+        1920
+      ],
+      "overviewDimensions": [
+        512,
+        512
+      ],
+      "actualKinds": [
+        "metallicRoughnessTexture"
+      ],
+      "usedByActualChapter": false,
+      "actualImageIndex": 8
+    },
+    {
+      "imageName": "carpet-source-normal-b806d3b172e1-2048-89.jpg",
+      "textureNames": [
+        "carpet-source-normal-b806d3b172e1-2048-89.jpg"
+      ],
+      "highURI": "images/old-009-carpet-source-normal-b806d3b172e1-2048-89.jpg",
+      "overviewURI": "overview-mobile/009-20e62dbb7c34-overview.jpg",
+      "fullSHA256": "20e62dbb7c34208d3306178216d460b7b62c28c21bdf763da30d2a0d5fabdbba",
+      "fullBytes": 2859502,
+      "overviewBytes": 330601,
+      "fullDimensions": [
+        1920,
+        1920
+      ],
+      "overviewDimensions": [
+        512,
+        512
+      ],
+      "actualKinds": [
+        "normalTexture"
+      ],
+      "usedByActualChapter": false,
+      "actualImageIndex": 9
+    },
+    {
+      "imageName": "limestone-weathered-tone-75995cd88d7e-4096-90.jpg",
+      "textureNames": [
+        "limestone-weathered-tone-75995cd88d7e-4096-90.jpg"
+      ],
+      "highURI": "images/old-011-limestone-weathered-tone-75995cd88d7e-4096-90.jpg",
+      "overviewURI": "overview-mobile/010-21b935b27da6-overview.jpg",
+      "fullSHA256": "21b935b27da6f85782cd37e21fd48f12af0710199ed437d24ed6cecc2a84fc08",
+      "fullBytes": 766553,
+      "overviewBytes": 223160,
+      "fullDimensions": [
+        2048,
+        2048
+      ],
+      "overviewDimensions": [
+        1024,
+        1024
+      ],
+      "actualKinds": [
+        "baseColorTexture",
+        "emissiveTexture"
+      ],
+      "usedByActualChapter": false,
+      "actualImageIndex": 10
+    },
+    {
+      "imageName": "stone-source-worn-sheen-orm-12567d29b265-2048-85.jpg",
+      "textureNames": [
+        "stone-source-worn-sheen-orm-12567d29b265-2048-85.jpg"
+      ],
+      "highURI": "images/old-012-stone-source-worn-sheen-orm-12567d29b265-2048-85.jpg",
+      "overviewURI": "overview-mobile/011-2e0ef787c879-overview.jpg",
+      "fullSHA256": "2e0ef787c879e1fa027baeb99986e26e692ed628a30f45d22a57e1773a29b5a4",
+      "fullBytes": 146299,
+      "overviewBytes": 20745,
+      "fullDimensions": [
+        2048,
+        2048
+      ],
+      "overviewDimensions": [
+        512,
+        512
+      ],
+      "actualKinds": [
+        "metallicRoughnessTexture"
+      ],
+      "usedByActualChapter": false,
+      "actualImageIndex": 11
+    },
+    {
+      "imageName": "ochre-stone-authentic-mottle-normal-3bde4bebda90-2048-89.jpg",
+      "textureNames": [
+        "ochre-stone-authentic-mottle-normal-3bde4bebda90-2048-89.jpg"
+      ],
+      "highURI": "images/old-013-ochre-stone-authentic-mottle-normal-3bde4bebda90-2048-89.jpg",
+      "overviewURI": "overview-mobile/012-0ae335c32349-overview.jpg",
+      "fullSHA256": "0ae335c3234985dc6c70d4fbb8a37b642d1cacdaeece1c3f3f6821a9ce6d96b0",
+      "fullBytes": 167866,
+      "overviewBytes": 16651,
+      "fullDimensions": [
+        2048,
+        2048
+      ],
+      "overviewDimensions": [
+        512,
+        512
+      ],
+      "actualKinds": [
+        "normalTexture"
+      ],
+      "usedByActualChapter": false,
+      "actualImageIndex": 12
+    },
+    {
+      "imageName": "stone-atlas-color-b0a45c9e7689-4096-93.jpg",
+      "textureNames": [
+        "stone-atlas-color-b0a45c9e7689-4096-93.jpg"
+      ],
+      "highURI": "images/old-014-stone-atlas-color-b0a45c9e7689-4096-93.jpg",
+      "overviewURI": "overview-mobile/013-07650f643ab2-overview.jpg",
+      "fullSHA256": "07650f643ab216af6f6017e39ea25bdbf0dd4a0ed2f289d83e75b2e317080114",
+      "fullBytes": 581563,
+      "overviewBytes": 131304,
+      "fullDimensions": [
+        2048,
+        2048
+      ],
+      "overviewDimensions": [
+        1024,
+        1024
+      ],
+      "actualKinds": [
+        "baseColorTexture"
+      ],
+      "usedByActualChapter": false,
+      "actualImageIndex": 13
+    },
+    {
+      "imageName": "stone-atlas-orm-12d605d17efe-2048-85.jpg",
+      "textureNames": [
+        "stone-atlas-orm-12d605d17efe-2048-85.jpg"
+      ],
+      "highURI": "images/old-015-stone-atlas-orm-12d605d17efe-2048-85.jpg",
+      "overviewURI": "overview-mobile/014-5f6871e4b8e8-overview.jpg",
+      "fullSHA256": "5f6871e4b8e85bc1c108440392bcb94b435d6208baa19e18e70eb96a4badb5ed",
+      "fullBytes": 59842,
+      "overviewBytes": 9934,
+      "fullDimensions": [
+        2048,
+        2048
+      ],
+      "overviewDimensions": [
+        512,
+        512
+      ],
+      "actualKinds": [
+        "metallicRoughnessTexture"
+      ],
+      "usedByActualChapter": false,
+      "actualImageIndex": 14
+    },
+    {
+      "imageName": "stone-atlas-normal-1977af494f44-2048-89.jpg",
+      "textureNames": [
+        "stone-atlas-normal-1977af494f44-2048-89.jpg"
+      ],
+      "highURI": "images/old-016-stone-atlas-normal-1977af494f44-2048-89.jpg",
+      "overviewURI": "overview-mobile/015-a79ec2bbbca7-overview.jpg",
+      "fullSHA256": "a79ec2bbbca7706e21497b84a401551bfc97632728e0b08ed588bdda2ec81356",
+      "fullBytes": 147853,
+      "overviewBytes": 15570,
+      "fullDimensions": [
+        2048,
+        2048
+      ],
+      "overviewDimensions": [
+        512,
+        512
+      ],
+      "actualKinds": [
+        "normalTexture"
+      ],
+      "usedByActualChapter": false,
+      "actualImageIndex": 15
+    },
+    {
+      "imageName": "wood-color-fec8f0b9c60c-4096-90.jpg",
+      "textureNames": [
+        "wood-color-fec8f0b9c60c-4096-90.jpg"
+      ],
+      "highURI": "images/old-017-wood-color-fec8f0b9c60c-4096-90.jpg",
+      "overviewURI": "overview-mobile/016-8e19297685ef-overview.jpg",
+      "fullSHA256": "8e19297685ef01cda8f65266ea1eb5c82216b53a9c10c2d2cbf97c5cb1f8311e",
+      "fullBytes": 1138181,
+      "overviewBytes": 247970,
+      "fullDimensions": [
+        2048,
+        2048
+      ],
+      "overviewDimensions": [
+        1024,
+        1024
+      ],
+      "actualKinds": [
+        "baseColorTexture",
+        "emissiveTexture"
+      ],
+      "usedByActualChapter": false,
+      "actualImageIndex": 16
+    },
+    {
+      "imageName": "wood-orm-85283450c096-2048-85.jpg",
+      "textureNames": [
+        "wood-orm-85283450c096-2048-85.jpg"
+      ],
+      "highURI": "images/old-018-wood-orm-85283450c096-2048-85.jpg",
+      "overviewURI": "overview-mobile/017-d5a4cdc54426-overview.jpg",
+      "fullSHA256": "d5a4cdc54426a1b1e783592057510aa078fa934bd7f2ee0b0dab843baee80ae5",
+      "fullBytes": 124736,
+      "overviewBytes": 17892,
+      "fullDimensions": [
+        2048,
+        2048
+      ],
+      "overviewDimensions": [
+        512,
+        512
+      ],
+      "actualKinds": [
+        "metallicRoughnessTexture"
+      ],
+      "usedByActualChapter": false,
+      "actualImageIndex": 17
+    },
+    {
+      "imageName": "wood-normal-b9f29b6c7f6c-2048-89.jpg",
+      "textureNames": [
+        "wood-normal-b9f29b6c7f6c-2048-89.jpg"
+      ],
+      "highURI": "images/old-019-wood-normal-b9f29b6c7f6c-2048-89.jpg",
+      "overviewURI": "overview-mobile/018-0ac13514cce0-overview.jpg",
+      "fullSHA256": "0ac13514cce0f0cf29e39ea52eea6904ead6cc7f25e50bec621bcc74f3c52003",
+      "fullBytes": 290790,
+      "overviewBytes": 15382,
+      "fullDimensions": [
+        2048,
+        2048
+      ],
+      "overviewDimensions": [
+        512,
+        512
+      ],
+      "actualKinds": [
+        "normalTexture"
+      ],
+      "usedByActualChapter": false,
+      "actualImageIndex": 18
+    },
+    {
+      "imageName": "spines-color-81a4b4ccd1b0-4096-93.jpg",
+      "textureNames": [
+        "spines-color-81a4b4ccd1b0-4096-93.jpg"
+      ],
+      "highURI": "images/old-042-spines-color-81a4b4ccd1b0-4096-93.jpg",
+      "overviewURI": "overview-mobile/041-85182023e743-overview.jpg",
+      "fullSHA256": "85182023e74363b4296b7ae1871f8ccf84477ce548f32f07bd07551e60e33ae3",
+      "fullBytes": 8352729,
+      "overviewBytes": 1379555,
+      "fullDimensions": [
+        4096,
+        4096
+      ],
+      "overviewDimensions": [
+        2048,
+        2048
+      ],
+      "actualKinds": [
+        "baseColorTexture",
+        "emissiveTexture"
+      ],
+      "usedByActualChapter": false,
+      "actualImageIndex": 41
+    },
+    {
+      "imageName": "spines-orm-4490ac3fc97a-2048-85.jpg",
+      "textureNames": [
+        "spines-orm-4490ac3fc97a-2048-85.jpg"
+      ],
+      "highURI": "images/old-043-spines-orm-4490ac3fc97a-2048-85.jpg",
+      "overviewURI": "overview-mobile/042-a1c761ed2309-overview.jpg",
+      "fullSHA256": "a1c761ed2309a16bcd3acbe6bd28dcff18c003c278fa551678401c2387eccf61",
+      "fullBytes": 1243139,
+      "overviewBytes": 99085,
+      "fullDimensions": [
+        2048,
+        2048
+      ],
+      "overviewDimensions": [
+        512,
+        512
+      ],
+      "actualKinds": [
+        "metallicRoughnessTexture"
+      ],
+      "usedByActualChapter": false,
+      "actualImageIndex": 42
+    },
+    {
+      "imageName": "spines-normal-07e5a03eeb53-2048-89.jpg",
+      "textureNames": [
+        "spines-normal-07e5a03eeb53-2048-89.jpg"
+      ],
+      "highURI": "images/old-044-spines-normal-07e5a03eeb53-2048-89.jpg",
+      "overviewURI": "overview-mobile/043-4552e99fd161-overview.jpg",
+      "fullSHA256": "4552e99fd1619819ed97889058517f550656bf9fb24b89c3dfb01d424bd274e8",
+      "fullBytes": 1625454,
+      "overviewBytes": 83769,
+      "fullDimensions": [
+        2048,
+        2048
+      ],
+      "overviewDimensions": [
+        512,
+        512
+      ],
+      "actualKinds": [
+        "normalTexture"
+      ],
+      "usedByActualChapter": false,
+      "actualImageIndex": 43
+    },
+    {
+      "imageName": "bound-paper-edges-8e775a122123-4096-90.jpg",
+      "textureNames": [
+        "bound-paper-edges-8e775a122123-4096-90.jpg"
+      ],
+      "highURI": "images/old-045-bound-paper-edges-8e775a122123-4096-90.jpg",
+      "overviewURI": "overview-mobile/044-ef287d18d4e7-overview.jpg",
+      "fullSHA256": "ef287d18d4e7b251bfd3b2d2ad24a9045c99791a933ab08caac8590045a33a12",
+      "fullBytes": 299306,
+      "overviewBytes": 229029,
+      "fullDimensions": [
+        512,
+        2304
+      ],
+      "overviewDimensions": [
+        455,
+        2048
+      ],
+      "actualKinds": [
+        "baseColorTexture",
+        "emissiveTexture"
+      ],
+      "usedByActualChapter": false,
+      "actualImageIndex": 44
+    },
+    {
+      "imageName": "book-leather-orm-4b0dae3b3be1-2048-85.jpg",
+      "textureNames": [
+        "book-leather-orm-4b0dae3b3be1-2048-85.jpg"
+      ],
+      "highURI": "images/old-047-book-leather-orm-4b0dae3b3be1-2048-85.jpg",
+      "overviewURI": "overview-mobile/046-a3e51ccc62d7-overview.jpg",
+      "fullSHA256": "a3e51ccc62d74a7d49b47c663b0afe5d56d49491bce52199e94af39bf7acceef",
+      "fullBytes": 1140022,
+      "overviewBytes": 94302,
+      "fullDimensions": [
+        2048,
+        2048
+      ],
+      "overviewDimensions": [
+        512,
+        512
+      ],
+      "actualKinds": [
+        "metallicRoughnessTexture"
+      ],
+      "usedByActualChapter": false,
+      "actualImageIndex": 46
+    },
+    {
+      "imageName": "book-leather-normal-0e758209dcb1-2048-89.jpg",
+      "textureNames": [
+        "book-leather-normal-0e758209dcb1-2048-89.jpg"
+      ],
+      "highURI": "images/old-048-book-leather-normal-0e758209dcb1-2048-89.jpg",
+      "overviewURI": "overview-mobile/047-5adc07415c02-overview.jpg",
+      "fullSHA256": "5adc07415c024ad575286213533fa1176c7d85b9fd3b58aeacdcc21e30a6f8fc",
+      "fullBytes": 2255239,
+      "overviewBytes": 134388,
+      "fullDimensions": [
+        2048,
+        2048
+      ],
+      "overviewDimensions": [
+        512,
+        512
+      ],
+      "actualKinds": [
+        "normalTexture"
+      ],
+      "usedByActualChapter": false,
+      "actualImageIndex": 47
+    },
+    {
+      "imageName": "28efed76717879ea-ordinary-v27b-rich-color.jpg",
+      "textureNames": [
+        "28efed76717879ea-ordinary-v27b-rich-color.jpg"
+      ],
+      "highURI": "images/28efed76717879ea-ordinary-v27b-rich-color.jpg",
+      "overviewURI": "overview-mobile/048-28efed767178-overview.jpg",
+      "fullSHA256": "28efed76717879ea7231f10e39d89685ec9d359976488f7f68418584f24d9f22",
+      "fullBytes": 5073288,
+      "overviewBytes": 235169,
+      "fullDimensions": [
+        4096,
+        4096
+      ],
+      "overviewDimensions": [
+        1024,
+        1024
+      ],
+      "actualKinds": [
+        "baseColorTexture",
+        "emissiveTexture"
+      ],
+      "usedByActualChapter": false,
+      "actualImageIndex": 48
+    },
+    {
+      "imageName": "front-spines-orm-c969c9c9c3a4-2048-85.jpg",
+      "textureNames": [
+        "front-spines-orm-c969c9c9c3a4-2048-85.jpg"
+      ],
+      "highURI": "images/old-050-front-spines-orm-c969c9c9c3a4-2048-85.jpg",
+      "overviewURI": "overview-mobile/049-9cb53778076b-overview.jpg",
+      "fullSHA256": "9cb53778076bd91f3b952d45ea3e59a48f7491bde702362730d638c9104c9e99",
+      "fullBytes": 1100346,
+      "overviewBytes": 89834,
+      "fullDimensions": [
+        2048,
+        2048
+      ],
+      "overviewDimensions": [
+        512,
+        512
+      ],
+      "actualKinds": [
+        "metallicRoughnessTexture"
+      ],
+      "usedByActualChapter": false,
+      "actualImageIndex": 49
+    },
+    {
+      "imageName": "front-spines-normal-c4a560b4d3dc-2048-89.jpg",
+      "textureNames": [
+        "front-spines-normal-c4a560b4d3dc-2048-89.jpg"
+      ],
+      "highURI": "images/old-051-front-spines-normal-c4a560b4d3dc-2048-89.jpg",
+      "overviewURI": "overview-mobile/050-b7faf17b1357-overview.jpg",
+      "fullSHA256": "b7faf17b13574e46f7931597e224100cb8778ebc4bde7383a1aa002385ad1dc9",
+      "fullBytes": 1228931,
+      "overviewBytes": 78263,
+      "fullDimensions": [
+        2048,
+        2048
+      ],
+      "overviewDimensions": [
+        512,
+        512
+      ],
+      "actualKinds": [
+        "normalTexture"
+      ],
+      "usedByActualChapter": false,
+      "actualImageIndex": 50
+    },
+    {
+      "imageName": "indigo-linen-color-4f27829f3716-4096-90.jpg",
+      "textureNames": [
+        "indigo-linen-color-4f27829f3716-4096-90.jpg"
+      ],
+      "highURI": "images/old-052-indigo-linen-color-4f27829f3716-4096-90.jpg",
+      "overviewURI": "overview-mobile/051-e8851bf2636e-overview.jpg",
+      "fullSHA256": "e8851bf2636e4d47c9c6140c1282b5f9e558858c2ab8dd61b3aa7bb7e79305eb",
+      "fullBytes": 1052316,
+      "overviewBytes": 196487,
+      "fullDimensions": [
+        2048,
+        2052
+      ],
+      "overviewDimensions": [
+        1022,
+        1024
+      ],
+      "actualKinds": [
+        "baseColorTexture"
+      ],
+      "usedByActualChapter": false,
+      "actualImageIndex": 51
+    },
+    {
+      "imageName": "indigo-linen-orm-1d38bf10e9a9-2048-85.jpg",
+      "textureNames": [
+        "indigo-linen-orm-1d38bf10e9a9-2048-85.jpg"
+      ],
+      "highURI": "images/old-053-indigo-linen-orm-1d38bf10e9a9-2048-85.jpg",
+      "overviewURI": "overview-mobile/052-2d2b28c3fd74-overview.jpg",
+      "fullSHA256": "2d2b28c3fd744a1773f732fea840c90c91e689a948bc6e42df82b26cdf5d84ef",
+      "fullBytes": 747978,
+      "overviewBytes": 33154,
+      "fullDimensions": [
+        2044,
+        2048
+      ],
+      "overviewDimensions": [
+        511,
+        512
+      ],
+      "actualKinds": [
+        "metallicRoughnessTexture"
+      ],
+      "usedByActualChapter": false,
+      "actualImageIndex": 52
+    },
+    {
+      "imageName": "indigo-linen-normal-f2bc50da19dc-2048-89.jpg",
+      "textureNames": [
+        "indigo-linen-normal-f2bc50da19dc-2048-89.jpg"
+      ],
+      "highURI": "images/old-054-indigo-linen-normal-f2bc50da19dc-2048-89.jpg",
+      "overviewURI": "overview-mobile/053-fa6f58d1573f-overview.jpg",
+      "fullSHA256": "fa6f58d1573f6e2641950dc86096d5506bd5b2457d69e834aed97f9def539972",
+      "fullBytes": 1691326,
+      "overviewBytes": 75820,
+      "fullDimensions": [
+        2044,
+        2048
+      ],
+      "overviewDimensions": [
+        511,
+        512
+      ],
+      "actualKinds": [
+        "normalTexture"
+      ],
+      "usedByActualChapter": false,
+      "actualImageIndex": 53
+    },
+    {
+      "imageName": "desk-folio-blue-color-e2e5894a7e57-4096-90.jpg",
+      "textureNames": [
+        "desk-folio-blue-color-e2e5894a7e57-4096-90.jpg"
+      ],
+      "highURI": "images/old-055-desk-folio-blue-color-e2e5894a7e57-4096-90.jpg",
+      "overviewURI": "overview-mobile/054-72865838a113-overview.jpg",
+      "fullSHA256": "72865838a113c394718e9f7656bd51fb01bcacaaec7d1992a84e45a98b8d767b",
+      "fullBytes": 4546766,
+      "overviewBytes": 994852,
+      "fullDimensions": [
+        2048,
+        2048
+      ],
+      "overviewDimensions": [
+        1024,
+        1024
+      ],
+      "actualKinds": [
+        "baseColorTexture"
+      ],
+      "usedByActualChapter": false,
+      "actualImageIndex": 54
+    },
+    {
+      "imageName": "paper-face-191b2e2b8cc7-4096-90.jpg",
+      "textureNames": [
+        "paper-face-191b2e2b8cc7-4096-90.jpg"
+      ],
+      "highURI": "images/old-056-paper-face-191b2e2b8cc7-4096-90.jpg",
+      "overviewURI": "overview-mobile/055-fedfbff1b7dc-overview.jpg",
+      "fullSHA256": "fedfbff1b7dcb09b9c9c5dc60e5dfb9b7e21f44725b3bdf9ff025383cd87aa47",
+      "fullBytes": 357778,
+      "overviewBytes": 50694,
+      "fullDimensions": [
+        1536,
+        2304
+      ],
+      "overviewDimensions": [
+        683,
+        1024
+      ],
+      "actualKinds": [
+        "baseColorTexture"
+      ],
+      "usedByActualChapter": true,
+      "actualImageIndex": 55,
+      "highKTXURI": "ktx-v32/high-055-uastc.ktx2",
+      "exactHighFallbackURI": "images/old-056-paper-face-191b2e2b8cc7-4096-90.jpg",
+      "highCodec": "uastc"
+    },
+    {
+      "imageName": "paper-normal-3ff449e443f1-2048-89.jpg",
+      "textureNames": [
+        "paper-normal-3ff449e443f1-2048-89.jpg"
+      ],
+      "highURI": "images/old-057-paper-normal-3ff449e443f1-2048-89.jpg",
+      "overviewURI": "overview-mobile/056-9a936cbf5a4d-overview.jpg",
+      "fullSHA256": "9a936cbf5a4d52f44707a2a8453fab9ae8251a75ee93737d4e7c72cc7d649e43",
+      "fullBytes": 121469,
+      "overviewBytes": 9274,
+      "fullDimensions": [
+        1365,
+        2048
+      ],
+      "overviewDimensions": [
+        341,
+        512
+      ],
+      "actualKinds": [
+        "normalTexture"
+      ],
+      "usedByActualChapter": true,
+      "actualImageIndex": 56
+    },
+    {
+      "imageName": "desk-folio-olive-color-30ca13e77c44-4096-90.jpg",
+      "textureNames": [
+        "desk-folio-olive-color-30ca13e77c44-4096-90.jpg"
+      ],
+      "highURI": "images/old-059-desk-folio-olive-color-30ca13e77c44-4096-90.jpg",
+      "overviewURI": "overview-mobile/057-579b95c6732d-overview.jpg",
+      "fullSHA256": "579b95c6732dd65e241ff54a086571d423693da6550df4094d8fb36678cb7d47",
+      "fullBytes": 3227421,
+      "overviewBytes": 706835,
+      "fullDimensions": [
+        2048,
+        2048
+      ],
+      "overviewDimensions": [
+        1024,
+        1024
+      ],
+      "actualKinds": [
+        "baseColorTexture"
+      ],
+      "usedByActualChapter": false,
+      "actualImageIndex": 57
+    },
+    {
+      "imageName": "edge-paper-albedo-50f1480ac71f-4096-90.jpg",
+      "textureNames": [
+        "edge-paper-albedo-50f1480ac71f-4096-90.jpg"
+      ],
+      "highURI": "images/old-058-edge-paper-albedo-50f1480ac71f-4096-90.jpg",
+      "overviewURI": "overview-mobile/058-2d69c3704e59-overview.jpg",
+      "fullSHA256": "2d69c3704e5956bdf03e34cab1e4d4739a999938f614a41180bd2270e3bbe42e",
+      "fullBytes": 298376,
+      "overviewBytes": 62174,
+      "fullDimensions": [
+        512,
+        2304
+      ],
+      "overviewDimensions": [
+        228,
+        1024
+      ],
+      "actualKinds": [
+        "baseColorTexture"
+      ],
+      "usedByActualChapter": true,
+      "actualImageIndex": 58,
+      "highKTXURI": "ktx-v32/high-058-uastc.ktx2",
+      "exactHighFallbackURI": "images/old-058-edge-paper-albedo-50f1480ac71f-4096-90.jpg",
+      "highCodec": "uastc"
+    },
+    {
+      "imageName": "71c2fb7ae8c294bd-paper-right.jpg",
+      "textureNames": [
+        "71c2fb7ae8c294bd-paper-right.jpg"
+      ],
+      "highURI": "images/71c2fb7ae8c294bd-paper-right.jpg",
+      "overviewURI": "overview-mobile/059-71c2fb7ae8c2-overview.jpg",
+      "fullSHA256": "71c2fb7ae8c294bd3ba14806888af4818a1b104f607de29d663df71a910619b9",
+      "fullBytes": 901116,
+      "overviewBytes": 121915,
+      "fullDimensions": [
+        1536,
+        2304
+      ],
+      "overviewDimensions": [
+        683,
+        1024
+      ],
+      "actualKinds": [
+        "baseColorTexture"
+      ],
+      "usedByActualChapter": false,
+      "actualImageIndex": 59
+    },
+    {
+      "imageName": "0ed5e8e86a52b1b8-paper-left.jpg",
+      "textureNames": [
+        "0ed5e8e86a52b1b8-paper-left.jpg"
+      ],
+      "highURI": "images/0ed5e8e86a52b1b8-paper-left.jpg",
+      "overviewURI": "overview-mobile/060-0ed5e8e86a52-overview.jpg",
+      "fullSHA256": "0ed5e8e86a52b1b88292ea7ef207f4a3a7875ccd3a5ca267c0be295874275cbb",
+      "fullBytes": 919442,
+      "overviewBytes": 122865,
+      "fullDimensions": [
+        1536,
+        2304
+      ],
+      "overviewDimensions": [
+        683,
+        1024
+      ],
+      "actualKinds": [
+        "baseColorTexture"
+      ],
+      "usedByActualChapter": false,
+      "actualImageIndex": 60
+    },
+    {
+      "imageName": "sakura-trunk-color-d1af6f4071bf-4096-90.jpg",
+      "textureNames": [
+        "sakura-trunk-color-d1af6f4071bf-4096-90.jpg"
+      ],
+      "highURI": "images/old-062-sakura-trunk-color-d1af6f4071bf-4096-90.jpg",
+      "overviewURI": "overview-mobile/063-90c72df04123-overview.jpg",
+      "fullSHA256": "90c72df0412398ee1d41fdbfd3cc18d501c2398863b1e7361affee501e59f699",
+      "fullBytes": 1598155,
+      "overviewBytes": 333014,
+      "fullDimensions": [
+        2048,
+        2048
+      ],
+      "overviewDimensions": [
+        1024,
+        1024
+      ],
+      "actualKinds": [
+        "baseColorTexture"
+      ],
+      "usedByActualChapter": false,
+      "actualImageIndex": 63
+    },
+    {
+      "imageName": "sakura-trunk-orm-77662a9913db-2048-85.jpg",
+      "textureNames": [
+        "sakura-trunk-orm-77662a9913db-2048-85.jpg"
+      ],
+      "highURI": "images/old-063-sakura-trunk-orm-77662a9913db-2048-85.jpg",
+      "overviewURI": "overview-mobile/064-2098b6325782-overview.jpg",
+      "fullSHA256": "2098b632578229e84aa3ddb0186802f88c9bf8991297d4c84539145b95ce7614",
+      "fullBytes": 587737,
+      "overviewBytes": 46328,
+      "fullDimensions": [
+        2048,
+        2048
+      ],
+      "overviewDimensions": [
+        512,
+        512
+      ],
+      "actualKinds": [
+        "metallicRoughnessTexture"
+      ],
+      "usedByActualChapter": false,
+      "actualImageIndex": 64
+    },
+    {
+      "imageName": "sakura-trunk-normal-48726bad9a2f-2048-89.jpg",
+      "textureNames": [
+        "sakura-trunk-normal-48726bad9a2f-2048-89.jpg"
+      ],
+      "highURI": "images/old-064-sakura-trunk-normal-48726bad9a2f-2048-89.jpg",
+      "overviewURI": "overview-mobile/065-548c973fc797-overview.jpg",
+      "fullSHA256": "548c973fc7971c924d2f0533f14baebea447b91f7e00c1cf75495494ef6d862f",
+      "fullBytes": 2036423,
+      "overviewBytes": 180983,
+      "fullDimensions": [
+        2048,
+        2048
+      ],
+      "overviewDimensions": [
+        512,
+        512
+      ],
+      "actualKinds": [
+        "normalTexture"
+      ],
+      "usedByActualChapter": false,
+      "actualImageIndex": 65
+    },
+    {
+      "imageName": "c701fbac56b34ab5-bark-weathered-real-color.jpg",
+      "textureNames": [
+        "c701fbac56b34ab5-bark-weathered-real-color.jpg"
+      ],
+      "highURI": "images/c701fbac56b34ab5-bark-weathered-real-color.jpg",
+      "overviewURI": "overview-mobile/066-c701fbac56b3-overview.jpg",
+      "fullSHA256": "c701fbac56b34ab58d166f5cca707c88ba764c8df7b1c91528f53c23cfefe834",
+      "fullBytes": 2200547,
+      "overviewBytes": 378030,
+      "fullDimensions": [
+        2048,
+        2048
+      ],
+      "overviewDimensions": [
+        1024,
+        1024
+      ],
+      "actualKinds": [
+        "baseColorTexture"
+      ],
+      "usedByActualChapter": false,
+      "actualImageIndex": 66
+    },
+    {
+      "imageName": "cover-albedo-53e412912666-4096-93.jpg",
+      "textureNames": [
+        "cover-albedo-53e412912666-4096-93.jpg"
+      ],
+      "highURI": "images/old-077-cover-albedo-53e412912666-4096-93.jpg",
+      "overviewURI": "overview-mobile/067-e6a975bb9491-overview.jpg",
+      "fullSHA256": "e6a975bb9491e6c960e9ebe57406723a53d09f9484341060a37d81ed276dc738",
+      "fullBytes": 1285227,
+      "overviewBytes": 165419,
+      "fullDimensions": [
+        1536,
+        2304
+      ],
+      "overviewDimensions": [
+        683,
+        1024
+      ],
+      "actualKinds": [
+        "baseColorTexture"
+      ],
+      "usedByActualChapter": true,
+      "actualImageIndex": 67,
+      "highKTXURI": "ktx-v32/high-067-uastc.ktx2",
+      "exactHighFallbackURI": "images/old-077-cover-albedo-53e412912666-4096-93.jpg",
+      "highCodec": "uastc"
+    },
+    {
+      "imageName": "cover-orm-549a54ff32db-2048-85.jpg",
+      "textureNames": [
+        "cover-orm-549a54ff32db-2048-85.jpg"
+      ],
+      "highURI": "images/old-079-cover-orm-549a54ff32db-2048-85.jpg",
+      "overviewURI": "overview-mobile/068-744819724ee8-overview.jpg",
+      "fullSHA256": "744819724ee870b24722270abab59769a131bd597296d66b65878da65bda9e9b",
+      "fullBytes": 804710,
+      "overviewBytes": 62176,
+      "fullDimensions": [
+        1365,
+        2048
+      ],
+      "overviewDimensions": [
+        341,
+        512
+      ],
+      "actualKinds": [
+        "metallicRoughnessTexture"
+      ],
+      "usedByActualChapter": true,
+      "actualImageIndex": 68
+    },
+    {
+      "imageName": "cover-normal-9ec46a62156c-2048-89.jpg",
+      "textureNames": [
+        "cover-normal-9ec46a62156c-2048-89.jpg"
+      ],
+      "highURI": "images/old-078-cover-normal-9ec46a62156c-2048-89.jpg",
+      "overviewURI": "overview-mobile/069-6dbc682ef492-overview.jpg",
+      "fullSHA256": "6dbc682ef492ad9e484452519ce01f24f77b6dea806d873a2db36e628ccddb46",
+      "fullBytes": 1320730,
+      "overviewBytes": 75061,
+      "fullDimensions": [
+        1365,
+        2048
+      ],
+      "overviewDimensions": [
+        341,
+        512
+      ],
+      "actualKinds": [
+        "normalTexture"
+      ],
+      "usedByActualChapter": true,
+      "actualImageIndex": 69
+    },
+    {
+      "imageName": "joint-albedo-b1e2c1b61641-4096-90.jpg",
+      "textureNames": [
+        "joint-albedo-b1e2c1b61641-4096-90.jpg"
+      ],
+      "highURI": "images/old-080-joint-albedo-b1e2c1b61641-4096-90.jpg",
+      "overviewURI": "overview-mobile/070-cbe4ce6679cf-overview.jpg",
+      "fullSHA256": "cbe4ce6679cf9495f9e574c69b93fdd9c5fb726b76bef41dc8c8ed95bf482014",
+      "fullBytes": 373332,
+      "overviewBytes": 54826,
+      "fullDimensions": [
+        512,
+        2304
+      ],
+      "overviewDimensions": [
+        228,
+        1024
+      ],
+      "actualKinds": [
+        "baseColorTexture"
+      ],
+      "usedByActualChapter": true,
+      "actualImageIndex": 70,
+      "highKTXURI": "ktx-v32/high-070-uastc.ktx2",
+      "exactHighFallbackURI": "images/old-080-joint-albedo-b1e2c1b61641-4096-90.jpg",
+      "highCodec": "uastc"
+    },
+    {
+      "imageName": "joint-orm-86541326f19f-2048-85.jpg",
+      "textureNames": [
+        "joint-orm-86541326f19f-2048-85.jpg"
+      ],
+      "highURI": "images/old-082-joint-orm-86541326f19f-2048-85.jpg",
+      "overviewURI": "overview-mobile/071-96165607d24c-overview.jpg",
+      "fullSHA256": "96165607d24cfcd6b97b8e42adccd23dff7d5abcafa694bb4926ae23401ca451",
+      "fullBytes": 269764,
+      "overviewBytes": 22362,
+      "fullDimensions": [
+        455,
+        2048
+      ],
+      "overviewDimensions": [
+        114,
+        512
+      ],
+      "actualKinds": [
+        "metallicRoughnessTexture"
+      ],
+      "usedByActualChapter": true,
+      "actualImageIndex": 71
+    },
+    {
+      "imageName": "joint-normal-ac305bf85a38-2048-89.jpg",
+      "textureNames": [
+        "joint-normal-ac305bf85a38-2048-89.jpg"
+      ],
+      "highURI": "images/old-081-joint-normal-ac305bf85a38-2048-89.jpg",
+      "overviewURI": "overview-mobile/072-2b45e3db26af-overview.jpg",
+      "fullSHA256": "2b45e3db26aff8181ca4f9c89a18a1c1ea50c9e43c2e46f608bbf16cdd3ad3fd",
+      "fullBytes": 423867,
+      "overviewBytes": 29576,
+      "fullDimensions": [
+        455,
+        2048
+      ],
+      "overviewDimensions": [
+        114,
+        512
+      ],
+      "actualKinds": [
+        "normalTexture"
+      ],
+      "usedByActualChapter": true,
+      "actualImageIndex": 72
+    },
+    {
+      "imageName": "back-albedo-af5bcf2279a7-4096-90.jpg",
+      "textureNames": [
+        "back-albedo-af5bcf2279a7-4096-90.jpg"
+      ],
+      "highURI": "images/old-065-back-albedo-af5bcf2279a7-4096-90.jpg",
+      "overviewURI": "overview-mobile/073-48b9fc3db677-overview.jpg",
+      "fullSHA256": "48b9fc3db677d4c5596c411f1aafa8be2786ae34a2e4fb86014580849153d905",
+      "fullBytes": 1092432,
+      "overviewBytes": 148638,
+      "fullDimensions": [
+        1536,
+        2304
+      ],
+      "overviewDimensions": [
+        683,
+        1024
+      ],
+      "actualKinds": [
+        "baseColorTexture"
+      ],
+      "usedByActualChapter": true,
+      "actualImageIndex": 73,
+      "highKTXURI": "ktx-v32/high-073-uastc.ktx2",
+      "exactHighFallbackURI": "images/old-065-back-albedo-af5bcf2279a7-4096-90.jpg",
+      "highCodec": "uastc"
+    },
+    {
+      "imageName": "back-orm-ad81fa74df05-2048-85.jpg",
+      "textureNames": [
+        "back-orm-ad81fa74df05-2048-85.jpg"
+      ],
+      "highURI": "images/old-067-back-orm-ad81fa74df05-2048-85.jpg",
+      "overviewURI": "overview-mobile/074-1ab48364aa84-overview.jpg",
+      "fullSHA256": "1ab48364aa844ccad7b3d1aee18562a5c997b124db38f7731a7460a7f0e381a0",
+      "fullBytes": 786614,
+      "overviewBytes": 57737,
+      "fullDimensions": [
+        1365,
+        2048
+      ],
+      "overviewDimensions": [
+        341,
+        512
+      ],
+      "actualKinds": [
+        "metallicRoughnessTexture"
+      ],
+      "usedByActualChapter": true,
+      "actualImageIndex": 74
+    },
+    {
+      "imageName": "back-normal-bb7f342c327f-2048-89.jpg",
+      "textureNames": [
+        "back-normal-bb7f342c327f-2048-89.jpg"
+      ],
+      "highURI": "images/old-066-back-normal-bb7f342c327f-2048-89.jpg",
+      "overviewURI": "overview-mobile/075-a32cb5e42b85-overview.jpg",
+      "fullSHA256": "a32cb5e42b85af29ac002ac05380af3119783ece78e56fabf71f94ebaf7ae5d8",
+      "fullBytes": 1329201,
+      "overviewBytes": 74918,
+      "fullDimensions": [
+        1365,
+        2048
+      ],
+      "overviewDimensions": [
+        341,
+        512
+      ],
+      "actualKinds": [
+        "normalTexture"
+      ],
+      "usedByActualChapter": true,
+      "actualImageIndex": 75
+    },
+    {
+      "imageName": "spine-orm-5ef9772d99e0-2048-85.jpg",
+      "textureNames": [
+        "spine-orm-5ef9772d99e0-2048-85.jpg"
+      ],
+      "highURI": "images/old-085-spine-orm-5ef9772d99e0-2048-85.jpg",
+      "overviewURI": "overview-mobile/077-2ab11b9f2a1a-overview.jpg",
+      "fullSHA256": "2ab11b9f2a1a80d3904351e19e83cad0f96e5da23b48b0b41d67c3fc1f7fcd4e",
+      "fullBytes": 282520,
+      "overviewBytes": 23944,
+      "fullDimensions": [
+        455,
+        2048
+      ],
+      "overviewDimensions": [
+        114,
+        512
+      ],
+      "actualKinds": [
+        "metallicRoughnessTexture"
+      ],
+      "usedByActualChapter": true,
+      "actualImageIndex": 77
+    },
+    {
+      "imageName": "spine-normal-7915c6505e99-2048-89.jpg",
+      "textureNames": [
+        "spine-normal-7915c6505e99-2048-89.jpg"
+      ],
+      "highURI": "images/old-084-spine-normal-7915c6505e99-2048-89.jpg",
+      "overviewURI": "overview-mobile/078-08081aa23948-overview.jpg",
+      "fullSHA256": "08081aa239480030a5e1bc82fc3650f5deb7f8c382d6b96a0745a78cdc9306f9",
+      "fullBytes": 431650,
+      "overviewBytes": 29765,
+      "fullDimensions": [
+        455,
+        2048
+      ],
+      "overviewDimensions": [
+        114,
+        512
+      ],
+      "actualKinds": [
+        "normalTexture"
+      ],
+      "usedByActualChapter": true,
+      "actualImageIndex": 78
+    },
+    {
+      "imageName": "covers-color-110569e28022-4096-93.jpg",
+      "textureNames": [
+        "covers-color-110569e28022-4096-93.jpg"
+      ],
+      "highURI": "images/old-068-covers-color-110569e28022-4096-93.jpg",
+      "overviewURI": "overview-mobile/079-3e68f096ed90-overview.jpg",
+      "fullSHA256": "3e68f096ed905b4e3abe21f68aba6b6de3fc007812fa67fb26744dbbfa36005a",
+      "fullBytes": 3949500,
+      "overviewBytes": 168553,
+      "fullDimensions": [
+        4096,
+        4096
+      ],
+      "overviewDimensions": [
+        1024,
+        1024
+      ],
+      "actualKinds": [
+        "baseColorTexture"
+      ],
+      "usedByActualChapter": true,
+      "actualImageIndex": 79,
+      "highKTXURI": "ktx-v32/high-079-uastc.ktx2",
+      "exactHighFallbackURI": "images/old-068-covers-color-110569e28022-4096-93.jpg",
+      "highCodec": "uastc"
+    },
+    {
+      "imageName": "covers-orm-bb2e5df143e0-2048-85.jpg",
+      "textureNames": [
+        "covers-orm-bb2e5df143e0-2048-85.jpg"
+      ],
+      "highURI": "images/old-069-covers-orm-bb2e5df143e0-2048-85.jpg",
+      "overviewURI": "overview-mobile/080-c3554c3b98cc-overview.jpg",
+      "fullSHA256": "c3554c3b98cc566176d5251ba5b0121a811c34a73e3a788b102b39dc825ac331",
+      "fullBytes": 965470,
+      "overviewBytes": 62082,
+      "fullDimensions": [
+        2048,
+        2048
+      ],
+      "overviewDimensions": [
+        512,
+        512
+      ],
+      "actualKinds": [
+        "metallicRoughnessTexture"
+      ],
+      "usedByActualChapter": true,
+      "actualImageIndex": 80,
+      "highKTXURI": "ktx-v32/high-080-uastc.ktx2",
+      "exactHighFallbackURI": "images/old-069-covers-orm-bb2e5df143e0-2048-85.jpg",
+      "highCodec": "uastc"
+    },
+    {
+      "imageName": "covers-normal-51b078022760-2048-89.jpg",
+      "textureNames": [
+        "covers-normal-51b078022760-2048-89.jpg"
+      ],
+      "highURI": "images/old-070-covers-normal-51b078022760-2048-89.jpg",
+      "overviewURI": "overview-mobile/081-208849e9bc18-overview.jpg",
+      "fullSHA256": "208849e9bc1840f83a4917136ff5f26acb51a4886b3e58cd121b021d2bd85933",
+      "fullBytes": 1139023,
+      "overviewBytes": 44650,
+      "fullDimensions": [
+        2048,
+        2048
+      ],
+      "overviewDimensions": [
+        512,
+        512
+      ],
+      "actualKinds": [
+        "normalTexture"
+      ],
+      "usedByActualChapter": true,
+      "actualImageIndex": 81,
+      "highKTXURI": "ktx-v32/high-081-uastc.ktx2",
+      "exactHighFallbackURI": "images/old-070-covers-normal-51b078022760-2048-89.jpg",
+      "highCodec": "uastc"
+    },
+    {
+      "imageName": "covers-color-1087698a5b19-4096-93.jpg",
+      "textureNames": [
+        "covers-color-1087698a5b19-4096-93.jpg"
+      ],
+      "highURI": "images/old-071-covers-color-1087698a5b19-4096-93.jpg",
+      "overviewURI": "overview-mobile/082-d14a4976c014-overview.jpg",
+      "fullSHA256": "d14a4976c0147c7aaa88c50309d5d985a8668131d060e65f387006979bcc3bbd",
+      "fullBytes": 3902782,
+      "overviewBytes": 163005,
+      "fullDimensions": [
+        4096,
+        4096
+      ],
+      "overviewDimensions": [
+        1024,
+        1024
+      ],
+      "actualKinds": [
+        "baseColorTexture"
+      ],
+      "usedByActualChapter": true,
+      "actualImageIndex": 82,
+      "highKTXURI": "ktx-v32/high-082-uastc.ktx2",
+      "exactHighFallbackURI": "images/old-071-covers-color-1087698a5b19-4096-93.jpg",
+      "highCodec": "uastc"
+    },
+    {
+      "imageName": "covers-orm-3a254ed1a5bc-2048-85.jpg",
+      "textureNames": [
+        "covers-orm-3a254ed1a5bc-2048-85.jpg"
+      ],
+      "highURI": "images/old-072-covers-orm-3a254ed1a5bc-2048-85.jpg",
+      "overviewURI": "overview-mobile/083-839c600df5a4-overview.jpg",
+      "fullSHA256": "839c600df5a4bae67fc9ea77a40ef39f22613cdf9f5a9cfc22c38e475631a671",
+      "fullBytes": 961190,
+      "overviewBytes": 61344,
+      "fullDimensions": [
+        2048,
+        2048
+      ],
+      "overviewDimensions": [
+        512,
+        512
+      ],
+      "actualKinds": [
+        "metallicRoughnessTexture"
+      ],
+      "usedByActualChapter": true,
+      "actualImageIndex": 83,
+      "highKTXURI": "ktx-v32/high-083-uastc.ktx2",
+      "exactHighFallbackURI": "images/old-072-covers-orm-3a254ed1a5bc-2048-85.jpg",
+      "highCodec": "uastc"
+    },
+    {
+      "imageName": "covers-normal-af80c15aed55-2048-89.jpg",
+      "textureNames": [
+        "covers-normal-af80c15aed55-2048-89.jpg"
+      ],
+      "highURI": "images/old-073-covers-normal-af80c15aed55-2048-89.jpg",
+      "overviewURI": "overview-mobile/084-d82250383cda-overview.jpg",
+      "fullSHA256": "d82250383cdaabcd007ee2eb49e4caf73f635f79da3443db8cdbeb5268fc28af",
+      "fullBytes": 1119645,
+      "overviewBytes": 44092,
+      "fullDimensions": [
+        2048,
+        2048
+      ],
+      "overviewDimensions": [
+        512,
+        512
+      ],
+      "actualKinds": [
+        "normalTexture"
+      ],
+      "usedByActualChapter": true,
+      "actualImageIndex": 84,
+      "highKTXURI": "ktx-v32/high-084-uastc.ktx2",
+      "exactHighFallbackURI": "images/old-073-covers-normal-af80c15aed55-2048-89.jpg",
+      "highCodec": "uastc"
+    },
+    {
+      "imageName": "font-f605a742088db699-V30b-spines-orm.png",
+      "textureNames": [
+        "spines-orm-2ebe50332c9b-2048-85.jpg"
+      ],
+      "highURI": "images/font-f605a742088db699-V30b-spines-orm.png",
+      "overviewURI": "overview-mobile/086-f605a742088d-overview.jpg",
+      "fullSHA256": "f605a742088db699d0be7e66d4df0ce6c8fcb60de031951f5b858847c2bd3b93",
+      "fullBytes": 24330570,
+      "overviewBytes": 106697,
+      "fullDimensions": [
+        4096,
+        4096
+      ],
+      "overviewDimensions": [
+        512,
+        512
+      ],
+      "actualKinds": [
+        "metallicRoughnessTexture"
+      ],
+      "usedByActualChapter": true,
+      "actualImageIndex": 86,
+      "highKTXURI": "ktx-v32/high-086-uastc.ktx2",
+      "exactHighFallbackURI": "images/font-f605a742088db699-V30b-spines-orm.png",
+      "highCodec": "uastc"
+    },
+    {
+      "imageName": "font-ad4127a5c08f4685-V30b-spines-normal.png",
+      "textureNames": [
+        "spines-normal-280cc085b716-2048-89.jpg"
+      ],
+      "highURI": "images/font-ad4127a5c08f4685-V30b-spines-normal.png",
+      "overviewURI": "overview-mobile/087-ad4127a5c08f-overview.jpg",
+      "fullSHA256": "ad4127a5c08f46850d91f303b81826c27c1a3bdb8755588e48413adfe5ac00f3",
+      "fullBytes": 27405071,
+      "overviewBytes": 90508,
+      "fullDimensions": [
+        4096,
+        4096
+      ],
+      "overviewDimensions": [
+        512,
+        512
+      ],
+      "actualKinds": [
+        "normalTexture"
+      ],
+      "usedByActualChapter": true,
+      "actualImageIndex": 87,
+      "highKTXURI": "ktx-v32/high-087-uastc.ktx2",
+      "exactHighFallbackURI": "images/font-ad4127a5c08f4685-V30b-spines-normal.png",
+      "highCodec": "uastc"
+    }
+  ],
+  "overviewKtxImageCount": 16,
+  "highKtxImageCount": 13,
+  "exactHighFallbackPreserved": true
+}

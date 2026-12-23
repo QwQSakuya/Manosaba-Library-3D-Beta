@@ -1,0 +1,897 @@
+{
+  "version": 1,
+  "baseURL": "https://qwqsakuya.github.io/Manosaba-Library/",
+  "routes": {
+    "act01-ch01": {
+      "title": "一周目 · 第一案",
+      "act": "act01",
+      "chapter": "01",
+      "node": "0101Adv02",
+      "line": "0101Adv02_Ema001",
+      "progressRequired": 1,
+      "readerURL": "https://qwqsakuya.github.io/Manosaba-Library/#story/act01/0101Adv02/read/0101Adv02_Ema001/timeline",
+      "timelineURL": "https://qwqsakuya.github.io/Manosaba-Library/#story/act01/0101Adv02/timeline",
+      "preview": {
+        "type": "scripted-playback",
+        "sceneTitle": "噩梦初醒",
+        "node": "0101Adv02",
+        "sceneImage": "content/preview-assets/Still_490_001.webp",
+        "captions": [
+          {
+            "cursor": 0,
+            "label": "0101Adv02_Ema001",
+            "speaker": "Ema",
+            "text": "——不对！",
+            "image": null,
+            "duration": 1.550375,
+            "audio": "content/preview-assets/0101Adv02_Ema001.ogg"
+          },
+          {
+            "cursor": 1,
+            "label": "0101Adv02_Narrative001",
+            "speaker": "Narrative",
+            "text": "樱羽艾玛大喊着，爬起身来。",
+            "image": "content/preview-assets/Still_490_001.webp",
+            "duration": 2.0
+          },
+          {
+            "cursor": 2,
+            "label": "0101Adv02_Narrative002",
+            "speaker": "Narrative",
+            "text": "大概是因为做了噩梦，她的呼吸相当紊乱，\n而且满身都是汗水。",
+            "image": "content/preview-assets/Still_490_001.webp",
+            "duration": 3.465
+          },
+          {
+            "cursor": 3,
+            "label": "0101Adv02_Narrative003",
+            "speaker": "Narrative",
+            "text": "原来是做梦。她才刚安下心来——\n眼前的光景就逐渐清晰了起来。",
+            "image": "content/preview-assets/Still_490_001.webp",
+            "duration": 3.57
+          },
+          {
+            "cursor": 4,
+            "label": "0101Adv02_Ema002",
+            "speaker": "Ema",
+            "text": "咦，怎么回事，这里是……？",
+            "image": "content/preview-assets/Still_490_001.webp",
+            "duration": 2.0
+          },
+          {
+            "cursor": 5,
+            "label": "0101Adv02_Narrative004",
+            "speaker": "Narrative",
+            "text": "醒来的艾玛发现，这里不是她自己的房间。\n这是张做工粗糙的双层床，她睡在了这里的下铺。",
+            "image": "content/preview-assets/Still_490_001.webp",
+            "duration": 4.83
+          }
+        ],
+        "assets": [
+          {
+            "url": "content/preview-assets/Still_490_001.webp",
+            "sourceURL": "https://raw.githubusercontent.com/QwQSakuya/Manosaba-Library/main/assets/cg/stills/Still_490_001.webp",
+            "sha256": "edffa9abaf62c72429bd14037773bcaa659af000509088a50abf65ce74a9c828",
+            "bytes": 543382
+          },
+          {
+            "url": "content/preview-assets/Background_001_001.webp",
+            "sourceURL": "https://raw.githubusercontent.com/QwQSakuya/Manosaba-Library/main/assets/cg/background/Background_001_001.webp",
+            "sha256": "f6f062d1c20b88324a3413add018fcbcedde563a0d645fa669e20d123be00953",
+            "bytes": 1232058
+          },
+          {
+            "url": "content/preview-assets/0101Adv02_Ema001.ogg",
+            "sourceURL": "https://raw.githubusercontent.com/QwQSakuya/Manosaba-Library/main/assets/audio/voice/Act01_Chapter01/0101Adv02_Ema001.ogg",
+            "sha256": "51ec2127c534e55be513d254b08b23e07e2e347c1bbf876f2d09cd16f04635cb",
+            "bytes": 40529
+          }
+        ],
+        "sourceJSON": "https://qwqsakuya.github.io/Manosaba-Library/story/act01/01.json",
+        "sourceMediaJSON": "https://qwqsakuya.github.io/Manosaba-Library/story/act01/01.media.json",
+        "events": [
+          {
+            "order": 0,
+            "line": 1,
+            "cursor": 0,
+            "after": null,
+            "before": "0101Adv02_Ema001",
+            "op": "Gosub",
+            "ref": "System/System_Subroutine.BeginAdv"
+          },
+          {
+            "order": 1,
+            "line": 11,
+            "cursor": 1,
+            "after": "0101Adv02_Ema001",
+            "before": "0101Adv02_Narrative001",
+            "op": "PlaySfxModified",
+            "ref": [
+              "Sfx_1"
+            ],
+            "channel": "sfx",
+            "files": [
+              "web/assets/audio/sfx/Scenario/Sfx_Scenario_001 Wake up.ogg"
+            ]
+          },
+          {
+            "order": 2,
+            "line": 12,
+            "cursor": 1,
+            "after": "0101Adv02_Ema001",
+            "before": "0101Adv02_Narrative001",
+            "op": "Still",
+            "ref": "Still_490_001",
+            "channel": "still"
+          },
+          {
+            "order": 3,
+            "line": 14,
+            "cursor": 1,
+            "after": "0101Adv02_Ema001",
+            "before": "0101Adv02_Narrative001",
+            "op": "Overlay",
+            "ref": "#000000"
+          },
+          {
+            "order": 4,
+            "line": 23,
+            "cursor": 4,
+            "after": "0101Adv02_Narrative003",
+            "before": "0101Adv02_Ema002",
+            "op": "PlayBgm",
+            "ref": [
+              "Bgm_21_1"
+            ],
+            "channel": "music",
+            "files": [
+              "Assets/#WitchTrials/Audio/BGM/Common/Bgm_021_001_Loop.ogg"
+            ]
+          },
+          {
+            "order": 5,
+            "line": 27,
+            "cursor": 5,
+            "after": "0101Adv02_Ema002",
+            "before": "0101Adv02_Narrative004",
+            "op": "Still",
+            "ref": "Still_490_001",
+            "channel": "still"
+          }
+        ],
+        "spoilerGate": 1,
+        "kind": "scene",
+        "segments": [
+          {
+            "durationMs": 1550,
+            "background": null,
+            "speaker": "Ema",
+            "text": "——不对！",
+            "cursor": 0,
+            "label": "0101Adv02_Ema001",
+            "voice": "content/preview-assets/0101Adv02_Ema001.ogg"
+          },
+          {
+            "durationMs": 2000,
+            "background": "content/preview-assets/Still_490_001.webp",
+            "speaker": "Narrative",
+            "text": "樱羽艾玛大喊着，爬起身来。",
+            "cursor": 1,
+            "label": "0101Adv02_Narrative001"
+          },
+          {
+            "durationMs": 3465,
+            "background": "content/preview-assets/Still_490_001.webp",
+            "speaker": "Narrative",
+            "text": "大概是因为做了噩梦，她的呼吸相当紊乱，\n而且满身都是汗水。",
+            "cursor": 2,
+            "label": "0101Adv02_Narrative002"
+          },
+          {
+            "durationMs": 3570,
+            "background": "content/preview-assets/Still_490_001.webp",
+            "speaker": "Narrative",
+            "text": "原来是做梦。她才刚安下心来——\n眼前的光景就逐渐清晰了起来。",
+            "cursor": 3,
+            "label": "0101Adv02_Narrative003"
+          },
+          {
+            "durationMs": 2000,
+            "background": "content/preview-assets/Still_490_001.webp",
+            "speaker": "Ema",
+            "text": "咦，怎么回事，这里是……？",
+            "cursor": 4,
+            "label": "0101Adv02_Ema002"
+          },
+          {
+            "durationMs": 4830,
+            "background": "content/preview-assets/Still_490_001.webp",
+            "speaker": "Narrative",
+            "text": "醒来的艾玛发现，这里不是她自己的房间。\n这是张做工粗糙的双层床，她睡在了这里的下铺。",
+            "cursor": 5,
+            "label": "0101Adv02_Narrative004"
+          }
+        ],
+        "audioStatus": "First line actual Ema001 voice recovered. Ema002 local asset not available; remaining speech is timed captions. Source BGM and wake-up SFX verified as cues only, not bundled."
+      },
+      "source": "https://qwqsakuya.github.io/Manosaba-Library/story/act01/01.json",
+      "previewStatus": "verified local, authentic six-line original scene excerpt"
+    },
+    "act01-ch02": {
+      "title": "一周目 · 第二案",
+      "act": "act01",
+      "chapter": "02",
+      "node": "0102Adv01",
+      "line": "Toast_102",
+      "progressRequired": 2,
+      "readerURL": "https://qwqsakuya.github.io/Manosaba-Library/#story/act01/0102Adv01/read/Toast_102/timeline",
+      "timelineURL": "https://qwqsakuya.github.io/Manosaba-Library/#story/act01/0102Adv01/timeline",
+      "preview": {
+        "kind": "scene",
+        "segments": [
+          {
+            "durationMs": 2000,
+            "background": "content/preview-assets/Still_120_001.webp",
+            "speaker": "Narrative",
+            "text": "第２章",
+            "cursor": 0,
+            "label": "Toast_102"
+          },
+          {
+            "durationMs": 2000,
+            "background": "content/preview-assets/Still_120_001.webp",
+            "speaker": "Narrative",
+            "text": "典狱长被击倒在地上，\n彻底没了动静。",
+            "cursor": 1,
+            "label": "0102Adv01_Narrative001"
+          },
+          {
+            "durationMs": 3850,
+            "background": "content/preview-assets/Still_120_001.webp",
+            "speaker": "Narrative",
+            "text": "这群身为预备魔女的少女们屏住呼吸，\n目不转睛地凝视着端枪的黑部奈叶香。",
+            "cursor": 2,
+            "label": "0102Adv01_Narrative002"
+          },
+          {
+            "durationMs": 2733,
+            "background": "content/preview-assets/Still_120_001.webp",
+            "speaker": "Ema",
+            "text": "奈叶香，你在说什么……",
+            "cursor": 3,
+            "label": "0102Adv01_Ema001",
+            "voice": "content/preview-assets/0102Adv01_Ema001.ogg"
+          }
+        ],
+        "node": "0102Adv01",
+        "sceneImage": "content/preview-assets/Still_120_001.webp",
+        "sourceJSON": "https://qwqsakuya.github.io/Manosaba-Library/story/act01/02.json",
+        "sourceMediaJSON": "https://qwqsakuya.github.io/Manosaba-Library/story/act01/02.media.json",
+        "assets": [
+          {
+            "url": "content/preview-assets/Still_120_001.webp",
+            "sourceURL": "https://raw.githubusercontent.com/QwQSakuya/Manosaba-Library/main/assets/cg/stills/Still_120_001.webp",
+            "sha256": "e967c634c2836507a095d7c0b61d56b88861cf085f2e949a3b2928bfcd1bfe60",
+            "bytes": 2081992
+          },
+          {
+            "url": "content/preview-assets/0102Adv01_Ema001.ogg",
+            "sourceURL": "https://raw.githubusercontent.com/QwQSakuya/Manosaba-Library/main/assets/audio/voice/Act01_Chapter02/0102Adv01_Ema001.ogg",
+            "sha256": "0ea9a2b77fde9a87b27ce97a07d46f53d497dd57a656fd0d5d059b832f8ebcf7",
+            "bytes": 87880,
+            "duration": 2.733083
+          }
+        ],
+        "spoilerGate": 2
+      },
+      "source": "https://qwqsakuya.github.io/Manosaba-Library/story/act01/02.json",
+      "previewStatus": "verified local authorized script excerpt; spoiler-gated"
+    },
+    "act01-ch03": {
+      "title": "一周目 · 第三案",
+      "act": "act01",
+      "chapter": "03",
+      "node": "0103Adv01",
+      "line": "Toast_103",
+      "progressRequired": 3,
+      "readerURL": "https://qwqsakuya.github.io/Manosaba-Library/#story/act01/0103Adv01/read/Toast_103/timeline",
+      "timelineURL": "https://qwqsakuya.github.io/Manosaba-Library/#story/act01/0103Adv01/timeline",
+      "preview": {
+        "kind": "scene",
+        "segments": [
+          {
+            "durationMs": 2000,
+            "background": "content/preview-assets/Background_005_002.webp",
+            "speaker": "Narrative",
+            "text": "第３章",
+            "cursor": 0,
+            "label": "Toast_103"
+          },
+          {
+            "durationMs": 2000,
+            "background": "content/preview-assets/Background_005_002.webp",
+            "speaker": "Narrative",
+            "text": "——审判结束的第二天。",
+            "cursor": 1,
+            "label": "0103Adv01_Narrative001"
+          },
+          {
+            "durationMs": 2860,
+            "background": "content/preview-assets/Background_005_002.webp",
+            "speaker": "Narrative",
+            "text": "艾玛在早餐后的放风时间里，\n将少女们召集到了会客厅。",
+            "cursor": 2,
+            "label": "0103Adv01_Narrative002"
+          },
+          {
+            "durationMs": 3520,
+            "background": "content/preview-assets/Background_005_002.webp",
+            "speaker": "Narrative",
+            "text": "存活的成员还剩：\n艾玛、雪莉、汉娜、梅露露、玛格、可可、亚里沙。",
+            "cursor": 3,
+            "label": "0103Adv01_Narrative003"
+          }
+        ],
+        "node": "0103Adv01",
+        "sceneImage": "content/preview-assets/Background_005_002.webp",
+        "sourceJSON": "https://qwqsakuya.github.io/Manosaba-Library/story/act01/03.json",
+        "sourceMediaJSON": "https://qwqsakuya.github.io/Manosaba-Library/story/act01/03.media.json",
+        "assets": [
+          {
+            "url": "content/preview-assets/Background_005_002.webp",
+            "sourceURL": "https://raw.githubusercontent.com/QwQSakuya/Manosaba-Library/main/assets/cg/background/Background_005_002.webp",
+            "sha256": "d4049a185ffe44dd98800532b8223f47e76555f22c1376aefea65edeb02b3094",
+            "bytes": 383078
+          }
+        ],
+        "spoilerGate": 3
+      },
+      "source": "https://qwqsakuya.github.io/Manosaba-Library/story/act01/03.json",
+      "previewStatus": "verified local authorized script excerpt; spoiler-gated"
+    },
+    "act01-ch04": {
+      "title": "一周目 · 第四案",
+      "act": "act01",
+      "chapter": "04",
+      "node": "0104Adv01",
+      "line": "Toast_104",
+      "progressRequired": 4,
+      "readerURL": "https://qwqsakuya.github.io/Manosaba-Library/#story/act01/0104Adv01/read/Toast_104/timeline",
+      "timelineURL": "https://qwqsakuya.github.io/Manosaba-Library/#story/act01/0104Adv01/timeline",
+      "preview": {
+        "kind": "scene",
+        "segments": [
+          {
+            "durationMs": 2000,
+            "background": "content/preview-assets/Background_005_002.webp",
+            "speaker": "Narrative",
+            "text": "第４章",
+            "cursor": 0,
+            "label": "Toast_104"
+          },
+          {
+            "durationMs": 2000,
+            "background": "content/preview-assets/Background_005_002.webp",
+            "speaker": "Narrative",
+            "text": "从那以后不知又过了多少天……",
+            "cursor": 1,
+            "label": "0104Adv01_Narrative001"
+          },
+          {
+            "durationMs": 2420,
+            "background": "content/preview-assets/Background_006_001.webp",
+            "speaker": "Narrative",
+            "text": "到点了吃饭，吃完洗澡，然后盖上毛毯躺下睡觉。",
+            "cursor": 2,
+            "label": "0104Adv01_Narrative002"
+          },
+          {
+            "durationMs": 3190,
+            "background": "content/preview-assets/Background_006_001.webp",
+            "speaker": "Narrative",
+            "text": "这群少女犹如机器一般，\n麻木地遵守着规定，浑浑噩噩地度日。",
+            "cursor": 3,
+            "label": "0104Adv01_Narrative003"
+          }
+        ],
+        "node": "0104Adv01",
+        "sceneImage": "content/preview-assets/Background_005_002.webp",
+        "sourceJSON": "https://qwqsakuya.github.io/Manosaba-Library/story/act01/04.json",
+        "sourceMediaJSON": "https://qwqsakuya.github.io/Manosaba-Library/story/act01/04.media.json",
+        "assets": [
+          {
+            "url": "content/preview-assets/Background_005_002.webp",
+            "sourceURL": "https://raw.githubusercontent.com/QwQSakuya/Manosaba-Library/main/assets/cg/background/Background_005_002.webp",
+            "sha256": "d4049a185ffe44dd98800532b8223f47e76555f22c1376aefea65edeb02b3094",
+            "bytes": 383078
+          },
+          {
+            "url": "content/preview-assets/Background_006_001.webp",
+            "sourceURL": "https://raw.githubusercontent.com/QwQSakuya/Manosaba-Library/main/assets/cg/background/Background_006_001.webp",
+            "sha256": "005b0eefb0aba759c2d26099dc72da5f20e45f60662bf384835ae2f456b5d901",
+            "bytes": 361812
+          }
+        ],
+        "spoilerGate": 4
+      },
+      "source": "https://qwqsakuya.github.io/Manosaba-Library/story/act01/04.json",
+      "previewStatus": "verified local authorized script excerpt; spoiler-gated"
+    },
+    "act01-ch05": {
+      "title": "一周目 · 第五案",
+      "act": "act01",
+      "chapter": "05",
+      "node": "0105Adv01",
+      "line": "Toast_105",
+      "progressRequired": 5,
+      "readerURL": "https://qwqsakuya.github.io/Manosaba-Library/#story/act01/0105Adv01/read/Toast_105/timeline",
+      "timelineURL": "https://qwqsakuya.github.io/Manosaba-Library/#story/act01/0105Adv01/timeline",
+      "preview": {
+        "kind": "scene",
+        "segments": [
+          {
+            "durationMs": 2000,
+            "background": "content/preview-assets/Background_009_001.webp",
+            "speaker": "Narrative",
+            "text": "第５章",
+            "cursor": 0,
+            "label": "Toast_105"
+          },
+          {
+            "durationMs": 2000,
+            "background": "content/preview-assets/Background_009_001.webp",
+            "speaker": "Narrative",
+            "text": "走出审判庭，\n艾玛长长地舒了一口气。",
+            "cursor": 1,
+            "label": "0105Adv01_Narrative001"
+          },
+          {
+            "durationMs": 2000,
+            "background": "content/preview-assets/Background_009_001.webp",
+            "speaker": "Narrative",
+            "text": "身旁的可可一脸沮丧。",
+            "cursor": 2,
+            "label": "0105Adv01_Narrative002"
+          },
+          {
+            "durationMs": 6264,
+            "background": "content/preview-assets/Background_009_001.webp",
+            "speaker": "Coco",
+            "text": "吓死人了……搞不懂奈叶香怎么就死了，\n还出现在那里……",
+            "cursor": 3,
+            "label": "0105Adv01_Coco001",
+            "voice": "content/preview-assets/0105Adv01_Coco001.ogg"
+          }
+        ],
+        "node": "0105Adv01",
+        "sceneImage": "content/preview-assets/Background_009_001.webp",
+        "sourceJSON": "https://qwqsakuya.github.io/Manosaba-Library/story/act01/05.json",
+        "sourceMediaJSON": "https://qwqsakuya.github.io/Manosaba-Library/story/act01/05.media.json",
+        "assets": [
+          {
+            "url": "content/preview-assets/Background_009_001.webp",
+            "sourceURL": "https://raw.githubusercontent.com/QwQSakuya/Manosaba-Library/main/assets/cg/background/Background_009_001.webp",
+            "sha256": "f0c56aec77f0910b7acf7ad9496116b608bcbf8544366f016a830867d2b1f6db",
+            "bytes": 566456
+          },
+          {
+            "url": "content/preview-assets/0105Adv01_Coco001.ogg",
+            "sourceURL": "https://raw.githubusercontent.com/QwQSakuya/Manosaba-Library/main/assets/audio/voice/Act01_Chapter05/0105Adv01_Coco001.ogg",
+            "sha256": "915a30405722b672dd64063dd6262179d646595caa137062f15be465741fe040",
+            "bytes": 298035,
+            "duration": 6.264021
+          }
+        ],
+        "spoilerGate": 5
+      },
+      "source": "https://qwqsakuya.github.io/Manosaba-Library/story/act01/05.json",
+      "previewStatus": "verified local authorized script excerpt; spoiler-gated"
+    },
+    "act01-chex": {
+      "title": "一周目 · 共通坏结局",
+      "act": "act01",
+      "chapter": "common",
+      "node": "CommonBad01",
+      "line": "CommonBad01_Narrative001",
+      "progressRequired": 12,
+      "readerURL": "https://qwqsakuya.github.io/Manosaba-Library/#story/act01/CommonBad01/read/CommonBad01_Narrative001/timeline",
+      "timelineURL": "https://qwqsakuya.github.io/Manosaba-Library/#story/act01/CommonBad01/timeline",
+      "preview": null,
+      "source": "https://qwqsakuya.github.io/Manosaba-Library/story/act01/common.json",
+      "previewStatus": "locked extras: verified reader route; no autoplay excerpt packaged"
+    },
+    "act02-ch01": {
+      "title": "二周目 · 第一案",
+      "act": "act02",
+      "chapter": "01",
+      "node": "0201Adv01",
+      "line": "0201Adv01_Unknown001",
+      "progressRequired": 6,
+      "readerURL": "https://qwqsakuya.github.io/Manosaba-Library/#story/act02/0201Adv01/read/0201Adv01_Unknown001/timeline",
+      "timelineURL": "https://qwqsakuya.github.io/Manosaba-Library/#story/act02/0201Adv01/timeline",
+      "preview": {
+        "kind": "scene",
+        "segments": [
+          {
+            "durationMs": 3350,
+            "background": "content/preview-assets/Background_034_001.webp",
+            "speaker": "Unknown",
+            "text": "呜呜……呜呜呜……！",
+            "cursor": 0,
+            "label": "0201Adv01_Unknown001",
+            "voice": "content/preview-assets/0201Adv01_Unknown001.ogg"
+          },
+          {
+            "durationMs": 2420,
+            "background": "content/preview-assets/Background_034_001.webp",
+            "speaker": "Unknown",
+            "text": "拜托了……有没有人……\n有人可以帮帮忙吗……",
+            "cursor": 1,
+            "label": "0201Adv01_Unknown002"
+          },
+          {
+            "durationMs": 2000,
+            "background": "content/preview-assets/Background_034_001.webp",
+            "speaker": "Unknown",
+            "text": "救救她吧——！",
+            "cursor": 2,
+            "label": "0201Adv01_Unknown003"
+          }
+        ],
+        "node": "0201Adv01",
+        "sceneImage": "content/preview-assets/Background_034_001.webp",
+        "sourceJSON": "https://qwqsakuya.github.io/Manosaba-Library/story/act02/01.json",
+        "sourceMediaJSON": "https://qwqsakuya.github.io/Manosaba-Library/story/act02/01.media.json",
+        "assets": [
+          {
+            "url": "content/preview-assets/Background_034_001.webp",
+            "sourceURL": "https://raw.githubusercontent.com/QwQSakuya/Manosaba-Library/main/assets/cg/background/Background_034_001.webp",
+            "sha256": "78d216188d4a7e41eb336b563e85d9420e42e95576ad8a6de86601c0d096eb4f",
+            "bytes": 603216
+          },
+          {
+            "url": "content/preview-assets/0201Adv01_Unknown001.ogg",
+            "sourceURL": "https://raw.githubusercontent.com/QwQSakuya/Manosaba-Library/main/assets/audio/voice/Act02_Chapter01/0201Adv01_Unknown001.ogg",
+            "sha256": "fa61cbf3c5af1912ef18409c3bd13c0defc83bb47cfcf2c4547478723df9ef67",
+            "bytes": 103837,
+            "duration": 3.34975
+          }
+        ],
+        "spoilerGate": 6
+      },
+      "source": "https://qwqsakuya.github.io/Manosaba-Library/story/act02/01.json",
+      "previewStatus": "verified local authorized script excerpt; spoiler-gated"
+    },
+    "act02-ch02": {
+      "title": "二周目 · 第二案",
+      "act": "act02",
+      "chapter": "02",
+      "node": "0202Adv01",
+      "line": "Toast_107",
+      "progressRequired": 7,
+      "readerURL": "https://qwqsakuya.github.io/Manosaba-Library/#story/act02/0202Adv01/read/Toast_107/timeline",
+      "timelineURL": "https://qwqsakuya.github.io/Manosaba-Library/#story/act02/0202Adv01/timeline",
+      "preview": {
+        "kind": "scene",
+        "segments": [
+          {
+            "durationMs": 2000,
+            "background": "content/preview-assets/Background_006_001.webp",
+            "speaker": "Narrative",
+            "text": "第２部　第２章",
+            "cursor": 0,
+            "label": "Toast_107"
+          },
+          {
+            "durationMs": 2000,
+            "background": "content/preview-assets/Background_006_001.webp",
+            "speaker": "Narrative",
+            "text": "自从玛格被处刑后过了几天——",
+            "cursor": 1,
+            "label": "0202Adv01_Narrative001"
+          },
+          {
+            "durationMs": 2640,
+            "background": "content/preview-assets/Background_006_001.webp",
+            "speaker": "Narrative",
+            "text": "早上，我来到食堂吃早餐。\n其他少女也都在食堂里。",
+            "cursor": 2,
+            "label": "0202Adv01_Narrative002"
+          },
+          {
+            "durationMs": 2000,
+            "background": "content/preview-assets/Background_006_001.webp",
+            "speaker": "Narrative",
+            "text": "艾玛自然也在其中——",
+            "cursor": 3,
+            "label": "0202Adv01_Narrative003"
+          }
+        ],
+        "node": "0202Adv01",
+        "sceneImage": "content/preview-assets/Background_006_001.webp",
+        "sourceJSON": "https://qwqsakuya.github.io/Manosaba-Library/story/act02/02.json",
+        "sourceMediaJSON": "https://qwqsakuya.github.io/Manosaba-Library/story/act02/02.media.json",
+        "assets": [
+          {
+            "url": "content/preview-assets/Background_006_001.webp",
+            "sourceURL": "https://raw.githubusercontent.com/QwQSakuya/Manosaba-Library/main/assets/cg/background/Background_006_001.webp",
+            "sha256": "005b0eefb0aba759c2d26099dc72da5f20e45f60662bf384835ae2f456b5d901",
+            "bytes": 361812
+          }
+        ],
+        "spoilerGate": 7
+      },
+      "source": "https://qwqsakuya.github.io/Manosaba-Library/story/act02/02.json",
+      "previewStatus": "verified local authorized script excerpt; spoiler-gated"
+    },
+    "act02-ch03": {
+      "title": "二周目 · 第三案",
+      "act": "act02",
+      "chapter": "03",
+      "node": "0203Adv01",
+      "line": "Toast_108",
+      "progressRequired": 8,
+      "readerURL": "https://qwqsakuya.github.io/Manosaba-Library/#story/act02/0203Adv01/read/Toast_108/timeline",
+      "timelineURL": "https://qwqsakuya.github.io/Manosaba-Library/#story/act02/0203Adv01/timeline",
+      "preview": {
+        "kind": "scene",
+        "segments": [
+          {
+            "durationMs": 2000,
+            "background": "content/preview-assets/Background_026_001.webp",
+            "speaker": "Narrative",
+            "text": "第２部　第３章",
+            "cursor": 0,
+            "label": "Toast_108"
+          },
+          {
+            "durationMs": 2000,
+            "background": "content/preview-assets/Background_026_001.webp",
+            "speaker": "Narrative",
+            "text": "那一天，我独自来到冷冻室。",
+            "cursor": 1,
+            "label": "0203Adv01_Narrative001"
+          },
+          {
+            "durationMs": 3960,
+            "background": "content/preview-assets/Background_026_001.webp",
+            "speaker": "Narrative",
+            "text": "这几天我东奔西走，循着奈叶香托付给我的情报，\n重新对监牢进行了一番调查。",
+            "cursor": 2,
+            "label": "0203Adv01_Narrative002"
+          },
+          {
+            "durationMs": 3080,
+            "background": "content/preview-assets/Background_026_001.webp",
+            "speaker": "Narrative",
+            "text": "为的就是找出关于这一切的罪魁祸首——\n【大魔女】的线索。",
+            "cursor": 3,
+            "label": "0203Adv01_Narrative003"
+          }
+        ],
+        "node": "0203Adv01",
+        "sceneImage": "content/preview-assets/Background_026_001.webp",
+        "sourceJSON": "https://qwqsakuya.github.io/Manosaba-Library/story/act02/03.json",
+        "sourceMediaJSON": "https://qwqsakuya.github.io/Manosaba-Library/story/act02/03.media.json",
+        "assets": [
+          {
+            "url": "content/preview-assets/Background_026_001.webp",
+            "sourceURL": "https://raw.githubusercontent.com/QwQSakuya/Manosaba-Library/main/assets/cg/background/Background_026_001.webp",
+            "sha256": "cc37fe3e42d922ba53d1ce51dc0d161bf91a2f55ec2b32296ad936de134049c1",
+            "bytes": 191696
+          }
+        ],
+        "spoilerGate": 8
+      },
+      "source": "https://qwqsakuya.github.io/Manosaba-Library/story/act02/03.json",
+      "previewStatus": "verified local authorized script excerpt; spoiler-gated"
+    },
+    "act02-ch04": {
+      "title": "二周目 · 第四案",
+      "act": "act02",
+      "chapter": "04",
+      "node": "0204Adv01",
+      "line": "Toast_109",
+      "progressRequired": 9,
+      "readerURL": "https://qwqsakuya.github.io/Manosaba-Library/#story/act02/0204Adv01/read/Toast_109/timeline",
+      "timelineURL": "https://qwqsakuya.github.io/Manosaba-Library/#story/act02/0204Adv01/timeline",
+      "preview": {
+        "kind": "scene",
+        "segments": [
+          {
+            "durationMs": 2000,
+            "background": "content/preview-assets/Background_011_001.webp",
+            "speaker": "Narrative",
+            "text": "第２部　第４章",
+            "cursor": 0,
+            "label": "Toast_109"
+          },
+          {
+            "durationMs": 4433,
+            "background": "content/preview-assets/Background_011_001.webp",
+            "speaker": "Sherry",
+            "text": "好沉闷啊！！\n各位，气氛太沉闷了哦！！",
+            "cursor": 1,
+            "label": "0204Adv01_Sherry001",
+            "voice": "content/preview-assets/0204Adv01_Sherry001.ogg"
+          },
+          {
+            "durationMs": 2640,
+            "background": "content/preview-assets/Background_011_001.webp",
+            "speaker": "Narrative",
+            "text": "那天早餐后，\n我们应雪莉的召集，聚集到了娱乐室。",
+            "cursor": 2,
+            "label": "0204Adv01_Narrative001"
+          },
+          {
+            "durationMs": 3410,
+            "background": "content/preview-assets/Background_011_001.webp",
+            "speaker": "Narrative",
+            "text": "雪莉、汉娜、蕾雅、米莉亚、\n亚里沙、艾玛，还有——我，共七人。",
+            "cursor": 3,
+            "label": "0204Adv01_Narrative002"
+          }
+        ],
+        "node": "0204Adv01",
+        "sceneImage": "content/preview-assets/Background_011_001.webp",
+        "sourceJSON": "https://qwqsakuya.github.io/Manosaba-Library/story/act02/04.json",
+        "sourceMediaJSON": "https://qwqsakuya.github.io/Manosaba-Library/story/act02/04.media.json",
+        "assets": [
+          {
+            "url": "content/preview-assets/Background_011_001.webp",
+            "sourceURL": "https://raw.githubusercontent.com/QwQSakuya/Manosaba-Library/main/assets/cg/background/Background_011_001.webp",
+            "sha256": "7f25a8530301fa17e8740ec951f36a35bd0a4c321142d24c755cbca9ece153a4",
+            "bytes": 568076
+          },
+          {
+            "url": "content/preview-assets/0204Adv01_Sherry001.ogg",
+            "sourceURL": "https://raw.githubusercontent.com/QwQSakuya/Manosaba-Library/main/assets/audio/voice/Act02_Chapter04/0204Adv01_Sherry001.ogg",
+            "sha256": "3048b0839d51b09d2d20e0d9de31df07f92748e9b85f0a6f48a5e559e4774609",
+            "bytes": 164955,
+            "duration": 4.432542
+          }
+        ],
+        "spoilerGate": 9
+      },
+      "source": "https://qwqsakuya.github.io/Manosaba-Library/story/act02/04.json",
+      "previewStatus": "verified local authorized script excerpt; spoiler-gated"
+    },
+    "act02-ch05": {
+      "title": "二周目 · 第五案",
+      "act": "act02",
+      "chapter": "05",
+      "node": "0205Adv01",
+      "line": "0205Adv01_Unknown001",
+      "progressRequired": 10,
+      "readerURL": "https://qwqsakuya.github.io/Manosaba-Library/#story/act02/0205Adv01/read/0205Adv01_Unknown001/timeline",
+      "timelineURL": "https://qwqsakuya.github.io/Manosaba-Library/#story/act02/0205Adv01/timeline",
+      "preview": {
+        "kind": "scene",
+        "segments": [
+          {
+            "durationMs": 3410,
+            "background": "content/preview-assets/Background_034_001.webp",
+            "speaker": "Unknown",
+            "text": "你不但曾经目睹了少女们引发的悲剧，\n还拥有干涉这个世界的力量。",
+            "cursor": 1,
+            "label": "0205Adv01_Unknown002"
+          },
+          {
+            "durationMs": 2000,
+            "background": "content/preview-assets/Background_034_001.webp",
+            "speaker": "Unknown",
+            "text": "拜托了……\n请你，救救她吧。",
+            "cursor": 2,
+            "label": "0205Adv01_Unknown003"
+          },
+          {
+            "durationMs": 3850,
+            "background": "content/preview-assets/Background_034_001.webp",
+            "speaker": "Unknown",
+            "text": "我的声音已经，连她也无法听到……\n更不用说那些被聚集到宅邸的少女们了。",
+            "cursor": 3,
+            "label": "0205Adv01_Unknown004"
+          },
+          {
+            "durationMs": 3300,
+            "background": "content/preview-assets/Background_034_001.webp",
+            "speaker": "Unknown",
+            "text": "希望你能帮我转告她，\n我们这些人……\n事到如今已经不重要了。",
+            "cursor": 4,
+            "label": "0205Adv01_Unknown005"
+          }
+        ],
+        "node": "0205Adv01",
+        "sceneImage": "content/preview-assets/Background_034_001.webp",
+        "sourceJSON": "https://qwqsakuya.github.io/Manosaba-Library/story/act02/05.json",
+        "sourceMediaJSON": "https://qwqsakuya.github.io/Manosaba-Library/story/act02/05.media.json",
+        "assets": [
+          {
+            "url": "content/preview-assets/Background_034_001.webp",
+            "sourceURL": "https://raw.githubusercontent.com/QwQSakuya/Manosaba-Library/main/assets/cg/background/Background_034_001.webp",
+            "sha256": "78d216188d4a7e41eb336b563e85d9420e42e95576ad8a6de86601c0d096eb4f",
+            "bytes": 603216
+          }
+        ],
+        "spoilerGate": 10
+      },
+      "source": "https://qwqsakuya.github.io/Manosaba-Library/story/act02/05.json",
+      "previewStatus": "verified local authorized script excerpt; spoiler-gated"
+    },
+    "act02-ch06": {
+      "title": "二周目 · 第六案",
+      "act": "act02",
+      "chapter": "06",
+      "node": "0205Adv06",
+      "line": "0205Adv06_Ema001",
+      "progressRequired": 11,
+      "readerURL": "https://qwqsakuya.github.io/Manosaba-Library/#story/act02/0205Adv06/read/0205Adv06_Ema001/timeline",
+      "timelineURL": "https://qwqsakuya.github.io/Manosaba-Library/#story/act02/0205Adv06/timeline",
+      "preview": {
+        "kind": "scene",
+        "segments": [
+          {
+            "durationMs": 2000,
+            "background": "content/preview-assets/Background_013_001.webp",
+            "speaker": "Ema",
+            "text": "欸……？",
+            "cursor": 0,
+            "label": "0205Adv06_Ema001"
+          },
+          {
+            "durationMs": 2000,
+            "background": "content/preview-assets/Background_013_001.webp",
+            "speaker": "Miria",
+            "text": "回到……原来的地方了……？",
+            "cursor": 1,
+            "label": "0205Adv06_Miria001"
+          },
+          {
+            "durationMs": 2200,
+            "background": "content/preview-assets/Background_013_001.webp",
+            "speaker": "Narrative",
+            "text": "回过神来，\n我们已经回到了往常的审判庭。",
+            "cursor": 2,
+            "label": "0205Adv06_Narrative001"
+          },
+          {
+            "durationMs": 3520,
+            "background": "content/preview-assets/Background_013_001.webp",
+            "speaker": "Narrative",
+            "text": "伫立在中央的少女，\n直到刚才还在以压倒性的力量\n君临于我们面前。",
+            "cursor": 3,
+            "label": "0205Adv06_Narrative002"
+          }
+        ],
+        "node": "0205Adv06",
+        "sceneImage": "content/preview-assets/Background_013_001.webp",
+        "sourceJSON": "https://qwqsakuya.github.io/Manosaba-Library/story/act02/06.json",
+        "sourceMediaJSON": "https://qwqsakuya.github.io/Manosaba-Library/story/act02/06.media.json",
+        "assets": [
+          {
+            "url": "content/preview-assets/Background_013_001.webp",
+            "sourceURL": "https://raw.githubusercontent.com/QwQSakuya/Manosaba-Library/main/assets/cg/background/Background_013_001.webp",
+            "sha256": "f5c5c67e858b2ef98223e99c132cadaa6e040383f7337bcf20860edbafe4307f",
+            "bytes": 734012
+          }
+        ],
+        "spoilerGate": 11
+      },
+      "source": "https://qwqsakuya.github.io/Manosaba-Library/story/act02/06.json",
+      "previewStatus": "verified local authorized script excerpt; spoiler-gated"
+    },
+    "act02-chex": {
+      "title": "二周目 · 共通坏结局",
+      "act": "act02",
+      "chapter": "common",
+      "node": "CommonBad01",
+      "line": "CommonBad01_Narrative001",
+      "progressRequired": 12,
+      "readerURL": "https://qwqsakuya.github.io/Manosaba-Library/#story/act02/CommonBad01/read/CommonBad01_Narrative001/timeline",
+      "timelineURL": "https://qwqsakuya.github.io/Manosaba-Library/#story/act02/CommonBad01/timeline",
+      "preview": null,
+      "source": "https://qwqsakuya.github.io/Manosaba-Library/story/act02/common.json",
+      "previewStatus": "locked extras: verified reader route; no autoplay excerpt packaged"
+    }
+  }
+}
