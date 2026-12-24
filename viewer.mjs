@@ -9,6 +9,7 @@ import {createCameraSafety,angleAround,dollyStep} from './camera-safety.mjs?v=ro
 import {shelfDollyStep,boundShelfPanDelta} from './continuous-camera-path.mjs?v=row23';
 import {createMotionQualityController} from './motion-quality-controller.mjs?v=row23';
 import {readRenderQuality,writeRenderQuality,qualityProfile,normalizeRenderQuality} from './render-quality.mjs?v=row406-quality1';
+import {createRoomWalk} from './library-walk-v1.mjs?v=row406-walk1';
 
 const stage=document.getElementById('stage'), status=document.getElementById('status'),
       buttons=document.getElementById('buttons'), stats=document.getElementById('stats');
@@ -33,7 +34,8 @@ const quality=qp.get('quality'),touchDevice=/iPad|iPhone|iPod|Android/i.test(nav
 if(mobileStartup){config.asset=config.mobileStartupAsset;config.assetWithoutKTX=config.mobileStartupRawAsset;config.treeLOD=false;}
 startup.geometryTier=mobileStartup?'precomputed-source-mobile-tree':'original-full-source-with-adaptive-tree';
 const manifest=config.manifest? await json(relative(config.manifest)): config;
-const cameraSafety=createCameraSafety(await json(new URL('./actual-camera-envelopes.json',import.meta.url)));
+const cameraEnvelopeSource=await json(new URL('./actual-camera-envelopes.json',import.meta.url));
+const cameraSafety=createCameraSafety(cameraEnvelopeSource);
 const scene=new THREE.Scene();
 scene.background=new THREE.Color(config.background||'#100d0b');
 const requested=qp.get('backend')||'webgl2';
@@ -45,19 +47,21 @@ if(requested==='webgpu'||requested==='node-webgl2'){
 const actualBackend=nodeGPU?(renderer.backend.isWebGPUBackend?'WebGPU':'WebGL2 (Three.js node-renderer fallback)'):'WebGL2';
 const anisotropy=()=>renderer.capabilities?.getMaxAnisotropy?.()??renderer.getMaxAnisotropy?.()??1;
 const normalRestingRatio=Math.min(window.devicePixelRatio||1,config.pixelRatioCap||1.5);
-const getQualityProfile=mode=>qualityProfile(mode,normalRestingRatio,{desired:config.motionPixelRatio??1.05,floor:config.motionPixelRatioFloor??.45});
+// Standard quality keeps opaque raster sharp through all manual and authored motion.
+// Only explicitly selected Low Quality retains adaptive smaller buffers.
+const getQualityProfile=mode=>qualityProfile(mode,normalRestingRatio,mode==='normal'?{desired:normalRestingRatio,floor:normalRestingRatio}:{desired:config.motionPixelRatio??1.05,floor:config.motionPixelRatioFloor??.45});
 renderer.setPixelRatio(getQualityProfile(renderQuality).resting);
 renderer.outputColorSpace=THREE.SRGBColorSpace;
 renderer.toneMapping=THREE[config.tonemapping||manifest.tonemapping]??THREE.AgXToneMapping;
 renderer.toneMappingExposure=config.exposure??manifest.exposure??1;
 stage.prepend(renderer.domElement);
-renderer.domElement.setAttribute('aria-label','Actual 3D Manosaba library. Drag to explore and use preset views to navigate.');
+renderer.domElement.setAttribute('aria-label','Actual 3D Manosaba library. WASD to walk, click empty space to lock mouse look, Escape to unlock. Touch: left drag moves, right drag looks. Books retain tap and hold.');
 renderer.domElement.tabIndex=0;
 renderer.domElement.addEventListener('webglcontextlost',()=>{startup.contextLost=true;status.hidden=false;status.textContent='Graphics context lost · reload this tab to retry';});
 const camera=new THREE.PerspectiveCamera(39.6,2,.025,100), target=new THREE.Vector3(0,1.31,-12);
 if(nodeGPU)camera.coordinateSystem=renderer.coordinateSystem;
 let lensShift=.032, selected='center', changed=false, dirty=true, cameraMode='look',activeAspect=2;let scheduled=false,loopReady=false,cacheEpoch=0;
-let orbitOriginTheta=0,orbitOriginPhi=Math.PI/2;let composer=null,mechanics=null;let manualCameraEpoch=0,manualTextureTimer=0;
+let orbitOriginTheta=0,orbitOriginPhi=Math.PI/2;let composer=null,mechanics=null,walk=null;let manualCameraEpoch=0,manualTextureTimer=0;
 const v3=(a)=>new THREE.Vector3().fromArray(a);
 let opticalTravel=null,overviewReference=null,resizePending=false,pendingPixelRatio=null,lastSize=null,resizeCommitCount=0,resizeRequests=0,backdropWaits=0,backdropWaitTarget=null,pendingOpticalClear=false,pendingOverviewFinish=null,opticalCanvasFrozen=false,visualOpticalCommits=0,mechanicsPoseRevision=0,lastDrawnPoseRevision=0;
 function applyOpticalStyle(crop){stage.style.clipPath=`inset(${crop.top}px ${crop.right}px ${crop.bottom}px ${crop.left}px)`;stage.style.setProperty('--optical-top',crop.top+'px');stage.style.setProperty('--optical-left',crop.left+'px');stage.style.setProperty('--optical-right',crop.right+'px');}
@@ -77,7 +81,7 @@ const setProjection=()=>{
 function commitResize(){const b=stage.getBoundingClientRect();if(!opticalTravel&&window.innerWidth<=620)activeAspect=Math.max(.3,b.width/Math.max(1,b.height));const w=Math.max(1,Math.round(b.width)),h=Math.max(1,Math.round(b.height)),pr=pendingPixelRatio??renderer.getPixelRatio(),key=[w,h,pr].join('x');pendingPixelRatio=null;resizePending=false;if(key!==lastSize){if(renderer.getPixelRatio()!==pr)renderer.setPixelRatio(pr);renderer.setSize(w,h,false);lastSize=key;resizeCommitCount++;}if(composer)composer.setSize(w,h);setProjection();}
 const resize=()=>{resizeRequests++;if(loopReady&&!manual){resizePending=true;invalidate();}else{commitResize();invalidate();}};
 function clearOpticalStyle(){stage.style.clipPath='';for(const k of ['--optical-top','--optical-left','--optical-right'])stage.style.removeProperty(k);}
-function beginOpticalTravel(entering){if(opticalTravel){if(opticalTravel.entering===entering)return;const full=stage.getBoundingClientRect(),from=opticalTravel.current,pose=getPose();opticalTravel={entering,u:0,from,to:entering?fullRect(full.width,full.height):centeredOverviewCrop(full.width,full.height,window.innerWidth<=620?1.45:2),pose};setProjection();invalidate();return;}const already=stage.classList.contains('shelf-focus');if(entering===already)return;const old=stage.getBoundingClientRect(),pose=getPose();if(entering){overviewReference={width:old.width,height:old.height,aspect:pose.aspect};stage.classList.add('shelf-focus');const full=stage.getBoundingClientRect(),from=cropFromDOM(old,full);opticalTravel={entering,u:0,from,to:fullRect(full.width,full.height),pose};if(!manual){holdOldCanvas(old,full);applyOpticalStyle(from);}}
+function beginOpticalTravel(entering){if(!entering&&stage.classList.contains('room-walk-view')){stage.classList.add('shelf-focus');stage.classList.remove('room-walk-view');}if(opticalTravel){if(opticalTravel.entering===entering)return;const full=stage.getBoundingClientRect(),from=opticalTravel.current,pose=getPose();opticalTravel={entering,u:0,from,to:entering?fullRect(full.width,full.height):centeredOverviewCrop(full.width,full.height,window.innerWidth<=620?1.45:2),pose};setProjection();invalidate();return;}const already=stage.classList.contains('shelf-focus');if(entering===already)return;const old=stage.getBoundingClientRect(),pose=getPose();if(entering){overviewReference={width:old.width,height:old.height,aspect:pose.aspect};stage.classList.add('shelf-focus');const full=stage.getBoundingClientRect(),from=cropFromDOM(old,full);opticalTravel={entering,u:0,from,to:fullRect(full.width,full.height),pose};if(!manual){holdOldCanvas(old,full);applyOpticalStyle(from);}}
  else{const full=stage.getBoundingClientRect(),aspect=window.innerWidth<=620?1.45:2,from=fullRect(full.width,full.height),to=centeredOverviewCrop(full.width,full.height,aspect);opticalTravel={entering,u:0,from,to,pose};}
  resize();setProjection();invalidate();}
 function updateOpticalTravel(u){if(opticalTravel)opticalTravel.u=u;}
@@ -225,7 +229,7 @@ function view(name,options={}){
  if(!spec)throw Error('Unknown view '+name);
  if(textureUpgrade?.ensureForCamera&&!options.texturesPrepared)return ensureNearTextures(spec.position,name==='center',{...spec,position:spec.position,target:spec.target??target.toArray(),selectedNode:options.selectedNode??null},{blocking:startup.complete&&name!=='center',label:'Preparing selected view…'}).then(ok=>ok?view(name,{...options,texturesPrepared:true}):false);
  if(name!=='center'&&textureUpgrade&&!textureUpgrade.ensureForCamera&&!textureUpgrade.full)return ensureFullTextures().then(()=>view(name,options));
- manualCameraEpoch++;pendingDolly=null;clearTimeout(manualTextureTimer);
+ walk?.pause({leave:true});manualCameraEpoch++;pendingDolly=null;clearTimeout(manualTextureTimer);
  if(!cameraSafety.isSafe(spec.position))throw Error('Unsafe source camera preset');
  camera.position.fromArray(spec.position);target.fromArray(spec.target||v3(spec.position).add(v3(spec.forward||[0,0,-1])).toArray());
  camera.fov=(spec.yfov??spec.yfovRadians)?THREE.MathUtils.radToDeg(spec.yfov??spec.yfovRadians):spec.fov??39.6;
@@ -294,6 +298,7 @@ function render(){
 function loop(t){
  scheduled=false;if(startup.contextLost){cancelPhysicalTile();dirty=false;return;}
  const dt=Math.min(.1,(t-last)/1000);last=t;
+ const walkContinuing=!!walk?.tick(dt);
  if(mixer&&action?.isRunning()){mixer.update(dt);dirty=true}
  if(mechanics)mechanics.tick(t);const phase=mechanics?.renderInfo?.().phase;
  const backdropAlreadyDrawn=backdropWaitTarget!==null&&frameCount>=backdropWaitTarget&&!resizePending&&pendingPixelRatio===null;if(backdropAlreadyDrawn)dirty=false;
@@ -302,7 +307,7 @@ function loop(t){
  }else if(dirty&&phase==='reader-full'){dirty=false;renderSuppressed++;}
  if(t-lastStat>800){const i=renderer.info;stats.textContent=i.render.triangles.toLocaleString()+' tris · '+(i.render.drawCalls??i.render.calls)+' draws';lastStat=t}
  if(!document.hidden&&submittedPhysicalTile&&!dirty)permitActualGPUFrame();
- if(!document.hidden&&(dirty||mixer&&action?.isRunning()))invalidate();else if(!document.hidden&&submittedPhysicalTile&&!scheduled){scheduled=true;requestAnimationFrame(loop);}
+ if(!document.hidden&&(dirty||mixer&&action?.isRunning()))invalidate();else if(!document.hidden&&(walkContinuing||submittedPhysicalTile)&&!scheduled){scheduled=true;requestAnimationFrame(loop);}
 }
 let dragStart=null;const pointers=new Map;let orbitQualityTimer=0;function orbitMotion(){if(!config.performanceMode)return;clearTimeout(orbitQualityTimer);setMechanicsMotionQuality(true);orbitQualityTimer=setTimeout(()=>{if(!mechanics?.isActive()&&!pointers.size)setMechanicsMotionQuality(false)},180)}
 const markChange=()=>{manualCameraEpoch++;pendingDolly=null;orbitMotion();changed=true;selected='custom';invalidate();for(const b of buttons.children)b.setAttribute('aria-pressed','false');camera.updateMatrixWorld(true);const back=document.getElementById('library-return');if(back&&isCameraOffCenter())back.hidden=false;queueManualNearTexture();};
@@ -377,7 +382,7 @@ function commitRenderQuality(){
 const qualityControl=document.getElementById('render-quality');if(qualityControl){qualityControl.value=renderQuality;qualityControl.addEventListener('change',()=>{const next=normalizeRenderQuality(qualityControl.value);writeRenderQuality(next);pendingRenderQuality=next;invalidate();});}
 function getPose(){return {position:camera.position.toArray(),target:target.toArray(),fov:opticalTravel?.pose.fov??camera.fov,lensShift:opticalTravel?.pose.lensShift??lensShift,aspect:opticalTravel?.pose.aspect??activeAspect,cameraMode}}
 function getCenterPose(){const p=presets.center;return {position:[...p.position],target:[...p.target],fov:THREE.MathUtils.radToDeg(p.yfovRadians??p.yfov??.691111),lensShift:p.verticalLensShiftNDC??(p.shiftY??0)*4,aspect:window.innerWidth<=620?stage.clientWidth/Math.max(1,stage.clientHeight):p.aspect??2,cameraMode:'look'}}
-function applyMechanicsPose(p){mechanicsPoseRevision++;manualCameraEpoch++;pendingDolly=null;clearTimeout(manualTextureTimer);if(!cameraSafety.isSafe(p.position))throw Error('Unsafe camera path endpoint');camera.position.fromArray(p.position);target.fromArray(p.target);camera.fov=p.fov;lensShift=p.lensShift??0;if(opticalTravel)opticalTravel.pose={...p};activeAspect=opticalTravel?stage.clientWidth/Math.max(1,stage.clientHeight):window.innerWidth<=620?stage.clientWidth/Math.max(1,stage.clientHeight):p.aspect??2;cameraMode=p.cameraMode??'orbit';refreshOrbitOrigin();camera.lookAt(target);setProjection();camera.updateMatrixWorld(true);invalidate();}
+function applyMechanicsPose(p){if(walk?.active())walk.pause();mechanicsPoseRevision++;manualCameraEpoch++;pendingDolly=null;clearTimeout(manualTextureTimer);if(!cameraSafety.isSafe(p.position))throw Error('Unsafe camera path endpoint');camera.position.fromArray(p.position);target.fromArray(p.target);camera.fov=p.fov;lensShift=p.lensShift??0;if(opticalTravel)opticalTravel.pose={...p};activeAspect=opticalTravel?stage.clientWidth/Math.max(1,stage.clientHeight):window.innerWidth<=620?stage.clientWidth/Math.max(1,stage.clientHeight):p.aspect??2;cameraMode=p.cameraMode??'orbit';refreshOrbitOrigin();camera.lookAt(target);setProjection();camera.updateMatrixWorld(true);invalidate();}
 async function preloadMechanicsApproach(selectedNode,p,options={}){const ok=await quietMaterialWait(async()=>{if(rowNavigation)await trialPromotions.ensureRowAtlasForNode(selectedNode);else if(trialPromotions?.isTrialNode(selectedNode))await trialPromotions.ensureTrialAtlas();if(!textureUpgrade?.ensureForCamera)return true;const donor=trialPromotions?.donorNodeFor(selectedNode);return textureUpgrade.ensureForCamera({position:p.position,target:p.target,fovDegrees:p.fov,aspect:p.aspect,selectedNode,alsoSelectedNodes:[...new Set([donor,rowNavigation?trialPromotions?.actualRowSourceGroup(selectedNode):null].filter(Boolean))]});},{blocking:options.blocking===true,label:'Preparing selected bookshelf…'});cacheEpoch++;composer?.invalidateOpaque?.();invalidate();return ok;}
 async function resetMechanicsOverview(){if(rowNavigation)await trialPromotions.resetRowOverview?.();if(textureUpgrade?.resetOverview)await textureUpgrade.resetOverview();cacheEpoch++;composer?.invalidateOpaque?.();invalidate();}
 function setMechanicsMotionQuality(on){if(!config.mechanicsAdaptiveMotion||motionResolution===on)return;motionResolution=on;composer?.setMotion?.(on);activeMotionRatio=on?motionQuality.start():motionQuality.end();lastDrawWall=0;if(!manual){pendingPixelRatio=on?activeMotionRatio:restingPixelRatio;resizePending=true;}invalidate();}
@@ -406,23 +411,34 @@ function setFocusedInteriorLight(act){
   const next=src.map(m=>{if(!m.name.toLowerCase().includes('actual interior cabinet shadow diffuse'))return m;changed=true;if(state.clones.has(m.uuid))return state.clones.get(m.uuid);const c=m.clone(),prev=m.onBeforeCompile,pk=m.customProgramCacheKey;c.onBeforeCompile=function(shader,r){prev?.call(m,shader,r);shader.fragmentShader=shader.fragmentShader.replace('#include <opaque_fragment>','#include <opaque_fragment>\ngl_FragColor.rgb *= .80;')};c.customProgramCacheKey=()=> (pk?.call(m)||'')+'|isolated-focus-recess-80-percent';c.needsUpdate=true;state.clones.set(m.uuid,c);return c});if(changed){state.refs.push({mesh:o,original});o.material=Array.isArray(original)?next:next[0]}
  });focusedInterior=state;invalidate();
 }
-function setShelfStage(active){if(!manual&&pendingOverviewFinish&&!active){setFocusedInteriorLight(null);invalidate();return pendingOverviewFinish.pose.aspect;}if(opticalTravel){opticalTravel=null;clearOpticalStyle();}pendingOverviewFinish=null;pendingOpticalClear=false;releaseOldCanvas();if(!active)setFocusedInteriorLight(null);stage.classList.toggle('shelf-focus',!!active);const b=stage.getBoundingClientRect();activeAspect=active?b.width/Math.max(1,b.height):(window.innerWidth<=620?b.width/Math.max(1,b.height):2);resize();camera.updateMatrixWorld(true);invalidate();return activeAspect}
+function setShelfStage(active){if(!active)stage.classList.remove('room-walk-view');if(!manual&&pendingOverviewFinish&&!active){setFocusedInteriorLight(null);invalidate();return pendingOverviewFinish.pose.aspect;}if(opticalTravel){opticalTravel=null;clearOpticalStyle();}pendingOverviewFinish=null;pendingOpticalClear=false;releaseOldCanvas();if(!active)setFocusedInteriorLight(null);stage.classList.toggle('shelf-focus',!!active);const b=stage.getBoundingClientRect();activeAspect=active?b.width/Math.max(1,b.height):(window.innerWidth<=620?b.width/Math.max(1,b.height):2);resize();camera.updateMatrixWorld(true);invalidate();return activeAspect}
 function prepareRigLighting(bookRoot,chapterName){const old=bookRoot.name;bookRoot.name=chapterName;const rigConfig={...config,provenOccludedDirectLights:{},materialColorResponse:{},materialNormalScale:{},materialLocalBounce:{}};if(config.sourceLinkedLights)assignSourceLightMasks(bookRoot,manifest,realLights,renderer,rigConfig,nodeGPU);bookRoot.name=old;const native=getNativeLUT();if(native&&!nodeGPU){const seen=new Set();bookRoot.traverse(o=>{if(!o.isMesh)return;for(const m of Array.isArray(o.material)?o.material:[o.material]){if(seen.has(m.uuid))continue;seen.add(m.uuid);const prev=m.onBeforeCompile,pk=m.customProgramCacheKey;m.onBeforeCompile=function(shader,r){prev?.call(this,shader,r);shader.uniforms.uNativeBlenderAgX={value:native.texture}};m.customProgramCacheKey=function(){return (pk?.call(this)||'')+'|actual-articulated-native-agx'};m.needsUpdate=true}})}const fill={value:0};const dynamicMats=new Set();bookRoot.traverse(o=>{if(o.isMesh)for(const m of Array.isArray(o.material)?o.material:[o.material])dynamicMats.add(m)});for(const m of dynamicMats){if(!m.isMeshStandardMaterial&&!m.isMeshPhysicalMaterial)continue;const prev=m.onBeforeCompile,pk=m.customProgramCacheKey;m.onBeforeCompile=function(shader,r){prev?.call(this,shader,r);shader.uniforms.uReadBookFill=fill;shader.fragmentShader='uniform float uReadBookFill;\n'+shader.fragmentShader;shader.fragmentShader=shader.fragmentShader.replace('#include <opaque_fragment>','outgoingLight += diffuseColor.rgb * uReadBookFill * (0.30 + 0.70 * max(0.0, dot(normal,normalize(vViewPosition))));\n#include <opaque_fragment>')};m.customProgramCacheKey=function(){return (pk?.call(this)||'')+'|isolated-review-facing-fill'};m.needsUpdate=true}const release=()=>{for(const m of dynamicMats)m.dispose()};release.setFill=v=>{fill.value=v;invalidate()};return release}
 bootStage('navigation','Preparing shelf navigation…');
 if(config.mechanics)mechanics=await createLibraryMechanics({THREE,scene,root:loaded,camera,canvas,stage,manifest,rowNavigation,gltfLoader,collisionMeshes,getPose,getCenterPose,applyPose:applyMechanicsPose,isCameraOffCenter,cameraSafety,preloadApproach:preloadMechanicsApproach,resetOverview:resetMechanicsOverview,setMotionQuality:setMechanicsMotionQuality,prepareRigLighting,setRoomDim:setReadingRoomDim,setShelfStage,beginOpticalTravel,updateOpticalTravel,finishOpticalTravel,ensureBackdropReady,syncFileGeometry,isVisualCameraReady,awaitVisualCameraCommit,queuePhysicalTile,cancelPhysicalTile,hasPhysicalTilePending,awaitPhysicalTileCommit,setBookHighlight:setMechanicsHoverLight,setFocusedInteriorLight,invalidate,trialPromotions,materialResolver:(name,sel)=>trialPromotions?.resolveMaterial(name,sel)??null});
-canvas.addEventListener('pointerleave',()=>mechanics?.pointerLeave());
+// Eye-height walk runs through the same actual room camera and render scheduler.
+walk=createRoomWalk({canvas,stage,source:cameraEnvelopeSource,mechanics,
+ canStart:()=>startup.complete&&!startup.contextLost&&!opticalTravel&&!pendingOverviewFinish&&manualAllowed()&&!mechanics?.cameraLimits?.(),
+ canPick:isVisualCameraReady,getPose,
+ beginView:()=>{stage.classList.add('room-walk-view');const r=stage.getBoundingClientRect();activeAspect=r.width/Math.max(1,r.height);resize();return r;},
+ applyPose:(pose,fov,aspect)=>{mechanicsPoseRevision++;camera.position.fromArray(pose.position);target.fromArray(pose.target);cameraMode='look';camera.fov=fov;lensShift=0;activeAspect=aspect;camera.lookAt(target);setProjection();camera.updateMatrixWorld(true);invalidate();},
+ onMove:markChange,onIdle:()=>{clearTimeout(orbitQualityTimer);setMechanicsMotionQuality(false);queueManualNearTexture();},
+ endView:()=>resize(),invalidate
+});
+canvas.addEventListener('pointerleave',()=>{if(!walk.locked())mechanics?.pointerLeave()});
 canvas.addEventListener('contextmenu',e=>e.preventDefault());
 const touchContacts=new Map();let pinchSession=false;
 canvas.addEventListener('pointerdown',e=>{
+ if(walk.locked()||walk.isConcurrentTouch(e)){if(walk.beginPointer(e))return;}
  if(e.pointerType==='touch'){
   touchContacts.set(e.pointerId,{x:e.clientX,y:e.clientY});
   if(touchContacts.size>=2&&(pinchSession||mechanics?.cancelPendingForPinch?.()||!mechanics&&manualAllowed())){
    pinchSession=true;dragStart=null;pointers.clear();for(const [id,v] of touchContacts){pointers.set(id,{...v});try{canvas.setPointerCapture(id)}catch{}}e.preventDefault();return;
   }
  }
- if(!pointers.size&&mechanics?.pointerDown(e))return;if(!manualAllowed()||recoverIfTrapped())return;try{canvas.setPointerCapture(e.pointerId)}catch{}pointers.set(e.pointerId,{x:e.clientX,y:e.clientY});dragStart={x:e.clientX,y:e.clientY};
+ if(!pointers.size&&mechanics?.pointerDown(e)){if(walk.active())walk.pause();return;}if(!manualAllowed()||recoverIfTrapped())return;if(walk.beginPointer(e)){touchContacts.delete(e.pointerId);return;}try{canvas.setPointerCapture(e.pointerId)}catch{}pointers.set(e.pointerId,{x:e.clientX,y:e.clientY});dragStart={x:e.clientX,y:e.clientY};
 });
 canvas.addEventListener('pointermove',e=>{
+ if(walk.owns(e)||walk.locked()){walk.pointerMove(e);return;}
  if(touchContacts.has(e.pointerId))touchContacts.set(e.pointerId,{x:e.clientX,y:e.clientY});
  if(!pointers.has(e.pointerId)){mechanics?.pointerMove(e);return;}
  if(!manualAllowed())return;
@@ -431,9 +447,10 @@ canvas.addEventListener('pointermove',e=>{
  else if(!pinchSession){if(e.shiftKey||e.altKey||e.buttons===2)pan(dx,dy);else orbit(dx,dy);}
  pointers.set(e.pointerId,{x:e.clientX,y:e.clientY});
 });
-for(const ev of ['pointerup','pointercancel','lostpointercapture'])canvas.addEventListener(ev,e=>{const wasManual=pointers.has(e.pointerId),wasPinch=pinchSession;const st=dragStart;touchContacts.delete(e.pointerId);pointers.delete(e.pointerId);if(!touchContacts.size)pinchSession=false;dragStart=null;if(!wasManual&&!wasPinch&&mechanics?.pointerUp(e))return;if(config.performanceMode&&!pointers.size&&!mechanics?.isActive()){clearTimeout(orbitQualityTimer);setMechanicsMotionQuality(false)}if(ev==='pointerup'&&!wasPinch&&st&&pointers.size===0&&Math.hypot(e.clientX-st.x,e.clientY-st.y)<4&&config.bookSelectionQA&&!mechanics)choosePhysicalChapter(e.clientX,e.clientY).catch(err=>{status.hidden=false;status.textContent=err.message;console.error(err)});});
-canvas.addEventListener('wheel',e=>{e.preventDefault();if(mechanics&&!mechanics.canOrbit())return;dolly(-e.deltaY*.004)}, {passive:false});
+for(const ev of ['pointerup','pointercancel','lostpointercapture'])canvas.addEventListener(ev,e=>{if(walk.owns(e)||walk.locked()){walk.pointerUp(e);return;}const wasManual=pointers.has(e.pointerId),wasPinch=pinchSession;const st=dragStart;touchContacts.delete(e.pointerId);pointers.delete(e.pointerId);if(!touchContacts.size)pinchSession=false;dragStart=null;if(!wasManual&&!wasPinch&&mechanics?.pointerUp(e))return;if(config.performanceMode&&!pointers.size&&!mechanics?.isActive()){clearTimeout(orbitQualityTimer);setMechanicsMotionQuality(false)}if(ev==='pointerup'&&!wasPinch&&st&&pointers.size===0&&Math.hypot(e.clientX-st.x,e.clientY-st.y)<4&&config.bookSelectionQA&&!mechanics)choosePhysicalChapter(e.clientX,e.clientY).catch(err=>{status.hidden=false;status.textContent=err.message;console.error(err)});});
+canvas.addEventListener('wheel',e=>{e.preventDefault();if(walk.active())return;if(mechanics&&!mechanics.canOrbit())return;dolly(-e.deltaY*.004)}, {passive:false});
 canvas.addEventListener('keydown',e=>{
+ if(walk.active()&&['ArrowLeft','ArrowRight','ArrowUp','ArrowDown'].includes(e.key))walk.pause();
  if(mechanics?.keydown(e))return;
  if(e.key==='Escape'||e.key==='Home'){view('center');e.preventDefault()}
  else if(e.key==='ArrowLeft'){orbit(-12,0);e.preventDefault()}
@@ -451,7 +468,7 @@ function details(){
        triangles:composer?.sceneDrawAudit?.triangles??renderer.info.render.triangles,drawCalls:composer?.sceneDrawAudit?.drawCalls??renderer.info.render.drawCalls??renderer.info.render.calls,textures:renderer.info.memory.textures,textureMax:renderer.capabilities?.maxTextureSize??renderer.backend?.device?.limits?.maxTextureDimension2D??null,
        pixelRatio:renderer.getPixelRatio(),resolution:renderer.getDrawingBufferSize(new THREE.Vector2()).toArray(),textureAudit:textureAudit(),loadMS:modelLoadMS,frames:frameCount,
        actualTrialPromotion:trialPromotions?.audit??null,actualShelfJointRepair:loaded.userData.shelfJointRepair??null,actualSpineRepair:authoredSpineRepair?{enabled:authoredSpineRepair.enabled,affected:authoredSpineRepair.affected,unaffected:authoredSpineRepair.unaffected,additionalTriangles:authoredSpineRepair.additionalTriangles,textureDimensions:authoredSpineRepair.textureDimensions}:null,actualRowPlacement:rowNavigation?{active:rowNavigation.byKey.size,cabinets:rowNavigation.byCabinet.size}:null,treeLOD:treeLOD?.audit??null,performanceRuntime:{onDemand:true,renderQuality,pendingRenderQuality,normalRestingRatio,qualityProfile:selectedQualityProfile,backingBuffer:[renderer.domElement.width,renderer.domElement.height],gpuFenceBackpressure:!manual&&!!config.performanceMode,gpuFenceWaits,gpuFenceRecovery,gpuFenceStatusSignals,gpuFenceDriverFallback:gpuFenceDisabled,gpuFenceFallbackReason,gpuFenceFallbackInterval,gpuSoftwareKnown,gpuFenceHardwareDegradedMS:GPU_FENCE_HARDWARE_DEGRADED_MS,gpuFenceWatchdogMS:GPU_FENCE_WATCHDOG_MS,gpuFenceDegradedMS:GPU_FENCE_DEGRADED_MS,additionalExactAABBCulled:additionalCulled,renderSuppressedWhileReader:renderSuppressed,motionPixelRatio:activeMotionRatio,restingPixelRatio,adaptiveMotionQuality:motionQuality.snapshot(),geometryTier:startup.geometryTier,actualRenderedIntervalMs:actualDrawTime,cacheEpoch,manual,resizeCommitCount,resizeRequests,resizePending,backdropWaits,backdropWaitTarget,visualOpticalCommits,physicalTileCommits,lastPhysicalTileCommit,pendingPhysicalTile:pendingPhysicalTile?.serial??null,submittedPhysicalTile:submittedPhysicalTile?.serial??null,mechanicsPoseRevision,lastDrawnPoseRevision,visualCameraReady:isVisualCameraReady(),opticalCanvasFrozen,pendingOverviewFinish:!!pendingOverviewFinish,opticalTravel:opticalTravel?{entering:opticalTravel.entering,u:opticalTravel.u,current:opticalTravel.current,logicalFov:opticalTravel.pose.fov}:null},frameSubmitMS:sorted.length?{median:sorted[Math.floor(sorted.length*.5)],p95:sorted[Math.floor(sorted.length*.95)]}:null,
-       renderer:device,backend:actualBackend,requestedBackend:requested,three:THREE.REVISION,exposure:renderer.toneMappingExposure,camera:cameraPose,
+       renderer:device,backend:actualBackend,requestedBackend:requested,three:THREE.REVISION,exposure:renderer.toneMappingExposure,camera:cameraPose,walk:walk?.snapshot()??null,
        bakedLightmaps:bakedLightmaps.records,projectedRadiance:false,physicalBloom:!!config.physicalBloom&&!config.physicalVolumes,physicalVolumes:composer?.volumeAudit??null,ktxActualDeviceSupport:ktxLoader?.workerConfig??null,textureUpgrade:textureUpgrade?.audit??null,chosenChapter,sourceLightAudit,nativeColorAudit,canopyDensityAudit,contactAudit,mechanics:mechanics?.state()||null};
 }
 window.mechanics=mechanics;window.inspector={ready:false,renderCount:()=>frameCount,ensureFullTextures,setMotionQuality:setMechanicsMotionQuality,setTreeExact(v){treeExact=!!v;cacheEpoch++;composer?.invalidateOpaque?.();invalidate()},setScatterScale(v){composer?.setScatterScale?.(v);invalidate()},setSpineIrradianceRepair(v){if(!authoredSpineRepair)throw Error("Source repair not loaded");const result=authoredSpineRepair.setEnabled(v);cacheEpoch++;composer?.invalidateOpaque?.();invalidate();return result;},setOcclusionEnabled(v){sourceLightAudit.setOcclusionEnabled(v);cacheEpoch++;composer?.invalidateOpaque?.();invalidate()},async finish(){if(renderer.backend?.device)await renderer.backend.device.queue.onSubmittedWorkDone();else renderer.getContext?.().finish();return true},view,details,render,orbit,pan,dolly,playBook,async compile(){if(!composer)await renderer.compileAsync(scene,camera);return true},setPhysicalVolumes(v){if(!composer?.setEnabled)throw Error('Physical volume path unavailable');composer.setEnabled(!!v);invalidate()},setBakedActive(v){bakedLightmaps.setActive(!!v);composer?.invalidateOpaque?.();invalidate()},setSourceSpecularScales(v){if(!sourceLightAudit)throw Error('No actual source-light audit');sourceLightAudit.setFactors(v);composer?.invalidateOpaque?.();invalidate()},model:loaded,scene,camera,presets,anchors:manifest.anchors,choosePhysicalChapter};
